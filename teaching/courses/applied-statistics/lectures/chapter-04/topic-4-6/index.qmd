@@ -1,0 +1,52 @@
+---
+title: "4.6 Power and sample size"
+description: "Applied Statistics · Statistical Inference · Power and sample size"
+categories: [Teaching, Applied Statistics]
+page-layout: full
+toc: true
+toc-depth: 3
+body-classes: statx-content-page
+css: ../../../chapter-pages.css
+---
+
+[Applied Statistics](../../../#learning-path) / [Statistical Inference](../)
+
+::: {.callout-note}
+## Lesson in development
+
+This topic is a workspace for upcoming course material.
+:::
+
+## Learning objectives
+
+<!-- Add observable learning objectives for Power and sample size. -->
+
+*To be developed.*
+
+## Key ideas
+
+<!-- Add definitions, intuition, notation, and assumptions. -->
+
+*To be developed.*
+
+## Worked example
+
+<!-- Add a question, reasoning, calculation, and interpretation. -->
+
+*To be developed.*
+
+## Practice
+
+<!-- Add exercises and feedback. -->
+
+*To be developed.*
+
+## Sources and further reading
+
+<!-- Add citations for lesson content and resources here. -->
+
+::: {.statx-page-nav}
+[4.5 ← Previous](../topic-4-5/)
+[Chapter overview](../)
+[Continue to Lab 4 →](../../../labs/lab-04/)
+:::

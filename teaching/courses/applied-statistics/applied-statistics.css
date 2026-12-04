@@ -200,3 +200,64 @@
 @media (prefers-reduced-motion: reduce) {
   .statx-shell *, .statx-shell *::before, .statx-shell *::after { scroll-behavior: auto !important; animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
 }
+
+/* A chapter contains ordered topics; each topic keeps its subtopics together. */
+.statx-level summary { display: block; }
+.statx-level summary h3 {
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 1fr) auto;
+  gap: 1.2rem;
+  align-items: center;
+  width: 100%;
+  margin: 0;
+  color: var(--sx-text);
+  font: inherit;
+}
+.statx-level summary h3 > b { color: var(--sx-cyan); font: 500 2rem ui-monospace, monospace; }
+.statx-level[open] summary h3 > b { color: var(--sx-lime); }
+.statx-level-body .statx-topic-tree,
+.statx-level-body .statx-topic-tree ol {
+  display: flex;
+  flex-direction: column;
+  gap: .65rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.statx-level-body .statx-topic-tree li {
+  display: block;
+  min-width: 0;
+}
+.statx-level-body .statx-topic-tree ol {
+  margin: .65rem 0 .5rem 1rem;
+  padding-left: 1rem;
+  border-left: 1px solid var(--sx-line);
+}
+.statx-topic-tree a {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr);
+  gap: .65rem;
+  align-items: baseline;
+  padding: .3rem 0;
+  text-decoration: none;
+}
+.statx-topic-tree a > span:last-child { color: var(--sx-text); }
+.statx-topic-tree ol a > span:last-child { color: var(--sx-muted); }
+.statx-topic-number {
+  color: var(--sx-cyan);
+  font: 700 .65rem ui-monospace, monospace;
+}
+.statx-topic-tree ol .statx-topic-number { color: var(--sx-violet); }
+.statx-topic-tree a:hover > span:last-child { color: var(--sx-cyan); text-decoration: underline; }
+.statx-chapter-link { display: inline-block; font-weight: 700; }
+.statx-topic-tree a:focus-visible,
+.statx-chapter-link:focus-visible,
+.statx-level summary:focus-visible {
+  outline: 2px solid var(--sx-lime);
+  outline-offset: 4px;
+}
+@media (max-width: 620px) {
+  .statx-level summary h3 { grid-template-columns: 3rem minmax(0, 1fr); }
+  .statx-level-body { padding: .5rem 1rem 1.5rem; gap: 1.2rem; }
+  .statx-level-body .statx-topic-tree ol { margin-left: .3rem; padding-left: .7rem; }
+}

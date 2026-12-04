@@ -22,30 +22,52 @@ css: ../../chapter-pages.css
 
 Study the mathematical structure that explains why statistical estimators behave as they do and when their guarantees apply.
 
+## Topic pages
+
+Follow the numbered topics in order. Nested items expand their parent topic.
+
+- [8.1 Formal probability theory](topic-8-1/)
+- [8.2 Likelihood](topic-8-2/)
+- [8.3 Estimation theory: MLE and MAP](topic-8-3/)
+- [8.4 Bias–variance tradeoff](topic-8-4/)
+- [8.5 Asymptotics](topic-8-5/)
+
 ## Topics
 
 ::: {.statx-topic-grid}
 ::: {.statx-topic-card}
 <span>8.1</span>
+
 ### Formal probability
+
 Probability spaces, events, random variables, expectations, and variance.
 :::
 ::: {.statx-topic-card}
 <span>8.2</span>
+
 ### Likelihood
+
 Represent the support that observed data provide for parameter values.
 :::
 ::: {.statx-topic-card}
 <span>8.3</span>
+
 ### Estimation theory
+
 Maximum likelihood, maximum a posteriori estimation, and estimator properties.
 :::
 ::: {.statx-topic-card}
 <span>8.4–8.5</span>
+
 ### Generalization and limits
+
 Bias–variance tradeoff, consistency, limiting distributions, and asymptotics.
 :::
 :::
+
+## Develop this chapter
+
+Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.
 
 <span class="statx-status">Development workspace</span>
 

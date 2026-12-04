@@ -22,30 +22,51 @@ css: ../../chapter-pages.css
 
 Match the research design and outcome type to a defensible comparison, then interpret the result in context.
 
+## Topic pages
+
+Follow the numbered topics in order. Nested items expand their parent topic.
+
+- [5.1 One-sample, two-sample, and paired t-tests](topic-5-1/)
+- [5.2 One-way and two-way ANOVA](topic-5-2/)
+- [5.3 Chi-square tests](topic-5-3/)
+- [5.4 Correlation versus causation](topic-5-4/)
+
 ## Topics
 
 ::: {.statx-topic-grid}
 ::: {.statx-topic-card}
 <span>5.1</span>
+
 ### t-tests
+
 One-sample, two-sample, and paired comparisons.
 :::
 ::: {.statx-topic-card}
 <span>5.2</span>
+
 ### ANOVA
+
 One-way and two-way designs, variation within and between groups.
 :::
 ::: {.statx-topic-card}
 <span>5.3</span>
+
 ### Chi-square tests
+
 Analyze relationships between categorical variables.
 :::
 ::: {.statx-topic-card}
 <span>5.4</span>
+
 ### Correlation and causation
+
 Separate association, prediction, experimental evidence, and causal claims.
 :::
 :::
+
+## Develop this chapter
+
+Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.
 
 <span class="statx-status">Development workspace</span>
 

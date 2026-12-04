@@ -101,7 +101,7 @@ window.Quarto = {
 };
 </script>
 
-<link rel="stylesheet" href="../../../../../styles.css">
+<link rel="stylesheet" href="../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../chapter-pages.css">
 </head>
@@ -374,6 +374,7 @@ window.Quarto = {
    
   <ul>
   <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#topic-pages" id="toc-topic-pages" class="nav-link" data-scroll-target="#topic-pages">Topic pages</a></li>
   <li><a href="#fractions-percentages-and-exponents" id="toc-fractions-percentages-and-exponents" class="nav-link" data-scroll-target="#fractions-percentages-and-exponents">1.1 Fractions, percentages, and exponents</a>
   <ul class="collapse">
   <li><a href="#fractions-and-proportions" id="toc-fractions-and-proportions" class="nav-link" data-scroll-target="#fractions-and-proportions">Fractions and proportions</a></li>
@@ -397,7 +398,7 @@ window.Quarto = {
   <li><a href="#simple-events" id="toc-simple-events" class="nav-link" data-scroll-target="#simple-events">1.4.2 Simple events</a></li>
   </ul></li>
   <li><a href="#chapter-synthesis" id="toc-chapter-synthesis" class="nav-link" data-scroll-target="#chapter-synthesis">Chapter synthesis</a></li>
-  <li><a href="#further-practice" id="toc-further-practice" class="nav-link" data-scroll-target="#further-practice">Further practice</a></li>
+  <li><a href="#khan-academy-study-guide" id="toc-khan-academy-study-guide" class="nav-link" data-scroll-target="#khan-academy-study-guide">Khan Academy study guide</a></li>
   </ul>
 </nav>
     </div>
@@ -469,6 +470,20 @@ window.Quarto = {
 </div>
 </div>
 </section>
+<section id="topic-pages" class="level2">
+<h2 class="anchored" data-anchor-id="topic-pages">Topic pages</h2>
+<p>Follow the numbered topics in order. Nested items expand their parent topic.</p>
+<ul>
+<li><a href="topic-1-1/">1.1 Fractions, percentages, and exponents</a></li>
+<li><a href="topic-1-2/">1.2 Basic algebra</a></li>
+<li><a href="topic-1-3/">1.3 Functions and graphs</a></li>
+<li><a href="topic-1-4/">1.4 Introduction to probability</a>
+<ul>
+<li><a href="topic-1-4-1/">1.4.1 Coin flip</a></li>
+<li><a href="topic-1-4-2/">1.4.2 Simple events</a></li>
+</ul></li>
+</ul>
+</section>
 <section id="fractions-percentages-and-exponents" class="level2">
 <h2 class="anchored" data-anchor-id="fractions-percentages-and-exponents">1.1 Fractions, percentages, and exponents</h2>
 <section id="fractions-and-proportions" class="level3">
@@ -510,14 +525,14 @@ window.Quarto = {
 SE_{\bar x}=\frac{s}{\sqrt n}.
 \]</span></p>
 <p>When <span class="math inline">\(s=12\)</span> and <span class="math inline">\(n=36\)</span>, <span class="math inline">\(SE=12/6=2\)</span>.</p>
-<div class="statx-check">
+<details class="statx-check">
 <summary>
 Check 1.1: A sample contains 45 successes among 120 observations. What percentage are successes?
 </summary>
 <div>
 <p><span class="math inline">\(\hat p=45/120=0.375\)</span>. Multiplying by 100 gives <strong>37.5%</strong>.</p>
 </div>
-</div>
+</details>
 </section>
 </section>
 <section id="basic-algebra" class="level2">
@@ -560,7 +575,7 @@ z=\frac{x-\bar x}{s}.
 \bar x=\frac{1}{n}\sum_{i=1}^{n}x_i.
 \]</span></p>
 <p>For scores <span class="math inline">\(4,7,8,11\)</span>, the mean is <span class="math inline">\((4+7+8+11)/4=7.5\)</span>.</p>
-<div class="statx-check">
+<details class="statx-check">
 <summary>
 Check 1.2: Rearrange <span class="math inline">\(SE=s/\sqrt n\)</span> to solve for <span class="math inline">\(n\)</span>.
 </summary>
@@ -572,7 +587,7 @@ Check 1.2: Rearrange <span class="math inline">\(SE=s/\sqrt n\)</span> to solve 
 n=\left(\frac{s}{SE}\right)^2.
 \]</span></p>
 </div>
-</div>
+</details>
 </section>
 </section>
 <section id="functions-and-graphs" class="level2">
@@ -605,14 +620,14 @@ y=\beta_0+\beta_1x
 <li>Is the relationship increasing, decreasing, curved, clustered, or interrupted by outliers?</li>
 <li>Does the graph support description, prediction, or a causal conclusion?</li>
 </ol>
-<div class="statx-check">
+<details class="statx-check">
 <summary>
 Check 1.3: In <span class="math inline">\(\hat y=18-0.7x\)</span>, what does the slope mean?
 </summary>
 <div>
 <p>For every one-unit increase in <span class="math inline">\(x\)</span>, the predicted value of <span class="math inline">\(y\)</span> <strong>decreases by 0.7 units</strong>. The negative sign indicates the direction.</p>
 </div>
-</div>
+</details>
 </section>
 </section>
 <section id="introduction-to-probability" class="level2">
@@ -654,7 +669,7 @@ P(A\text{ and }B)=P(A)P(B).
 1-0.03=0.97.
 \]</span></p>
 </div>
-<div class="statx-check">
+<details class="statx-check">
 <summary>
 Check 1.4: What is the probability of at least one head in two fair coin flips?
 </summary>
@@ -664,7 +679,7 @@ Check 1.4: What is the probability of at least one head in two fair coin flips?
 P(\text{at least one head})=1-P(TT)=1-\frac14=\frac34.
 \]</span></p>
 </div>
-</div>
+</details>
 </section>
 </section>
 <section id="chapter-synthesis" class="level2">
@@ -700,9 +715,10 @@ P(\text{at least one head})=1-P(TT)=1-\frac14=\frac34.
 </div>
 </div>
 </section>
-<section id="further-practice" class="level2">
-<h2 class="anchored" data-anchor-id="further-practice">Further practice</h2>
-<p>These optional resources provide additional practice. The lesson above is original course content and does not reproduce Khan Academy materials.</p>
+<section id="khan-academy-study-guide" class="level2">
+<h2 class="anchored" data-anchor-id="khan-academy-study-guide">Khan Academy study guide</h2>
+<p>Each topic page includes a guided Khan Academy reading or video, a course explanation, practice, and source citations. Start with <a href="topic-1-1/">1.1 Fractions, percentages, and exponents</a> and continue in order. The chapter explanation above is original course material.</p>
+<p>Additional course libraries:</p>
 <ul>
 <li><a href="https://www.khanacademy.org/math/arithmetic" target="_blank" rel="noopener">Arithmetic practice — Khan Academy</a></li>
 <li><a href="https://www.khanacademy.org/math/algebra-basics" target="_blank" rel="noopener">Algebra basics — Khan Academy</a></li>

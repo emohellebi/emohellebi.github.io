@@ -22,30 +22,56 @@ css: ../../chapter-pages.css
 
 Learn how statistical questions connect populations, samples, variables, numerical summaries, and visual evidence.
 
+## Topic pages
+
+Follow the numbered topics in order. Nested items expand their parent topic.
+
+- [2.1 Types of data](topic-2-1/)
+    - [2.1.1 Categorical versus numerical](topic-2-1-1/)
+    - [2.1.2 Discrete versus continuous](topic-2-1-2/)
+- [2.2 Population versus sample](topic-2-2/)
+- [2.3 Descriptive statistics](topic-2-3/)
+    - [2.3.1 Mean, median, and mode](topic-2-3-1/)
+    - [2.3.2 Range, variance, and standard deviation](topic-2-3-2/)
+- [2.4 Data visualizations](topic-2-4/)
+    - [2.4.1 Histograms and boxplots](topic-2-4-1/)
+
 ## Topics
 
 ::: {.statx-topic-grid}
 ::: {.statx-topic-card}
 <span>2.1</span>
+
 ### Types of data
+
 Categorical versus numerical; discrete versus continuous.
 :::
 ::: {.statx-topic-card}
 <span>2.2</span>
+
 ### Population versus sample
+
 Parameters, statistics, sampling, representativeness, and bias.
 :::
 ::: {.statx-topic-card}
 <span>2.3</span>
+
 ### Descriptive statistics
+
 Mean, median, mode, range, variance, and standard deviation.
 :::
 ::: {.statx-topic-card}
 <span>2.4</span>
+
 ### Data visualization
+
 Histograms, boxplots, distribution shape, center, spread, and unusual observations.
 :::
 :::
+
+## Develop this chapter
+
+Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.
 
 <span class="statx-status">Development workspace</span>
 

@@ -1,0 +1,52 @@
+---
+title: "3.4 Random variables"
+description: "Applied Statistics · Probability Basics · Random variables"
+categories: [Teaching, Applied Statistics]
+page-layout: full
+toc: true
+toc-depth: 3
+body-classes: statx-content-page
+css: ../../../chapter-pages.css
+---
+
+[Applied Statistics](../../../#learning-path) / [Probability Basics](../)
+
+::: {.callout-note}
+## Lesson in development
+
+This topic is a workspace for upcoming course material.
+:::
+
+## Learning objectives
+
+<!-- Add observable learning objectives for Random variables. -->
+
+*To be developed.*
+
+## Key ideas
+
+<!-- Add definitions, intuition, notation, and assumptions. -->
+
+*To be developed.*
+
+## Worked example
+
+<!-- Add a question, reasoning, calculation, and interpretation. -->
+
+*To be developed.*
+
+## Practice
+
+<!-- Add exercises and feedback. -->
+
+*To be developed.*
+
+## Sources and further reading
+
+<!-- Add citations for lesson content and resources here. -->
+
+::: {.statx-page-nav}
+[3.3 ← Previous](../topic-3-3/)
+[Chapter overview](../)
+[Next → 3.5](../topic-3-5/)
+:::

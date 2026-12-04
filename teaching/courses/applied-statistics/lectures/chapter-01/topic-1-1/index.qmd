@@ -1,0 +1,118 @@
+---
+title: "1.1 Fractions, percentages, and exponents"
+description: "Applied Statistics · Mathematical Foundations · Fractions, percentages, and exponents"
+categories: [Teaching, Applied Statistics]
+page-layout: full
+toc: true
+toc-depth: 3
+body-classes: statx-content-page
+css: ../../../chapter-pages.css
+---
+
+[Applied Statistics](../../../#learning-path) / [Mathematical Foundations](../)
+
+## Learning goal
+
+Convert fractions to decimals and percentages, explain percentage change, and evaluate powers and roots.
+
+## Learn with Khan Academy
+
+Use these external lessons alongside the course explanation below.
+
+- **[Understand fractions — Khan Academy](https://www.khanacademy.org/math/pre-algebra/fractions)**: Review fraction models and equivalent fractions.[^fractions]
+- **[Intro to exponents — Khan Academy](https://www.khanacademy.org/a/introduction-to-exponents)**: Review bases and exponents, then write a power as repeated multiplication.[^exponents]
+- **[Intro to percents — Khan Academy](https://www.khanacademy.org/math/pre-algebra/pre-algebra-ratios-rates/pre-algebra-intro-percents/v/describing-the-meaning-of-percent)**: Connect a percentage to an amount per hundred.[^percents]
+
+## Course explanation
+
+### Fractions and proportions
+
+A fraction represents a part relative to a whole. A proportion states that two ratios are equal.
+
+$$
+\frac{a}{b}=\frac{c}{d}
+$$
+
+Cross-multiplication gives $ad=bc$, which lets us solve for an unknown quantity.
+
+::: {.statx-example}
+**Statistical example**
+
+In a sample of 80 observations, 28 belong to category A. The sample proportion is
+
+$$
+\hat p=\frac{28}{80}=0.35.
+$$
+
+This can be reported as a decimal, $0.35$, or a percentage, $35\%$.
+:::
+
+### Percentages and percentage change
+
+To convert a proportion to a percentage, multiply by 100. Percentage change compares the change to the original value:
+
+$$
+\text{Percentage change}=\frac{\text{new}-\text{original}}{\text{original}}\times100\%.
+$$
+
+If a group mean increases from 40 to 46, the absolute increase is 6 and the percentage increase is
+
+$$
+\frac{46-40}{40}\times100\%=15\%.
+$$
+
+An increase of **6 points** and an increase of **15%** describe the same change using different scales.
+
+### Exponents and roots
+
+Exponents describe repeated multiplication. Roots reverse exponentiation.
+
+::: {.statx-formula}
+$a^m a^n=a^{m+n}$ &nbsp;&nbsp; · &nbsp;&nbsp; $\frac{a^m}{a^n}=a^{m-n}$ &nbsp;&nbsp; · &nbsp;&nbsp; $(a^m)^n=a^{mn}$ &nbsp;&nbsp; · &nbsp;&nbsp; $a^{-n}=\frac{1}{a^n}$
+:::
+
+Square roots appear throughout statistics. For example, the standard error of a mean is
+
+$$
+SE_{\bar x}=\frac{s}{\sqrt n}.
+$$
+
+When $s=12$ and $n=36$, $SE=12/6=2$.
+
+<details class="statx-check">
+<summary>Check 1.1: A sample contains 45 successes among 120 observations. What percentage are successes?</summary>
+<div>
+
+$\hat p=45/120=0.375$. Multiplying by 100 gives **37.5%**.
+
+</div>
+</details>
+
+## Practice
+
+A response rate rises from 20% to 25%. Give the change in percentage points and the relative percentage increase.
+
+<details class="statx-check">
+<summary>Show answer</summary>
+<div>
+
+The change is 5 percentage points. Relative to 20%, the increase is $(25-20)/20=0.25$, or 25%.
+
+</div>
+</details>
+
+## Sources
+
+The Khan Academy lessons are linked study resources. Course explanations, statistical examples, and practice prompts on this page are original course material.
+
+[^fractions]: Khan Academy. (n.d.). *[Understand fractions](https://www.khanacademy.org/math/pre-algebra/fractions)*. Accessed December 4, 2026.
+
+[^exponents]: Khan Academy. (n.d.). *[Intro to exponents](https://www.khanacademy.org/a/introduction-to-exponents)*. Accessed December 4, 2026.
+
+[^percents]: Khan Academy. (n.d.). *[Intro to percents](https://www.khanacademy.org/math/pre-algebra/pre-algebra-ratios-rates/pre-algebra-intro-percents/v/describing-the-meaning-of-percent)*. Accessed December 4, 2026.
+
+
+::: {.statx-page-nav}
+[Chapter overview](../)
+[Next → 1.2](../topic-1-2/)
+:::

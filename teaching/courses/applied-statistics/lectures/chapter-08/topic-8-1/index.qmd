@@ -1,0 +1,51 @@
+---
+title: "8.1 Formal probability theory"
+description: "Applied Statistics · Mathematical Statistics · Formal probability theory"
+categories: [Teaching, Applied Statistics]
+page-layout: full
+toc: true
+toc-depth: 3
+body-classes: statx-content-page
+css: ../../../chapter-pages.css
+---
+
+[Applied Statistics](../../../#learning-path) / [Mathematical Statistics](../)
+
+::: {.callout-note}
+## Lesson in development
+
+This topic is a workspace for upcoming course material.
+:::
+
+## Learning objectives
+
+<!-- Add observable learning objectives for Formal probability theory. -->
+
+*To be developed.*
+
+## Key ideas
+
+<!-- Add definitions, intuition, notation, and assumptions. -->
+
+*To be developed.*
+
+## Worked example
+
+<!-- Add a question, reasoning, calculation, and interpretation. -->
+
+*To be developed.*
+
+## Practice
+
+<!-- Add exercises and feedback. -->
+
+*To be developed.*
+
+## Sources and further reading
+
+<!-- Add citations for lesson content and resources here. -->
+
+::: {.statx-page-nav}
+[Chapter overview](../)
+[Next → 8.2](../topic-8-2/)
+:::

@@ -22,30 +22,55 @@ css: ../../chapter-pages.css
 
 Move from describing observed data to reasoning about a population while making uncertainty and decision errors explicit.
 
+## Topic pages
+
+Follow the numbered topics in order. Nested items expand their parent topic.
+
+- [4.1 Sampling distributions](topic-4-1/)
+- [4.2 Central Limit Theorem—a major milestone](topic-4-2/)
+- [4.3 Confidence intervals](topic-4-3/)
+- [4.4 Hypothesis testing](topic-4-4/)
+    - [4.4.1 Null versus alternative hypotheses](topic-4-4-1/)
+    - [4.4.2 P-values: what they mean—and what they do not mean](topic-4-4-2/)
+- [4.5 Type I and Type II errors](topic-4-5/)
+- [4.6 Power and sample size](topic-4-6/)
+
 ## Topics
 
 ::: {.statx-topic-grid}
 ::: {.statx-topic-card}
 <span>4.1–4.2</span>
+
 ### Sampling distributions
+
 Repeated sampling, standard error, and the Central Limit Theorem.
 :::
 ::: {.statx-topic-card}
 <span>4.3</span>
+
 ### Confidence intervals
+
 Estimate plausible values and communicate precision.
 :::
 ::: {.statx-topic-card}
 <span>4.4</span>
+
 ### Hypothesis testing
+
 Null and alternative hypotheses, test statistics, and p-values.
 :::
 ::: {.statx-topic-card}
 <span>4.5–4.6</span>
+
 ### Errors and power
+
 Type I and II errors, practical consequences, power, and sample size.
 :::
 :::
+
+## Develop this chapter
+
+Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.
 
 <span class="statx-status">Development workspace</span>
 

@@ -22,30 +22,53 @@ css: ../../chapter-pages.css
 
 Extend classical methods using flexible tools for data that are small, irregular, incomplete, highly predictive, or dependent over time.
 
+## Topic pages
+
+Follow the numbered topics in order. Nested items expand their parent topic.
+
+- [7.1 Nonparametric methods](topic-7-1/)
+- [7.2 Bootstrapping](topic-7-2/)
+- [7.3 Cross-validation](topic-7-3/)
+- [7.4 Missing data](topic-7-4/)
+- [7.5 Introduction to Bayesian statistics](topic-7-5/)
+- [7.6 Introduction to time series](topic-7-6/)
+
 ## Topics
 
 ::: {.statx-topic-grid}
 ::: {.statx-topic-card}
 <span>7.1–7.2</span>
+
 ### Distribution-light methods
+
 Nonparametric comparisons and bootstrap uncertainty.
 :::
 ::: {.statx-topic-card}
 <span>7.3</span>
+
 ### Cross-validation
+
 Estimate how well a model generalizes beyond its training data.
 :::
 ::: {.statx-topic-card}
 <span>7.4</span>
+
 ### Missing data
+
 Recognize missingness mechanisms and the risks of incomplete-case analysis.
 :::
 ::: {.statx-topic-card}
 <span>7.5–7.6</span>
+
 ### Bayesian and time-dependent reasoning
+
 Introduce Bayesian updating and the special structure of time series.
 :::
 :::
+
+## Develop this chapter
+
+Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.
 
 <span class="statx-status">Development workspace</span>
 

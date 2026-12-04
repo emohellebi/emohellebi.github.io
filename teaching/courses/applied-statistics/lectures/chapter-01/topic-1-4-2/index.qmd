@@ -1,0 +1,91 @@
+---
+title: "1.4.2 Simple events"
+description: "Applied Statistics · Mathematical Foundations · Simple events"
+categories: [Teaching, Applied Statistics]
+page-layout: full
+toc: true
+toc-depth: 3
+body-classes: statx-content-page
+css: ../../../chapter-pages.css
+---
+
+[Applied Statistics](../../../#learning-path) / [Mathematical Foundations](../)
+
+## Learning goal
+
+Identify events and complements and check when addition and multiplication rules apply.
+
+## Learn with Khan Academy
+
+Use these external lessons alongside the course explanation below.
+
+- **[Probability: the basics — Khan Academy](https://www.khanacademy.org/math/statistics-probability/probability-library/probability-library/basic-theoretical-probability/a/probability-the-basics)**: Identify the sample space and distinguish an outcome from an event.[^probability]
+
+## Course explanation
+
+The complement $A^c$ contains outcomes where $A$ does not occur:
+
+$$
+P(A^c)=1-P(A).
+$$
+
+For mutually exclusive events $A$ and $B$:
+
+$$
+P(A\text{ or }B)=P(A)+P(B).
+$$
+
+For independent events:
+
+$$
+P(A\text{ and }B)=P(A)P(B).
+$$
+
+::: {.statx-example}
+**Use the complement**
+
+If the probability that an instrument fails on a given trial is $0.03$, the probability it does not fail is
+
+$$
+1-0.03=0.97.
+$$
+:::
+
+<details class="statx-check">
+<summary>Check 1.4: What is the probability of at least one head in two fair coin flips?</summary>
+<div>
+
+Use the complement. The only outcome with no heads is $TT$, which has probability $1/4$:
+
+$$
+P(\text{at least one head})=1-P(TT)=1-\frac14=\frac34.
+$$
+
+</div>
+</details>
+
+## Practice
+
+For a fair die, let $A$ mean a result above 4. Find $P(A)$ and $P(A^c)$.
+
+<details class="statx-check">
+<summary>Show answer</summary>
+<div>
+
+$A=\{5,6\}$ gives $P(A)=2/6=1/3$. The complement has probability $1-1/3=2/3$.
+
+</div>
+</details>
+
+## Sources
+
+The Khan Academy lessons are linked study resources. Course explanations, statistical examples, and practice prompts on this page are original course material.
+
+[^probability]: Khan Academy. (n.d.). *[Probability: the basics](https://www.khanacademy.org/math/statistics-probability/probability-library/probability-library/basic-theoretical-probability/a/probability-the-basics)*. Accessed December 4, 2026.
+
+
+::: {.statx-page-nav}
+[1.4.1 ← Previous](../topic-1-4-1/)
+[Chapter overview](../)
+[Continue to Lab 1 →](../../../labs/lab-01/)
+:::

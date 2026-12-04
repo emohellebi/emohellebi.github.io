@@ -1,0 +1,57 @@
+---
+title: "3.5 Probability distributions"
+description: "Applied Statistics · Probability Basics · Probability distributions"
+categories: [Teaching, Applied Statistics]
+page-layout: full
+toc: true
+toc-depth: 3
+body-classes: statx-content-page
+css: ../../../chapter-pages.css
+---
+
+[Applied Statistics](../../../#learning-path) / [Probability Basics](../)
+
+::: {.callout-note}
+## Lesson in development
+
+This topic is a workspace for upcoming course material.
+:::
+
+## Learning objectives
+
+<!-- Add observable learning objectives for Probability distributions. -->
+
+*To be developed.*
+
+## Key ideas
+
+<!-- Add definitions, intuition, notation, and assumptions. -->
+
+*To be developed.*
+
+## Subtopics
+
+- [3.5.1 Discrete: Bernoulli, binomial, and Poisson](../topic-3-5-1/)
+- [3.5.2 Continuous: uniform and normal](../topic-3-5-2/)
+
+## Worked example
+
+<!-- Add a question, reasoning, calculation, and interpretation. -->
+
+*To be developed.*
+
+## Practice
+
+<!-- Add exercises and feedback. -->
+
+*To be developed.*
+
+## Sources and further reading
+
+<!-- Add citations for lesson content and resources here. -->
+
+::: {.statx-page-nav}
+[3.4 ← Previous](../topic-3-4/)
+[Chapter overview](../)
+[Next → 3.5.1](../topic-3-5-1/)
+:::

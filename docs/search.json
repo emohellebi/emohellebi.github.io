@@ -2478,90 +2478,6 @@
     "text": "This space will collect software installation guidance, datasets, statistical references, formula sheets, reproducibility templates, and additional learning support.\n← Back to Applied Statistics"
   },
   {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/index.html",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-08/index.html",
-    "title": "Chapter 8: Mathematical Statistics",
-    "section": "",
-    "text": "Chapter 08 · Optional but powerful\nMathematical Statistics\n\nOpen Lab 8 →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/index.html#chapter-purpose",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-08/index.html#chapter-purpose",
-    "title": "Chapter 8: Mathematical Statistics",
-    "section": "Chapter purpose",
-    "text": "Chapter purpose\nStudy the mathematical structure that explains why statistical estimators behave as they do and when their guarantees apply."
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/index.html#topics",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-08/index.html#topics",
-    "title": "Chapter 8: Mathematical Statistics",
-    "section": "Topics",
-    "text": "Topics\n\n\n8.1 ### Formal probability Probability spaces, events, random variables, expectations, and variance.\n\n\n8.2 ### Likelihood Represent the support that observed data provide for parameter values.\n\n\n8.3 ### Estimation theory Maximum likelihood, maximum a posteriori estimation, and estimator properties.\n\n\n8.4–8.5 ### Generalization and limits Bias–variance tradeoff, consistency, limiting distributions, and asymptotics.\n\n\nDevelopment workspace\n\n← Chapter 7 Chapter directory →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/index.html",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-06/index.html",
-    "title": "Chapter 6: Regression and Modeling",
-    "section": "",
-    "text": "Chapter 06 · Modeling\nRegression and Modeling\n\nOpen Lab 6 →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/index.html#chapter-purpose",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-06/index.html#chapter-purpose",
-    "title": "Chapter 6: Regression and Modeling",
-    "section": "Chapter purpose",
-    "text": "Chapter purpose\nUse models to explain variation, estimate relationships, make predictions, and identify when assumptions limit a conclusion."
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/index.html#topics",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-06/index.html#topics",
-    "title": "Chapter 6: Regression and Modeling",
-    "section": "Topics",
-    "text": "Topics\n\n\n6.1–6.2 ### Linear regression Simple and multiple regression as extensions of comparisons and associations.\n\n\n6.3 ### Coefficients Interpret intercepts, slopes, adjusted effects, interactions, and conditional effects.\n\n\n6.4 ### Diagnostics Inspect linearity, residual variation, influential observations, and dependence.\n\n\n6.5–6.6 ### Classification and validation Logistic regression, prediction, overfitting, and model validation.\n\n\nDevelopment workspace\n\n← Chapter 5 Chapter 7 →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/index.html",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-04/index.html",
-    "title": "Chapter 4: Statistical Inference",
-    "section": "",
-    "text": "Chapter 04 · Core milestone\nStatistical Inference\n\nOpen Lab 4 →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/index.html#chapter-purpose",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-04/index.html#chapter-purpose",
-    "title": "Chapter 4: Statistical Inference",
-    "section": "Chapter purpose",
-    "text": "Chapter purpose\nMove from describing observed data to reasoning about a population while making uncertainty and decision errors explicit."
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/index.html#topics",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-04/index.html#topics",
-    "title": "Chapter 4: Statistical Inference",
-    "section": "Topics",
-    "text": "Topics\n\n\n4.1–4.2 ### Sampling distributions Repeated sampling, standard error, and the Central Limit Theorem.\n\n\n4.3 ### Confidence intervals Estimate plausible values and communicate precision.\n\n\n4.4 ### Hypothesis testing Null and alternative hypotheses, test statistics, and p-values.\n\n\n4.5–4.6 ### Errors and power Type I and II errors, practical consequences, power, and sample size.\n\n\nDevelopment workspace\n\n← Chapter 3 Chapter 5 →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/index.html",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-02/index.html",
-    "title": "Chapter 2: Introduction to Statistics",
-    "section": "",
-    "text": "Chapter 02 · Orientation\nIntroduction to Statistics\n\nOpen Lab 2 →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/index.html#chapter-purpose",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-02/index.html#chapter-purpose",
-    "title": "Chapter 2: Introduction to Statistics",
-    "section": "Chapter purpose",
-    "text": "Chapter purpose\nLearn how statistical questions connect populations, samples, variables, numerical summaries, and visual evidence."
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/index.html#topics",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-02/index.html#topics",
-    "title": "Chapter 2: Introduction to Statistics",
-    "section": "Topics",
-    "text": "Topics\n\n\n2.1 ### Types of data Categorical versus numerical; discrete versus continuous.\n\n\n2.2 ### Population versus sample Parameters, statistics, sampling, representativeness, and bias.\n\n\n2.3 ### Descriptive statistics Mean, median, mode, range, variance, and standard deviation.\n\n\n2.4 ### Data visualization Histograms, boxplots, distribution shape, center, spread, and unusual observations.\n\n\nDevelopment workspace\nThis page is ready for detailed lessons, worked examples, visual demonstrations, knowledge checks, and links to datasets.\n\n← Chapter 1 Chapter 3 →"
-  },
-  {
     "objectID": "teaching/courses/applied-statistics/labs/lab-08/index.html",
     "href": "teaching/courses/applied-statistics/labs/lab-08/index.html",
     "title": "Lab 8: Likelihood and Estimation",
@@ -2744,13 +2660,6 @@
     "text": "This space will document assessment formats, learning targets, rubrics, review material, and feedback expectations.\n← Back to Applied Statistics"
   },
   {
-    "objectID": "teaching/courses/applied-statistics/index.html",
-    "href": "teaching/courses/applied-statistics/index.html",
-    "title": "Applied Statistics",
-    "section": "",
-    "text": "Coming soon · Course in development\n    You can explore the eight-chapter outline below to see what the course will cover. Lessons, labs, assignments, and assessments are still being developed; the materials currently available are a preview, not a complete course.\n  \n  \n    \n    \n       Applied Statistics · Learning system\n      See the signal.Question the noise.\n      A course for learning how to turn data into defensible conclusions—by exploring variation, quantifying uncertainty, building honest models, and communicating what the evidence can and cannot say.\n      \n        Explore the learning path ↓\n        Read the syllabus\n      \n      \n        01Reasonbefore calculating\n        02Modelwith assumptions visible\n        03Communicatewith precision and humility\n      \n    \n\n    \n      LIVE MODEL / SAMPLING DISTRIBUTION● ACTIVE\n      \n        \n        \n        \n          \n        \n        −3σ\n        μ\n        +3σ\n        ŷestimate\n        εresidual\n      \n      MODELy = Xβ + εstructure + uncertainty\n      ASSUMPTIONS: INSPECTEDUNCERTAINTY: REPORTED\n    \n  \n\n  \n    The central idea\n    Statistics is not a collection of tests.It is a language for reasoning under uncertainty.\n    \n      This course connects numerical methods to the questions that make them meaningful. Students learn not only how to obtain an answer, but how to judge whether the design, assumptions, evidence, and interpretation support it.\n      Every analysis becomes an argument: transparent enough to reproduce, disciplined enough to challenge, and clear enough to inform a decision.\n    \n  \n\n  \n    \n      Interactive idea · precision\n      Watch uncertainty shrink.\n      Increase the sample size and observe how the standard error—and therefore the margin of error—changes. The assumed population standard deviation is 10 and the interval is centered at 50.\n      Sample size 25\n      \n      Move the slider to explore SE = σ / √n.\n    \n    \n      95% CONFIDENCE INTERVAL[46.08, 53.92]\n      \n        \n        \n        355065\n      \n      \n        STANDARD ERROR2.00\n        MARGIN OF ERROR3.92\n        RELATIONSHIP1 / √n\n      \n    \n  \n\n  \n    \n      Eight-level learning pathBuild intuition. Add mathematics. Apply with purpose.\n      Preview the planned course content, from accessible foundations to modern modeling. Open any level to see its concepts. This outline is available now; the full course materials are still in development.\n    \n    \n      Intuition→Basic math→Core statistical ideas→Applied skills→Advanced modeling\n    \n\n    \n      \n        01FOUNDATIONMathematical Foundations4 topics\n        Build the mathematical vocabulary required to understand statistical ideas without turning the course into a mathematics course.1.1Fractions, percentages, and exponents1.2Basic algebra1.3Functions and graphs1.4Introduction to probability1.4.1Coin flip1.4.2Simple events\n      \n      \n        02ORIENTATIONIntroduction to Statistics4 topics\n        Learn the language of data, samples, summaries, and visual evidence.2.1Types of data2.1.1Categorical versus numerical2.1.2Discrete versus continuous2.2Population versus sample2.3Descriptive statistics2.3.1Mean, median, and mode2.3.2Range, variance, and standard deviation2.4Data visualizations2.4.1Histograms and boxplots\n      \n      \n        03UNCERTAINTYProbability Basics5 topics\n        Develop probability as the language of uncertainty, beginning with intuition before formalism.3.1Probability rules and intuition3.2Conditional probability3.3Bayes’ theorem—conceptual first3.4Random variables3.5Probability distributions3.5.1Discrete: Bernoulli, binomial, and Poisson3.5.2Continuous: uniform and normal\n      \n      \n        04CORE MILESTONEStatistical Inference6 topics\n        Move from describing a sample to reasoning about a population while keeping uncertainty visible.4.1Sampling distributions4.2Central Limit Theorem—a major milestone4.3Confidence intervals4.4Hypothesis testing4.4.1Null versus alternative hypotheses4.4.2P-values: what they mean—and what they do not mean ↗4.5Type I and Type II errors4.6Power and sample size\n      \n      \n        05COMPARISONComparing Groups4 topics\n        Select comparisons that match the design and interpret them in the language of the research question.5.1One-sample, two-sample, and paired t-tests5.2One-way and two-way ANOVA5.3Chi-square tests5.4Correlation versus causation\n      \n      \n        06MODELINGRegression and Modeling6 topics\n        Explain relationships, estimate conditional effects, and test whether a model earns our trust.6.1Simple linear regression6.2Multiple regression6.3Interpretation of coefficients6.4Assumptions and diagnostics6.5Logistic regression for binary outcomes6.6Overfitting and model validation\n      \n      \n        07MODERN PRACTICEModern and Applied Statistics6 topics\n        Extend classical ideas with flexible tools for complex, imperfect, and time-dependent data.7.1Nonparametric methods7.2Bootstrapping7.3Cross-validation7.4Missing data7.5Introduction to Bayesian statistics7.6Introduction to time series\n      \n      \n        08OPTIONAL · POWERFULMathematical Statistics5 topics\n        Explore the deeper mathematical structure behind estimation and statistical learning.8.1Formal probability theory8.2Likelihood8.3Estimation theory: MLE and MAP8.4Bias–variance tradeoff8.5Asymptotics\n      \n    \n    VIDEO RESOURCENumiqoSupplementary explanations and visual intuition for statistical learning.Visit channel ↗\n  \n\n  \n    \n      Course workspaceEverything has a purpose.\n      Move between explanations, practice, applications, and assessment without losing the larger statistical story.\n    \n    \n      01SequenceWeekly ScheduleFollow the course as statistical ideas accumulate from foundations to modeling.VIEW COURSE MAP →\n      02ConceptsLecturesDevelop intuition through explanations, visual reasoning, examples, and interpretation.OPEN LECTURES →\n      03PracticeLabsWork with data, write reproducible R code, inspect results, and experiment purposefully.ENTER THE LAB →\n      04ApplicationAssignmentsTransform statistical questions into complete analyses and defensible conclusions.VIEW ASSIGNMENTS →\n      05Evidence of learningAssessmentsDemonstrate statistical understanding and reasoning—not procedural memorization.VIEW ASSESSMENTS →\n      06ToolkitResourcesFind software guidance, datasets, references, formulas, and learning support.OPEN RESOURCES →\n      07Course agreementSyllabusReview the course purpose, learning outcomes, expectations, policies, and assessment framework.READ THE SYLLABUS →\n    \n  \n\n  \n    A course in better questions\n    Evidence over instinct.Clarity over complexity.Understanding over output.\n    Enter the learning path ↑\n  \n  ← Back to Teaching\n\n\n\n\n\n\n Back to top"
-  },
-  {
     "objectID": "teaching/courses/applied-statistics/labs/lab-01/index.html",
     "href": "teaching/courses/applied-statistics/labs/lab-01/index.html",
     "title": "Lab 1: Mathematics for Data Analysis",
@@ -2931,125 +2840,6 @@
     "title": "Lab 7: Resample and Adapt",
     "section": "Deliverables",
     "text": "Deliverables\n\nA classical-versus-robust comparison\nA bootstrap interval and visualization\nA cross-validation summary\nA missing-data decision note\n\n\nDevelopment status: the lab structure is ready. Bayesian and time-series extensions will accompany the core workflow in Chapter 7.\n\n\n← Lab 6\nChapter 7\nLab 8 →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html",
-    "title": "Chapter 1: Mathematical Foundations",
-    "section": "",
-    "text": "Chapter 01 · Foundation\nThe mathematics you need to reason with data\n\nOpen Lab 1 →\nStatistics uses mathematics as a language. The goal of this chapter is not to memorize isolated rules; it is to build enough fluency to recognize quantities, rearrange relationships, read graphs, and reason about uncertain events."
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#learning-objectives",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#learning-objectives",
-    "title": "Chapter 1: Mathematical Foundations",
-    "section": "Learning objectives",
-    "text": "Learning objectives\n\n\n01 · Represent quantities\nMove confidently among fractions, decimals, percentages, ratios, and scientific notation.\n\n\n02 · Manipulate relationships\nUse order of operations and algebra to evaluate and rearrange statistical formulas.\n\n\n03 · Read functions\nInterpret inputs, outputs, slope, intercepts, and graphs in statistical contexts.\n\n\n04 · Reason about chance\nDescribe sample spaces and calculate probabilities for simple events and complements."
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#fractions-percentages-and-exponents",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#fractions-percentages-and-exponents",
-    "title": "Chapter 1: Mathematical Foundations",
-    "section": "1.1 Fractions, percentages, and exponents",
-    "text": "1.1 Fractions, percentages, and exponents\n\nFractions and proportions\nA fraction represents a part relative to a whole. A proportion states that two ratios are equal.\n\\[\n\\frac{a}{b}=\\frac{c}{d}\n\\]\nCross-multiplication gives \\(ad=bc\\), which lets us solve for an unknown quantity.\n\nStatistical example\nIn a sample of 80 observations, 28 belong to category A. The sample proportion is\n\\[\n\\hat p=\\frac{28}{80}=0.35.\n\\]\nThis can be reported as a decimal, \\(0.35\\), or a percentage, \\(35\\%\\).\n\n\n\nPercentages and percentage change\nTo convert a proportion to a percentage, multiply by 100. Percentage change compares the change to the original value:\n\\[\n\\text{Percentage change}=\\frac{\\text{new}-\\text{original}}{\\text{original}}\\times100\\%.\n\\]\nIf a group mean increases from 40 to 46, the absolute increase is 6 and the percentage increase is\n\\[\n\\frac{46-40}{40}\\times100\\%=15\\%.\n\\]\nAn increase of 6 points and an increase of 15% describe the same change using different scales.\n\n\nExponents and roots\nExponents describe repeated multiplication. Roots reverse exponentiation.\n\n\\(a^m a^n=a^{m+n}\\)    ·    \\(\\frac{a^m}{a^n}=a^{m-n}\\)    ·    \\((a^m)^n=a^{mn}\\)    ·    \\(a^{-n}=\\frac{1}{a^n}\\)\n\nSquare roots appear throughout statistics. For example, the standard error of a mean is\n\\[\nSE_{\\bar x}=\\frac{s}{\\sqrt n}.\n\\]\nWhen \\(s=12\\) and \\(n=36\\), \\(SE=12/6=2\\).\n\n\nCheck 1.1: A sample contains 45 successes among 120 observations. What percentage are successes?\n\n\n\\(\\hat p=45/120=0.375\\). Multiplying by 100 gives 37.5%."
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#basic-algebra",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#basic-algebra",
-    "title": "Chapter 1: Mathematical Foundations",
-    "section": "1.2 Basic algebra",
-    "text": "1.2 Basic algebra\n\nOrder of operations\nEvaluate expressions in this order: grouping symbols, exponents, multiplication and division, then addition and subtraction.\nFor \\(3+2(5-1)^2\\):\n\\[\n3+2(4)^2=3+2(16)=35.\n\\]\n\n\nSolving equations\nAn equation stays balanced when the same valid operation is applied to both sides.\n\nSolve for an unknown mean\nSuppose the standardized score is \\(z=1.5\\), the raw score is \\(x=86\\), and the standard deviation is \\(s=8\\):\n\\[\nz=\\frac{x-\\bar x}{s}.\n\\]\nSubstitute and solve:\n\\[\n1.5=\\frac{86-\\bar x}{8}\n\\quad\\Rightarrow\\quad\n12=86-\\bar x\n\\quad\\Rightarrow\\quad\n\\bar x=74.\n\\]\n\n\n\nSummation notation\nThe symbol \\(\\sum\\) tells us to add a sequence of values. For observations \\(x_1,x_2,\\ldots,x_n\\),\n\\[\n\\sum_{i=1}^{n}x_i=x_1+x_2+\\cdots+x_n.\n\\]\nThe sample mean is\n\\[\n\\bar x=\\frac{1}{n}\\sum_{i=1}^{n}x_i.\n\\]\nFor scores \\(4,7,8,11\\), the mean is \\((4+7+8+11)/4=7.5\\).\n\n\nCheck 1.2: Rearrange \\(SE=s/\\sqrt n\\) to solve for \\(n\\).\n\n\nMultiply by \\(\\sqrt n\\), divide by \\(SE\\), and square both sides:\n\\[\n\\sqrt n=\\frac{s}{SE}\n\\quad\\Rightarrow\\quad\nn=\\left(\\frac{s}{SE}\\right)^2.\n\\]"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#functions-and-graphs",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#functions-and-graphs",
-    "title": "Chapter 1: Mathematical Foundations",
-    "section": "1.3 Functions and graphs",
-    "text": "1.3 Functions and graphs\nA function maps each permitted input to exactly one output. We write \\(y=f(x)\\).\n\nLinear functions\nThe equation\n\\[\ny=\\beta_0+\\beta_1x\n\\]\ndescribes a straight line. The intercept \\(\\beta_0\\) is the expected value of \\(y\\) when \\(x=0\\). The slope \\(\\beta_1\\) is the expected change in \\(y\\) for a one-unit increase in \\(x\\).\n\nInterpreting a model\nFor \\(\\widehat{Score}=62+3.5(Hours)\\):\n\nThe predicted score at zero study hours is 62.\nEach additional study hour is associated with a 3.5-point increase in the predicted score.\nAt 4 hours, the predicted score is \\(62+3.5(4)=76\\).\n\n\n\n\nReading a graph\nBefore interpreting a graph, ask:\n\nWhat quantities are on the axes?\nWhat are their units and scales?\nDoes the graph show individual observations, summaries, or model predictions?\nIs the relationship increasing, decreasing, curved, clustered, or interrupted by outliers?\nDoes the graph support description, prediction, or a causal conclusion?\n\n\n\nCheck 1.3: In \\(\\hat y=18-0.7x\\), what does the slope mean?\n\n\nFor every one-unit increase in \\(x\\), the predicted value of \\(y\\) decreases by 0.7 units. The negative sign indicates the direction."
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#introduction-to-probability",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#introduction-to-probability",
-    "title": "Chapter 1: Mathematical Foundations",
-    "section": "1.4 Introduction to probability",
-    "text": "1.4 Introduction to probability\nProbability quantifies uncertainty on a scale from 0 to 1.\n\\[\n0\\leq P(A)\\leq1.\n\\]\nThe sample space contains every possible outcome. An event is a collection of outcomes within that sample space.\n\n1.4.1 Coin flips\nFor one fair coin flip, \\(S=\\{H,T\\}\\), and\n\\[\nP(H)=P(T)=\\frac12.\n\\]\nFor two independent fair flips, \\(S=\\{HH,HT,TH,TT\\}\\). The probability of exactly one head is\n\\[\nP(HT\\text{ or }TH)=\\frac24=\\frac12.\n\\]\n\n\n1.4.2 Simple events\nThe complement \\(A^c\\) contains outcomes where \\(A\\) does not occur:\n\\[\nP(A^c)=1-P(A).\n\\]\nFor mutually exclusive events \\(A\\) and \\(B\\):\n\\[\nP(A\\text{ or }B)=P(A)+P(B).\n\\]\nFor independent events:\n\\[\nP(A\\text{ and }B)=P(A)P(B).\n\\]\n\nUse the complement\nIf the probability that an instrument fails on a given trial is \\(0.03\\), the probability it does not fail is\n\\[\n1-0.03=0.97.\n\\]\n\n\n\nCheck 1.4: What is the probability of at least one head in two fair coin flips?\n\n\nUse the complement. The only outcome with no heads is \\(TT\\), which has probability \\(1/4\\):\n\\[\nP(\\text{at least one head})=1-P(TT)=1-\\frac14=\\frac34.\n\\]"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#chapter-synthesis",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#chapter-synthesis",
-    "title": "Chapter 1: Mathematical Foundations",
-    "section": "Chapter synthesis",
-    "text": "Chapter synthesis\n\n\nREPRESENT\n\nQuantities\nMove between fractions, decimals, percentages, powers, and roots.\n\n\n\nREARRANGE\n\nFormulas\nUse algebra to isolate unknown quantities and evaluate statistical expressions.\n\n\n\nINTERPRET\n\nRelationships\nRead functions and graphs as statements about inputs, outputs, and change.\n\n\n\nREASON\n\nUncertainty\nDefine outcomes and events before applying probability rules."
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#further-practice",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#further-practice",
-    "title": "Chapter 1: Mathematical Foundations",
-    "section": "Further practice",
-    "text": "Further practice\nThese optional resources provide additional practice. The lesson above is original course content and does not reproduce Khan Academy materials.\n\nArithmetic practice — Khan Academy\nAlgebra basics — Khan Academy\nFunctions — Khan Academy\nProbability library — Khan Academy\n\n\n← Chapter directory Continue to Lab 1 →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/index.html",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-03/index.html",
-    "title": "Chapter 3: Probability Basics",
-    "section": "",
-    "text": "Chapter 03 · Uncertainty\nProbability Basics\n\nOpen Lab 3 →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/index.html#chapter-purpose",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-03/index.html#chapter-purpose",
-    "title": "Chapter 3: Probability Basics",
-    "section": "Chapter purpose",
-    "text": "Chapter purpose\nDevelop probability as the language of uncertainty, beginning with intuitive events and progressing to random variables and distributions."
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/index.html#topics",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-03/index.html#topics",
-    "title": "Chapter 3: Probability Basics",
-    "section": "Topics",
-    "text": "Topics\n\n\n3.1–3.2 ### Rules and conditions Probability rules, intuition, dependence, independence, and conditional probability.\n\n\n3.3 ### Bayes’ theorem Update prior understanding when new evidence becomes available.\n\n\n3.4 ### Random variables Connect uncertain outcomes to numerical quantities.\n\n\n3.5 ### Distributions Bernoulli, binomial, Poisson, uniform, and normal distributions.\n\n\nDevelopment workspace\n\n← Chapter 2 Chapter 4 →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/index.html",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-05/index.html",
-    "title": "Chapter 5: Comparing Groups",
-    "section": "",
-    "text": "Chapter 05 · Comparison\nComparing Groups\n\nOpen Lab 5 →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/index.html#chapter-purpose",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-05/index.html#chapter-purpose",
-    "title": "Chapter 5: Comparing Groups",
-    "section": "Chapter purpose",
-    "text": "Chapter purpose\nMatch the research design and outcome type to a defensible comparison, then interpret the result in context."
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/index.html#topics",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-05/index.html#topics",
-    "title": "Chapter 5: Comparing Groups",
-    "section": "Topics",
-    "text": "Topics\n\n\n5.1 ### t-tests One-sample, two-sample, and paired comparisons.\n\n\n5.2 ### ANOVA One-way and two-way designs, variation within and between groups.\n\n\n5.3 ### Chi-square tests Analyze relationships between categorical variables.\n\n\n5.4 ### Correlation and causation Separate association, prediction, experimental evidence, and causal claims.\n\n\nDevelopment workspace\n\n← Chapter 4 Chapter 6 →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/index.html",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-07/index.html",
-    "title": "Chapter 7: Modern and Applied Statistics",
-    "section": "",
-    "text": "Chapter 07 · Modern practice\nModern and Applied Statistics\n\nOpen Lab 7 →"
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/index.html#chapter-purpose",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-07/index.html#chapter-purpose",
-    "title": "Chapter 7: Modern and Applied Statistics",
-    "section": "Chapter purpose",
-    "text": "Chapter purpose\nExtend classical methods using flexible tools for data that are small, irregular, incomplete, highly predictive, or dependent over time."
-  },
-  {
-    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/index.html#topics",
-    "href": "teaching/courses/applied-statistics/lectures/chapter-07/index.html#topics",
-    "title": "Chapter 7: Modern and Applied Statistics",
-    "section": "Topics",
-    "text": "Topics\n\n\n7.1–7.2 ### Distribution-light methods Nonparametric comparisons and bootstrap uncertainty.\n\n\n7.3 ### Cross-validation Estimate how well a model generalizes beyond its training data.\n\n\n7.4 ### Missing data Recognize missingness mechanisms and the risks of incomplete-case analysis.\n\n\n7.5–7.6 ### Bayesian and time-dependent reasoning Introduce Bayesian updating and the special structure of time series.\n\n\nDevelopment workspace\n\n← Chapter 6 Chapter 8 →"
   },
   {
     "objectID": "teaching/courses/applied-statistics/lectures/index.html",
@@ -3547,5 +3337,2574 @@
     "title": "Join a Zoom meeting",
     "section": "",
     "text": "Already invited?\n    Have your Zoom link ready.\n    Please enter the Zoom meeting link I gave you in class or shared with you privately. Meeting links are not published on this website.\n  \n\n  \n    \n    \n      Your Zoom meeting link\n      \n      Paste the complete meeting link, including any passcode already included in it.\n      \n      \n         Continue to Zoom\n      \n      This website does not save or publish your link. Continuing opens your invitation on Zoom; access depends on the meeting's settings.\n    \n    JavaScript is off. Open the Zoom invitation you received directly in your browser, or join on Zoom using your meeting ID.\n    \n      No link yet? Ask me in class, or request a meeting by email. Please message me before calling.\n      Have a meeting ID instead? Enter it on Zoom.\n    \n  \n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/index.html",
+    "href": "teaching/courses/applied-statistics/index.html",
+    "title": "Applied Statistics",
+    "section": "",
+    "text": "Coming soon · Course in development\n    You can explore the eight-chapter outline below to see what the course will cover. Lessons, labs, assignments, and assessments are still being developed; the materials currently available are a preview, not a complete course.\n  \n  \n    \n    \n       Applied Statistics · Learning system\n      See the signal.Question the noise.\n      A course for learning how to turn data into defensible conclusions—by exploring variation, quantifying uncertainty, building honest models, and communicating what the evidence can and cannot say.\n      \n        Explore the learning path ↓\n        Read the syllabus\n      \n      \n        01Reasonbefore calculating\n        02Modelwith assumptions visible\n        03Communicatewith precision and humility\n      \n    \n\n    \n      LIVE MODEL / SAMPLING DISTRIBUTION● ACTIVE\n      \n        \n        \n        \n          \n        \n        −3σ\n        μ\n        +3σ\n        ŷestimate\n        εresidual\n      \n      MODELy = Xβ + εstructure + uncertainty\n      ASSUMPTIONS: INSPECTEDUNCERTAINTY: REPORTED\n    \n  \n\n  \n    The central idea\n    Statistics is not a collection of tests.It is a language for reasoning under uncertainty.\n    \n      This course connects numerical methods to the questions that make them meaningful. Students learn not only how to obtain an answer, but how to judge whether the design, assumptions, evidence, and interpretation support it.\n      Every analysis becomes an argument: transparent enough to reproduce, disciplined enough to challenge, and clear enough to inform a decision.\n    \n  \n\n  \n    \n      Interactive idea · precision\n      Watch uncertainty shrink.\n      Increase the sample size and observe how the standard error—and therefore the margin of error—changes. The assumed population standard deviation is 10 and the interval is centered at 50.\n      Sample size 25\n      \n      Move the slider to explore SE = σ / √n.\n    \n    \n      95% CONFIDENCE INTERVAL[46.08, 53.92]\n      \n        \n        \n        355065\n      \n      \n        STANDARD ERROR2.00\n        MARGIN OF ERROR3.92\n        RELATIONSHIP1 / √n\n      \n    \n  \n\n  \n    \n      Eight-level learning pathBuild intuition. Add mathematics. Apply with purpose.\n      Preview the planned course content, from accessible foundations to modern modeling. Open any level to see its topics and nested subtopics. Open a chapter or select a numbered topic to explore its page. Foundation lessons include guided Khan Academy resources; the remaining topic pages are workspaces in development.\n    \n    \n      Intuition→Basic math→Core statistical ideas→Applied skills→Advanced modeling\n    \n\n    \n      \n        01FOUNDATIONMathematical Foundations4 topics\n        \n          Build the mathematical vocabulary required to understand statistical ideas without turning the course into a mathematics course.Open chapter 01 →\n          \n1.1Fractions, percentages, and exponents\n\n1.2Basic algebra\n\n1.3Functions and graphs\n\n1.4Introduction to probability\n\n1.4.1Coin flip\n\n1.4.2Simple events\n\n\n\n        \n      \n      \n        02ORIENTATIONIntroduction to Statistics4 topics\n        \n          Learn the language of data, samples, summaries, and visual evidence.Open chapter 02 →\n          \n2.1Types of data\n\n2.1.1Categorical versus numerical\n\n2.1.2Discrete versus continuous\n\n\n2.2Population versus sample\n\n2.3Descriptive statistics\n\n2.3.1Mean, median, and mode\n\n2.3.2Range, variance, and standard deviation\n\n\n2.4Data visualizations\n\n2.4.1Histograms and boxplots\n\n\n\n        \n      \n      \n        03UNCERTAINTYProbability Basics5 topics\n        \n          Develop probability as the language of uncertainty, beginning with intuition before formalism.Open chapter 03 →\n          \n3.1Probability rules and intuition\n\n3.2Conditional probability\n\n3.3Bayes’ theorem—conceptual first\n\n3.4Random variables\n\n3.5Probability distributions\n\n3.5.1Discrete: Bernoulli, binomial, and Poisson\n\n3.5.2Continuous: uniform and normal\n\n\n\n        \n      \n      \n        04CORE MILESTONEStatistical Inference6 topics\n        \n          Move from describing a sample to reasoning about a population while keeping uncertainty visible.Open chapter 04 →\n          \n4.1Sampling distributions\n\n4.2Central Limit Theorem—a major milestone\n\n4.3Confidence intervals\n\n4.4Hypothesis testing\n\n4.4.1Null versus alternative hypotheses\n\n4.4.2P-values: what they mean—and what they do not mean\n\n\n4.5Type I and Type II errors\n\n4.6Power and sample size\n\n\n        \n      \n      \n        05COMPARISONComparing Groups4 topics\n        \n          Select comparisons that match the design and interpret them in the language of the research question.Open chapter 05 →\n          \n5.1One-sample, two-sample, and paired t-tests\n\n5.2One-way and two-way ANOVA\n\n5.3Chi-square tests\n\n5.4Correlation versus causation\n\n\n        \n      \n      \n        06MODELINGRegression and Modeling6 topics\n        \n          Explain relationships, estimate conditional effects, and test whether a model earns our trust.Open chapter 06 →\n          \n6.1Simple linear regression\n\n6.2Multiple regression\n\n6.3Interpretation of coefficients\n\n6.4Assumptions and diagnostics\n\n6.5Logistic regression for binary outcomes\n\n6.6Overfitting and model validation\n\n\n        \n      \n      \n        07MODERN PRACTICEModern and Applied Statistics6 topics\n        \n          Extend classical ideas with flexible tools for complex, imperfect, and time-dependent data.Open chapter 07 →\n          \n7.1Nonparametric methods\n\n7.2Bootstrapping\n\n7.3Cross-validation\n\n7.4Missing data\n\n7.5Introduction to Bayesian statistics\n\n7.6Introduction to time series\n\n\n        \n      \n      \n        08OPTIONAL · POWERFULMathematical Statistics5 topics\n        \n          Explore the deeper mathematical structure behind estimation and statistical learning.Open chapter 08 →\n          \n8.1Formal probability theory\n\n8.2Likelihood\n\n8.3Estimation theory: MLE and MAP\n\n8.4Bias–variance tradeoff\n\n8.5Asymptotics\n\n\n        \n      \n    \n    VIDEO RESOURCENumiqoSupplementary explanations and visual intuition for statistical learning.Visit channel ↗\n  \n\n  \n    \n      Course workspaceEverything has a purpose.\n      Move between explanations, practice, applications, and assessment without losing the larger statistical story.\n    \n    \n      01SequenceWeekly ScheduleFollow the course as statistical ideas accumulate from foundations to modeling.VIEW COURSE MAP →\n      02ConceptsLecturesDevelop intuition through explanations, visual reasoning, examples, and interpretation.OPEN LECTURES →\n      03PracticeLabsWork with data, write reproducible R code, inspect results, and experiment purposefully.ENTER THE LAB →\n      04ApplicationAssignmentsTransform statistical questions into complete analyses and defensible conclusions.VIEW ASSIGNMENTS →\n      05Evidence of learningAssessmentsDemonstrate statistical understanding and reasoning—not procedural memorization.VIEW ASSESSMENTS →\n      06ToolkitResourcesFind software guidance, datasets, references, formulas, and learning support.OPEN RESOURCES →\n      07Course agreementSyllabusReview the course purpose, learning outcomes, expectations, policies, and assessment framework.READ THE SYLLABUS →\n    \n  \n\n  \n    A course in better questions\n    Evidence over instinct.Clarity over complexity.Understanding over output.\n    Enter the learning path ↑\n  \n  ← Back to Teaching\n\n\n\n\n\n\n Back to top"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/index.html#turn-data-into-defensible-conclusions",
+    "href": "teaching/courses/applied-statistics/index.html#turn-data-into-defensible-conclusions",
+    "title": "Applied Statistics",
+    "section": "",
+    "text": "This course is designed to help anyone with zero statistical background understand what statisticdevelop practical statistical reasoning through data exploration, uncertainty, inference, modeling, interpretation, and reproducible communication.\n\nView the weekly schedule Open the syllabus Back to Teaching"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/index.html#course-organization",
+    "href": "teaching/courses/applied-statistics/index.html#course-organization",
+    "title": "Applied Statistics",
+    "section": "Course organization",
+    "text": "Course organization\nThe weekly schedule connects topics and milestones. The remaining directories provide direct access by material type, following the same organization used for courses in the Coursework section.\n\nSYLSyllabusCourse purpose, outcomes, policies, and grading →\nWKSWeekly ScheduleTopics, readings, activities, and milestones →\nLECLecturesLesson notes, slides, examples, and demonstrations →\nLABLabsGuided data analysis and reproducible practice →\nASGAssignmentsExercises, projects, and submission guidance →\nPTSAssessmentsAssessment structure, rubrics, and review material →\nRESResourcesSoftware, datasets, references, and support →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/index.html#initial-course-scope",
+    "href": "teaching/courses/applied-statistics/index.html#initial-course-scope",
+    "title": "Applied Statistics",
+    "section": "Initial course scope",
+    "text": "Initial course scope\n\nData types, study design, and statistical questions\nDescriptive statistics and data visualization\nProbability, sampling distributions, and uncertainty\nConfidence intervals and hypothesis testing\nCorrelation and regression\nComparing groups with statistical models\nModel diagnostics, interpretation, and communication\nReproducible analysis using R and Quarto\n\n\n\n\n\n\n\nDevelopment status\n\n\n\nThis is the course framework. Dates, policies, datasets, exercises, and assessments will be added after the course plan is finalized."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/index.html",
+    "title": "Chapter 7: Modern and Applied Statistics",
+    "section": "",
+    "text": "Chapter 07 · Modern practice\nModern and Applied Statistics\n\nOpen Lab 7 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/index.html#chapter-purpose",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/index.html#chapter-purpose",
+    "title": "Chapter 7: Modern and Applied Statistics",
+    "section": "Chapter purpose",
+    "text": "Chapter purpose\nExtend classical methods using flexible tools for data that are small, irregular, incomplete, highly predictive, or dependent over time."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/index.html#topics",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/index.html#topics",
+    "title": "Chapter 7: Modern and Applied Statistics",
+    "section": "Topics",
+    "text": "Topics\n\n\n7.1–7.2\n\nDistribution-light methods\nNonparametric comparisons and bootstrap uncertainty.\n\n\n\n7.3\n\nCross-validation\nEstimate how well a model generalizes beyond its training data.\n\n\n\n7.4\n\nMissing data\nRecognize missingness mechanisms and the risks of incomplete-case analysis.\n\n\n\n7.5–7.6\n\nBayesian and time-dependent reasoning\nIntroduce Bayesian updating and the special structure of time series."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/index.html",
+    "title": "Chapter 5: Comparing Groups",
+    "section": "",
+    "text": "Chapter 05 · Comparison\nComparing Groups\n\nOpen Lab 5 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/index.html#chapter-purpose",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/index.html#chapter-purpose",
+    "title": "Chapter 5: Comparing Groups",
+    "section": "Chapter purpose",
+    "text": "Chapter purpose\nMatch the research design and outcome type to a defensible comparison, then interpret the result in context."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/index.html#topics",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/index.html#topics",
+    "title": "Chapter 5: Comparing Groups",
+    "section": "Topics",
+    "text": "Topics\n\n\n5.1\n\nt-tests\nOne-sample, two-sample, and paired comparisons.\n\n\n\n5.2\n\nANOVA\nOne-way and two-way designs, variation within and between groups.\n\n\n\n5.3\n\nChi-square tests\nAnalyze relationships between categorical variables.\n\n\n\n5.4\n\nCorrelation and causation\nSeparate association, prediction, experimental evidence, and causal claims."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/index.html",
+    "title": "Chapter 3: Probability Basics",
+    "section": "",
+    "text": "Chapter 03 · Uncertainty\nProbability Basics\n\nOpen Lab 3 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/index.html#chapter-purpose",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/index.html#chapter-purpose",
+    "title": "Chapter 3: Probability Basics",
+    "section": "Chapter purpose",
+    "text": "Chapter purpose\nDevelop probability as the language of uncertainty, beginning with intuitive events and progressing to random variables and distributions."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/index.html#topics",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/index.html#topics",
+    "title": "Chapter 3: Probability Basics",
+    "section": "Topics",
+    "text": "Topics\n\n\n3.1–3.2\n\nRules and conditions\nProbability rules, intuition, dependence, independence, and conditional probability.\n\n\n\n3.3\n\nBayes’ theorem\nUpdate prior understanding when new evidence becomes available.\n\n\n\n3.4\n\nRandom variables\nConnect uncertain outcomes to numerical quantities.\n\n\n\n3.5\n\nDistributions\nBernoulli, binomial, Poisson, uniform, and normal distributions."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html",
+    "title": "Chapter 1: Mathematical Foundations",
+    "section": "",
+    "text": "Chapter 01 · Foundation\nThe mathematics you need to reason with data\n\nOpen Lab 1 →\nStatistics uses mathematics as a language. The goal of this chapter is not to memorize isolated rules; it is to build enough fluency to recognize quantities, rearrange relationships, read graphs, and reason about uncertain events."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#learning-objectives",
+    "title": "Chapter 1: Mathematical Foundations",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\n\n01 · Represent quantities\nMove confidently among fractions, decimals, percentages, ratios, and scientific notation.\n\n\n02 · Manipulate relationships\nUse order of operations and algebra to evaluate and rearrange statistical formulas.\n\n\n03 · Read functions\nInterpret inputs, outputs, slope, intercepts, and graphs in statistical contexts.\n\n\n04 · Reason about chance\nDescribe sample spaces and calculate probabilities for simple events and complements."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#fractions-percentages-and-exponents",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#fractions-percentages-and-exponents",
+    "title": "Chapter 1: Mathematical Foundations",
+    "section": "1.1 Fractions, percentages, and exponents",
+    "text": "1.1 Fractions, percentages, and exponents\n\nFractions and proportions\nA fraction represents a part relative to a whole. A proportion states that two ratios are equal.\n\\[\n\\frac{a}{b}=\\frac{c}{d}\n\\]\nCross-multiplication gives \\(ad=bc\\), which lets us solve for an unknown quantity.\n\nStatistical example\nIn a sample of 80 observations, 28 belong to category A. The sample proportion is\n\\[\n\\hat p=\\frac{28}{80}=0.35.\n\\]\nThis can be reported as a decimal, \\(0.35\\), or a percentage, \\(35\\%\\).\n\n\n\nPercentages and percentage change\nTo convert a proportion to a percentage, multiply by 100. Percentage change compares the change to the original value:\n\\[\n\\text{Percentage change}=\\frac{\\text{new}-\\text{original}}{\\text{original}}\\times100\\%.\n\\]\nIf a group mean increases from 40 to 46, the absolute increase is 6 and the percentage increase is\n\\[\n\\frac{46-40}{40}\\times100\\%=15\\%.\n\\]\nAn increase of 6 points and an increase of 15% describe the same change using different scales.\n\n\nExponents and roots\nExponents describe repeated multiplication. Roots reverse exponentiation.\n\n\\(a^m a^n=a^{m+n}\\)    ·    \\(\\frac{a^m}{a^n}=a^{m-n}\\)    ·    \\((a^m)^n=a^{mn}\\)    ·    \\(a^{-n}=\\frac{1}{a^n}\\)\n\nSquare roots appear throughout statistics. For example, the standard error of a mean is\n\\[\nSE_{\\bar x}=\\frac{s}{\\sqrt n}.\n\\]\nWhen \\(s=12\\) and \\(n=36\\), \\(SE=12/6=2\\).\n\n\nCheck 1.1: A sample contains 45 successes among 120 observations. What percentage are successes?\n\n\n\\(\\hat p=45/120=0.375\\). Multiplying by 100 gives 37.5%."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#basic-algebra",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#basic-algebra",
+    "title": "Chapter 1: Mathematical Foundations",
+    "section": "1.2 Basic algebra",
+    "text": "1.2 Basic algebra\n\nOrder of operations\nEvaluate expressions in this order: grouping symbols, exponents, multiplication and division, then addition and subtraction.\nFor \\(3+2(5-1)^2\\):\n\\[\n3+2(4)^2=3+2(16)=35.\n\\]\n\n\nSolving equations\nAn equation stays balanced when the same valid operation is applied to both sides.\n\nSolve for an unknown mean\nSuppose the standardized score is \\(z=1.5\\), the raw score is \\(x=86\\), and the standard deviation is \\(s=8\\):\n\\[\nz=\\frac{x-\\bar x}{s}.\n\\]\nSubstitute and solve:\n\\[\n1.5=\\frac{86-\\bar x}{8}\n\\quad\\Rightarrow\\quad\n12=86-\\bar x\n\\quad\\Rightarrow\\quad\n\\bar x=74.\n\\]\n\n\n\nSummation notation\nThe symbol \\(\\sum\\) tells us to add a sequence of values. For observations \\(x_1,x_2,\\ldots,x_n\\),\n\\[\n\\sum_{i=1}^{n}x_i=x_1+x_2+\\cdots+x_n.\n\\]\nThe sample mean is\n\\[\n\\bar x=\\frac{1}{n}\\sum_{i=1}^{n}x_i.\n\\]\nFor scores \\(4,7,8,11\\), the mean is \\((4+7+8+11)/4=7.5\\).\n\n\nCheck 1.2: Rearrange \\(SE=s/\\sqrt n\\) to solve for \\(n\\).\n\n\nMultiply by \\(\\sqrt n\\), divide by \\(SE\\), and square both sides:\n\\[\n\\sqrt n=\\frac{s}{SE}\n\\quad\\Rightarrow\\quad\nn=\\left(\\frac{s}{SE}\\right)^2.\n\\]"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#functions-and-graphs",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#functions-and-graphs",
+    "title": "Chapter 1: Mathematical Foundations",
+    "section": "1.3 Functions and graphs",
+    "text": "1.3 Functions and graphs\nA function maps each permitted input to exactly one output. We write \\(y=f(x)\\).\n\nLinear functions\nThe equation\n\\[\ny=\\beta_0+\\beta_1x\n\\]\ndescribes a straight line. The intercept \\(\\beta_0\\) is the expected value of \\(y\\) when \\(x=0\\). The slope \\(\\beta_1\\) is the expected change in \\(y\\) for a one-unit increase in \\(x\\).\n\nInterpreting a model\nFor \\(\\widehat{Score}=62+3.5(Hours)\\):\n\nThe predicted score at zero study hours is 62.\nEach additional study hour is associated with a 3.5-point increase in the predicted score.\nAt 4 hours, the predicted score is \\(62+3.5(4)=76\\).\n\n\n\n\nReading a graph\nBefore interpreting a graph, ask:\n\nWhat quantities are on the axes?\nWhat are their units and scales?\nDoes the graph show individual observations, summaries, or model predictions?\nIs the relationship increasing, decreasing, curved, clustered, or interrupted by outliers?\nDoes the graph support description, prediction, or a causal conclusion?\n\n\n\nCheck 1.3: In \\(\\hat y=18-0.7x\\), what does the slope mean?\n\n\nFor every one-unit increase in \\(x\\), the predicted value of \\(y\\) decreases by 0.7 units. The negative sign indicates the direction."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#introduction-to-probability",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#introduction-to-probability",
+    "title": "Chapter 1: Mathematical Foundations",
+    "section": "1.4 Introduction to probability",
+    "text": "1.4 Introduction to probability\nProbability quantifies uncertainty on a scale from 0 to 1.\n\\[\n0\\leq P(A)\\leq1.\n\\]\nThe sample space contains every possible outcome. An event is a collection of outcomes within that sample space.\n\n1.4.1 Coin flips\nFor one fair coin flip, \\(S=\\{H,T\\}\\), and\n\\[\nP(H)=P(T)=\\frac12.\n\\]\nFor two independent fair flips, \\(S=\\{HH,HT,TH,TT\\}\\). The probability of exactly one head is\n\\[\nP(HT\\text{ or }TH)=\\frac24=\\frac12.\n\\]\n\n\n1.4.2 Simple events\nThe complement \\(A^c\\) contains outcomes where \\(A\\) does not occur:\n\\[\nP(A^c)=1-P(A).\n\\]\nFor mutually exclusive events \\(A\\) and \\(B\\):\n\\[\nP(A\\text{ or }B)=P(A)+P(B).\n\\]\nFor independent events:\n\\[\nP(A\\text{ and }B)=P(A)P(B).\n\\]\n\nUse the complement\nIf the probability that an instrument fails on a given trial is \\(0.03\\), the probability it does not fail is\n\\[\n1-0.03=0.97.\n\\]\n\n\n\nCheck 1.4: What is the probability of at least one head in two fair coin flips?\n\n\nUse the complement. The only outcome with no heads is \\(TT\\), which has probability \\(1/4\\):\n\\[\nP(\\text{at least one head})=1-P(TT)=1-\\frac14=\\frac34.\n\\]"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#chapter-synthesis",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#chapter-synthesis",
+    "title": "Chapter 1: Mathematical Foundations",
+    "section": "Chapter synthesis",
+    "text": "Chapter synthesis\n\n\nREPRESENT\n\nQuantities\nMove between fractions, decimals, percentages, powers, and roots.\n\n\n\nREARRANGE\n\nFormulas\nUse algebra to isolate unknown quantities and evaluate statistical expressions.\n\n\n\nINTERPRET\n\nRelationships\nRead functions and graphs as statements about inputs, outputs, and change.\n\n\n\nREASON\n\nUncertainty\nDefine outcomes and events before applying probability rules."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#further-practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#further-practice",
+    "title": "Chapter 1: Mathematical Foundations",
+    "section": "Further practice",
+    "text": "Further practice\nThese optional resources provide additional practice. The lesson above is original course content and does not reproduce Khan Academy materials.\n\nArithmetic practice — Khan Academy\nAlgebra basics — Khan Academy\nFunctions — Khan Academy\nProbability library — Khan Academy\n\n\n← Chapter directory Continue to Lab 1 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/index.html",
+    "title": "Chapter 2: Introduction to Statistics",
+    "section": "",
+    "text": "Chapter 02 · Orientation\nIntroduction to Statistics\n\nOpen Lab 2 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/index.html#chapter-purpose",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/index.html#chapter-purpose",
+    "title": "Chapter 2: Introduction to Statistics",
+    "section": "Chapter purpose",
+    "text": "Chapter purpose\nLearn how statistical questions connect populations, samples, variables, numerical summaries, and visual evidence."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/index.html#topics",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/index.html#topics",
+    "title": "Chapter 2: Introduction to Statistics",
+    "section": "Topics",
+    "text": "Topics\n\n\n2.1\n\nTypes of data\nCategorical versus numerical; discrete versus continuous.\n\n\n\n2.2\n\nPopulation versus sample\nParameters, statistics, sampling, representativeness, and bias.\n\n\n\n2.3\n\nDescriptive statistics\nMean, median, mode, range, variance, and standard deviation.\n\n\n\n2.4\n\nData visualization\nHistograms, boxplots, distribution shape, center, spread, and unusual observations."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/index.html",
+    "title": "Chapter 4: Statistical Inference",
+    "section": "",
+    "text": "Chapter 04 · Core milestone\nStatistical Inference\n\nOpen Lab 4 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/index.html#chapter-purpose",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/index.html#chapter-purpose",
+    "title": "Chapter 4: Statistical Inference",
+    "section": "Chapter purpose",
+    "text": "Chapter purpose\nMove from describing observed data to reasoning about a population while making uncertainty and decision errors explicit."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/index.html#topics",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/index.html#topics",
+    "title": "Chapter 4: Statistical Inference",
+    "section": "Topics",
+    "text": "Topics\n\n\n4.1–4.2\n\nSampling distributions\nRepeated sampling, standard error, and the Central Limit Theorem.\n\n\n\n4.3\n\nConfidence intervals\nEstimate plausible values and communicate precision.\n\n\n\n4.4\n\nHypothesis testing\nNull and alternative hypotheses, test statistics, and p-values.\n\n\n\n4.5–4.6\n\nErrors and power\nType I and II errors, practical consequences, power, and sample size."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/index.html",
+    "title": "Chapter 6: Regression and Modeling",
+    "section": "",
+    "text": "Chapter 06 · Modeling\nRegression and Modeling\n\nOpen Lab 6 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/index.html#chapter-purpose",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/index.html#chapter-purpose",
+    "title": "Chapter 6: Regression and Modeling",
+    "section": "Chapter purpose",
+    "text": "Chapter purpose\nUse models to explain variation, estimate relationships, make predictions, and identify when assumptions limit a conclusion."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/index.html#topics",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/index.html#topics",
+    "title": "Chapter 6: Regression and Modeling",
+    "section": "Topics",
+    "text": "Topics\n\n\n6.1–6.2\n\nLinear regression\nSimple and multiple regression as extensions of comparisons and associations.\n\n\n\n6.3\n\nCoefficients\nInterpret intercepts, slopes, adjusted effects, interactions, and conditional effects.\n\n\n\n6.4\n\nDiagnostics\nInspect linearity, residual variation, influential observations, and dependence.\n\n\n\n6.5–6.6\n\nClassification and validation\nLogistic regression, prediction, overfitting, and model validation."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/index.html",
+    "title": "Chapter 8: Mathematical Statistics",
+    "section": "",
+    "text": "Chapter 08 · Optional but powerful\nMathematical Statistics\n\nOpen Lab 8 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/index.html#chapter-purpose",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/index.html#chapter-purpose",
+    "title": "Chapter 8: Mathematical Statistics",
+    "section": "Chapter purpose",
+    "text": "Chapter purpose\nStudy the mathematical structure that explains why statistical estimators behave as they do and when their guarantees apply."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/index.html#topics",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/index.html#topics",
+    "title": "Chapter 8: Mathematical Statistics",
+    "section": "Topics",
+    "text": "Topics\n\n\n8.1\n\nFormal probability\nProbability spaces, events, random variables, expectations, and variance.\n\n\n\n8.2\n\nLikelihood\nRepresent the support that observed data provide for parameter values.\n\n\n\n8.3\n\nEstimation theory\nMaximum likelihood, maximum a posteriori estimation, and estimator properties.\n\n\n\n8.4–8.5\n\nGeneralization and limits\nBias–variance tradeoff, consistency, limiting distributions, and asymptotics."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-4/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-4/index.html",
+    "title": "8.4 Bias–variance tradeoff",
+    "section": "",
+    "text": "Applied Statistics / Mathematical Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-4/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-4/index.html#learning-objectives",
+    "title": "8.4 Bias–variance tradeoff",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-4/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-4/index.html#key-ideas",
+    "title": "8.4 Bias–variance tradeoff",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-4/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-4/index.html#worked-example",
+    "title": "8.4 Bias–variance tradeoff",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-4/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-4/index.html#practice",
+    "title": "8.4 Bias–variance tradeoff",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-4/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-4/index.html#sources-and-further-reading",
+    "title": "8.4 Bias–variance tradeoff",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n8.3 ← Previous Chapter overview Next → 8.5"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-2/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-2/index.html",
+    "title": "8.2 Likelihood",
+    "section": "",
+    "text": "Applied Statistics / Mathematical Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-2/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-2/index.html#learning-objectives",
+    "title": "8.2 Likelihood",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-2/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-2/index.html#key-ideas",
+    "title": "8.2 Likelihood",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-2/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-2/index.html#worked-example",
+    "title": "8.2 Likelihood",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-2/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-2/index.html#practice",
+    "title": "8.2 Likelihood",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-2/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-2/index.html#sources-and-further-reading",
+    "title": "8.2 Likelihood",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n8.1 ← Previous Chapter overview Next → 8.3"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/index.html#topic-pages",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/index.html#topic-pages",
+    "title": "Chapter 8: Mathematical Statistics",
+    "section": "Topic pages",
+    "text": "Topic pages\nFollow the numbered topics in order. Nested items expand their parent topic.\n\n8.1 Formal probability theory\n8.2 Likelihood\n8.3 Estimation theory: MLE and MAP\n8.4 Bias–variance tradeoff\n8.5 Asymptotics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/index.html#develop-this-chapter",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/index.html#develop-this-chapter",
+    "title": "Chapter 8: Mathematical Statistics",
+    "section": "Develop this chapter",
+    "text": "Develop this chapter\nUse the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.\nDevelopment workspace\n\n← Chapter 7 Chapter directory →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-5/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-5/index.html",
+    "title": "7.5 Introduction to Bayesian statistics",
+    "section": "",
+    "text": "Applied Statistics / Modern and Applied Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-5/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-5/index.html#learning-objectives",
+    "title": "7.5 Introduction to Bayesian statistics",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-5/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-5/index.html#key-ideas",
+    "title": "7.5 Introduction to Bayesian statistics",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-5/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-5/index.html#worked-example",
+    "title": "7.5 Introduction to Bayesian statistics",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-5/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-5/index.html#practice",
+    "title": "7.5 Introduction to Bayesian statistics",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-5/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-5/index.html#sources-and-further-reading",
+    "title": "7.5 Introduction to Bayesian statistics",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n7.4 ← Previous Chapter overview Next → 7.6"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-3/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-3/index.html",
+    "title": "7.3 Cross-validation",
+    "section": "",
+    "text": "Applied Statistics / Modern and Applied Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-3/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-3/index.html#learning-objectives",
+    "title": "7.3 Cross-validation",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-3/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-3/index.html#key-ideas",
+    "title": "7.3 Cross-validation",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-3/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-3/index.html#worked-example",
+    "title": "7.3 Cross-validation",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-3/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-3/index.html#practice",
+    "title": "7.3 Cross-validation",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-3/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-3/index.html#sources-and-further-reading",
+    "title": "7.3 Cross-validation",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n7.2 ← Previous Chapter overview Next → 7.4"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-1/index.html",
+    "title": "7.1 Nonparametric methods",
+    "section": "",
+    "text": "Applied Statistics / Modern and Applied Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-1/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-1/index.html#learning-objectives",
+    "title": "7.1 Nonparametric methods",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-1/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-1/index.html#key-ideas",
+    "title": "7.1 Nonparametric methods",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-1/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-1/index.html#worked-example",
+    "title": "7.1 Nonparametric methods",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-1/index.html#practice",
+    "title": "7.1 Nonparametric methods",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-1/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-1/index.html#sources-and-further-reading",
+    "title": "7.1 Nonparametric methods",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\nChapter overview Next → 7.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-6/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-6/index.html",
+    "title": "6.6 Overfitting and model validation",
+    "section": "",
+    "text": "Applied Statistics / Regression and Modeling"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-6/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-6/index.html#learning-objectives",
+    "title": "6.6 Overfitting and model validation",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-6/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-6/index.html#key-ideas",
+    "title": "6.6 Overfitting and model validation",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-6/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-6/index.html#worked-example",
+    "title": "6.6 Overfitting and model validation",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-6/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-6/index.html#practice",
+    "title": "6.6 Overfitting and model validation",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-6/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-6/index.html#sources-and-further-reading",
+    "title": "6.6 Overfitting and model validation",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n6.5 ← Previous Chapter overview Continue to Lab 6 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-4/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-4/index.html",
+    "title": "6.4 Assumptions and diagnostics",
+    "section": "",
+    "text": "Applied Statistics / Regression and Modeling"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-4/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-4/index.html#learning-objectives",
+    "title": "6.4 Assumptions and diagnostics",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-4/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-4/index.html#key-ideas",
+    "title": "6.4 Assumptions and diagnostics",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-4/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-4/index.html#worked-example",
+    "title": "6.4 Assumptions and diagnostics",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-4/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-4/index.html#practice",
+    "title": "6.4 Assumptions and diagnostics",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-4/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-4/index.html#sources-and-further-reading",
+    "title": "6.4 Assumptions and diagnostics",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n6.3 ← Previous Chapter overview Next → 6.5"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-2/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-2/index.html",
+    "title": "6.2 Multiple regression",
+    "section": "",
+    "text": "Applied Statistics / Regression and Modeling"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-2/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-2/index.html#learning-objectives",
+    "title": "6.2 Multiple regression",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-2/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-2/index.html#key-ideas",
+    "title": "6.2 Multiple regression",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-2/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-2/index.html#worked-example",
+    "title": "6.2 Multiple regression",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-2/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-2/index.html#practice",
+    "title": "6.2 Multiple regression",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-2/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-2/index.html#sources-and-further-reading",
+    "title": "6.2 Multiple regression",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n6.1 ← Previous Chapter overview Next → 6.3"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/index.html#topic-pages",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/index.html#topic-pages",
+    "title": "Chapter 6: Regression and Modeling",
+    "section": "Topic pages",
+    "text": "Topic pages\nFollow the numbered topics in order. Nested items expand their parent topic.\n\n6.1 Simple linear regression\n6.2 Multiple regression\n6.3 Interpretation of coefficients\n6.4 Assumptions and diagnostics\n6.5 Logistic regression for binary outcomes\n6.6 Overfitting and model validation"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/index.html#develop-this-chapter",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/index.html#develop-this-chapter",
+    "title": "Chapter 6: Regression and Modeling",
+    "section": "Develop this chapter",
+    "text": "Develop this chapter\nUse the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.\nDevelopment workspace\n\n← Chapter 5 Chapter 7 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-3/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-3/index.html",
+    "title": "5.3 Chi-square tests",
+    "section": "",
+    "text": "Applied Statistics / Comparing Groups"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-3/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-3/index.html#learning-objectives",
+    "title": "5.3 Chi-square tests",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-3/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-3/index.html#key-ideas",
+    "title": "5.3 Chi-square tests",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-3/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-3/index.html#worked-example",
+    "title": "5.3 Chi-square tests",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-3/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-3/index.html#practice",
+    "title": "5.3 Chi-square tests",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-3/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-3/index.html#sources-and-further-reading",
+    "title": "5.3 Chi-square tests",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n5.2 ← Previous Chapter overview Next → 5.4"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-1/index.html",
+    "title": "5.1 One-sample, two-sample, and paired t-tests",
+    "section": "",
+    "text": "Applied Statistics / Comparing Groups"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-1/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-1/index.html#learning-objectives",
+    "title": "5.1 One-sample, two-sample, and paired t-tests",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-1/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-1/index.html#key-ideas",
+    "title": "5.1 One-sample, two-sample, and paired t-tests",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-1/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-1/index.html#worked-example",
+    "title": "5.1 One-sample, two-sample, and paired t-tests",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-1/index.html#practice",
+    "title": "5.1 One-sample, two-sample, and paired t-tests",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-1/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-1/index.html#sources-and-further-reading",
+    "title": "5.1 One-sample, two-sample, and paired t-tests",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\nChapter overview Next → 5.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-6/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-6/index.html",
+    "title": "4.6 Power and sample size",
+    "section": "",
+    "text": "Applied Statistics / Statistical Inference"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-6/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-6/index.html#learning-objectives",
+    "title": "4.6 Power and sample size",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-6/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-6/index.html#key-ideas",
+    "title": "4.6 Power and sample size",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-6/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-6/index.html#worked-example",
+    "title": "4.6 Power and sample size",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-6/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-6/index.html#practice",
+    "title": "4.6 Power and sample size",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-6/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-6/index.html#sources-and-further-reading",
+    "title": "4.6 Power and sample size",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n4.5 ← Previous Chapter overview Continue to Lab 4 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html",
+    "title": "4.4 Hypothesis testing",
+    "section": "",
+    "text": "Applied Statistics / Statistical Inference"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html#learning-objectives",
+    "title": "4.4 Hypothesis testing",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html#key-ideas",
+    "title": "4.4 Hypothesis testing",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html#subtopics",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html#subtopics",
+    "title": "4.4 Hypothesis testing",
+    "section": "Subtopics",
+    "text": "Subtopics\n\n4.4.1 Null versus alternative hypotheses\n4.4.2 P-values: what they mean—and what they do not mean"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html#worked-example",
+    "title": "4.4 Hypothesis testing",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html#practice",
+    "title": "4.4 Hypothesis testing",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4/index.html#sources-and-further-reading",
+    "title": "4.4 Hypothesis testing",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n4.3 ← Previous Chapter overview Next → 4.4.1"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-1/index.html",
+    "title": "4.4.1 Null versus alternative hypotheses",
+    "section": "",
+    "text": "Applied Statistics / Statistical Inference"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-1/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-1/index.html#learning-objectives",
+    "title": "4.4.1 Null versus alternative hypotheses",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-1/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-1/index.html#key-ideas",
+    "title": "4.4.1 Null versus alternative hypotheses",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-1/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-1/index.html#worked-example",
+    "title": "4.4.1 Null versus alternative hypotheses",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-1/index.html#practice",
+    "title": "4.4.1 Null versus alternative hypotheses",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-1/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-1/index.html#sources-and-further-reading",
+    "title": "4.4.1 Null versus alternative hypotheses",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n4.4 ← Previous Chapter overview Next → 4.4.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-2/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-2/index.html",
+    "title": "4.2 Central Limit Theorem—a major milestone",
+    "section": "",
+    "text": "Applied Statistics / Statistical Inference"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-2/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-2/index.html#learning-objectives",
+    "title": "4.2 Central Limit Theorem—a major milestone",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-2/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-2/index.html#key-ideas",
+    "title": "4.2 Central Limit Theorem—a major milestone",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-2/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-2/index.html#worked-example",
+    "title": "4.2 Central Limit Theorem—a major milestone",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-2/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-2/index.html#practice",
+    "title": "4.2 Central Limit Theorem—a major milestone",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-2/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-2/index.html#sources-and-further-reading",
+    "title": "4.2 Central Limit Theorem—a major milestone",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n4.1 ← Previous Chapter overview Next → 4.3"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/index.html#topic-pages",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/index.html#topic-pages",
+    "title": "Chapter 4: Statistical Inference",
+    "section": "Topic pages",
+    "text": "Topic pages\nFollow the numbered topics in order. Nested items expand their parent topic.\n\n4.1 Sampling distributions\n4.2 Central Limit Theorem—a major milestone\n4.3 Confidence intervals\n4.4 Hypothesis testing\n\n4.4.1 Null versus alternative hypotheses\n4.4.2 P-values: what they mean—and what they do not mean\n\n4.5 Type I and Type II errors\n4.6 Power and sample size"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/index.html#develop-this-chapter",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/index.html#develop-this-chapter",
+    "title": "Chapter 4: Statistical Inference",
+    "section": "Develop this chapter",
+    "text": "Develop this chapter\nUse the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.\nDevelopment workspace\n\n← Chapter 3 Chapter 5 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-2/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-2/index.html",
+    "title": "3.5.2 Continuous: uniform and normal",
+    "section": "",
+    "text": "Applied Statistics / Probability Basics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-2/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-2/index.html#learning-objectives",
+    "title": "3.5.2 Continuous: uniform and normal",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-2/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-2/index.html#key-ideas",
+    "title": "3.5.2 Continuous: uniform and normal",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-2/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-2/index.html#worked-example",
+    "title": "3.5.2 Continuous: uniform and normal",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-2/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-2/index.html#practice",
+    "title": "3.5.2 Continuous: uniform and normal",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-2/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-2/index.html#sources-and-further-reading",
+    "title": "3.5.2 Continuous: uniform and normal",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n3.5.1 ← Previous Chapter overview Continue to Lab 3 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-4/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-4/index.html",
+    "title": "3.4 Random variables",
+    "section": "",
+    "text": "Applied Statistics / Probability Basics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-4/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-4/index.html#learning-objectives",
+    "title": "3.4 Random variables",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-4/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-4/index.html#key-ideas",
+    "title": "3.4 Random variables",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-4/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-4/index.html#worked-example",
+    "title": "3.4 Random variables",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-4/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-4/index.html#practice",
+    "title": "3.4 Random variables",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-4/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-4/index.html#sources-and-further-reading",
+    "title": "3.4 Random variables",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n3.3 ← Previous Chapter overview Next → 3.5"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-2/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-2/index.html",
+    "title": "3.2 Conditional probability",
+    "section": "",
+    "text": "Applied Statistics / Probability Basics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-2/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-2/index.html#learning-objectives",
+    "title": "3.2 Conditional probability",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-2/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-2/index.html#key-ideas",
+    "title": "3.2 Conditional probability",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-2/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-2/index.html#worked-example",
+    "title": "3.2 Conditional probability",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-2/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-2/index.html#practice",
+    "title": "3.2 Conditional probability",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-2/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-2/index.html#sources-and-further-reading",
+    "title": "3.2 Conditional probability",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n3.1 ← Previous Chapter overview Next → 3.3"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/index.html#topic-pages",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/index.html#topic-pages",
+    "title": "Chapter 3: Probability Basics",
+    "section": "Topic pages",
+    "text": "Topic pages\nFollow the numbered topics in order. Nested items expand their parent topic.\n\n3.1 Probability rules and intuition\n3.2 Conditional probability\n3.3 Bayes’ theorem—conceptual first\n3.4 Random variables\n3.5 Probability distributions\n\n3.5.1 Discrete: Bernoulli, binomial, and Poisson\n3.5.2 Continuous: uniform and normal"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/index.html#develop-this-chapter",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/index.html#develop-this-chapter",
+    "title": "Chapter 3: Probability Basics",
+    "section": "Develop this chapter",
+    "text": "Develop this chapter\nUse the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.\nDevelopment workspace\n\n← Chapter 2 Chapter 4 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4-1/index.html",
+    "title": "2.4.1 Histograms and boxplots",
+    "section": "",
+    "text": "Applied Statistics / Introduction to Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4-1/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4-1/index.html#learning-objectives",
+    "title": "2.4.1 Histograms and boxplots",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4-1/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4-1/index.html#key-ideas",
+    "title": "2.4.1 Histograms and boxplots",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4-1/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4-1/index.html#worked-example",
+    "title": "2.4.1 Histograms and boxplots",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4-1/index.html#practice",
+    "title": "2.4.1 Histograms and boxplots",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4-1/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4-1/index.html#sources-and-further-reading",
+    "title": "2.4.1 Histograms and boxplots",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n2.4 ← Previous Chapter overview Continue to Lab 2 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-2/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-2/index.html",
+    "title": "2.3.2 Range, variance, and standard deviation",
+    "section": "",
+    "text": "Applied Statistics / Introduction to Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-2/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-2/index.html#learning-objectives",
+    "title": "2.3.2 Range, variance, and standard deviation",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-2/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-2/index.html#key-ideas",
+    "title": "2.3.2 Range, variance, and standard deviation",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-2/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-2/index.html#worked-example",
+    "title": "2.3.2 Range, variance, and standard deviation",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-2/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-2/index.html#practice",
+    "title": "2.3.2 Range, variance, and standard deviation",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-2/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-2/index.html#sources-and-further-reading",
+    "title": "2.3.2 Range, variance, and standard deviation",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n2.3.1 ← Previous Chapter overview Next → 2.4"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-2/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-2/index.html",
+    "title": "2.2 Population versus sample",
+    "section": "",
+    "text": "Applied Statistics / Introduction to Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-2/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-2/index.html#learning-objectives",
+    "title": "2.2 Population versus sample",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-2/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-2/index.html#key-ideas",
+    "title": "2.2 Population versus sample",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-2/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-2/index.html#worked-example",
+    "title": "2.2 Population versus sample",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-2/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-2/index.html#practice",
+    "title": "2.2 Population versus sample",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-2/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-2/index.html#sources-and-further-reading",
+    "title": "2.2 Population versus sample",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n2.1.2 ← Previous Chapter overview Next → 2.3"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-2/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-2/index.html",
+    "title": "2.1.2 Discrete versus continuous",
+    "section": "",
+    "text": "Applied Statistics / Introduction to Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-2/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-2/index.html#learning-objectives",
+    "title": "2.1.2 Discrete versus continuous",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-2/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-2/index.html#key-ideas",
+    "title": "2.1.2 Discrete versus continuous",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-2/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-2/index.html#worked-example",
+    "title": "2.1.2 Discrete versus continuous",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-2/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-2/index.html#practice",
+    "title": "2.1.2 Discrete versus continuous",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-2/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-2/index.html#sources-and-further-reading",
+    "title": "2.1.2 Discrete versus continuous",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n2.1.1 ← Previous Chapter overview Next → 2.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/index.html#topic-pages",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/index.html#topic-pages",
+    "title": "Chapter 2: Introduction to Statistics",
+    "section": "Topic pages",
+    "text": "Topic pages\nFollow the numbered topics in order. Nested items expand their parent topic.\n\n2.1 Types of data\n\n2.1.1 Categorical versus numerical\n2.1.2 Discrete versus continuous\n\n2.2 Population versus sample\n2.3 Descriptive statistics\n\n2.3.1 Mean, median, and mode\n2.3.2 Range, variance, and standard deviation\n\n2.4 Data visualizations\n\n2.4.1 Histograms and boxplots"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/index.html#develop-this-chapter",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/index.html#develop-this-chapter",
+    "title": "Chapter 2: Introduction to Statistics",
+    "section": "Develop this chapter",
+    "text": "Develop this chapter\nUse the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.\nDevelopment workspace\nThis page is ready for detailed lessons, worked examples, visual demonstrations, knowledge checks, and links to datasets.\n\n← Chapter 1 Chapter 3 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html",
+    "title": "1.4.2 Simple events",
+    "section": "",
+    "text": "Applied Statistics / Mathematical Foundations"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html#learning-goal",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html#learning-goal",
+    "title": "1.4.2 Simple events",
+    "section": "Learning goal",
+    "text": "Learning goal\nIdentify events and complements and check when addition and multiplication rules apply."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html#learn-with-khan-academy",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html#learn-with-khan-academy",
+    "title": "1.4.2 Simple events",
+    "section": "Learn with Khan Academy",
+    "text": "Learn with Khan Academy\nUse these external lessons alongside the course explanation below.\n\nProbability: the basics — Khan Academy: Identify the sample space and distinguish an outcome from an event.1"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html#course-explanation",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html#course-explanation",
+    "title": "1.4.2 Simple events",
+    "section": "Course explanation",
+    "text": "Course explanation\nThe complement \\(A^c\\) contains outcomes where \\(A\\) does not occur:\n\\[\nP(A^c)=1-P(A).\n\\]\nFor mutually exclusive events \\(A\\) and \\(B\\):\n\\[\nP(A\\text{ or }B)=P(A)+P(B).\n\\]\nFor independent events:\n\\[\nP(A\\text{ and }B)=P(A)P(B).\n\\]\n\nUse the complement\nIf the probability that an instrument fails on a given trial is \\(0.03\\), the probability it does not fail is\n\\[\n1-0.03=0.97.\n\\]\n\n\n\nCheck 1.4: What is the probability of at least one head in two fair coin flips?\n\n\nUse the complement. The only outcome with no heads is \\(TT\\), which has probability \\(1/4\\):\n\\[\nP(\\text{at least one head})=1-P(TT)=1-\\frac14=\\frac34.\n\\]"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html#practice",
+    "title": "1.4.2 Simple events",
+    "section": "Practice",
+    "text": "Practice\nFor a fair die, let \\(A\\) mean a result above 4. Find \\(P(A)\\) and \\(P(A^c)\\).\n\n\nShow answer\n\n\n\\(A=\\{5,6\\}\\) gives \\(P(A)=2/6=1/3\\). The complement has probability \\(1-1/3=2/3\\)."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html#sources",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html#sources",
+    "title": "1.4.2 Simple events",
+    "section": "Sources",
+    "text": "Sources\nThe Khan Academy lessons are linked study resources. Course explanations, statistical examples, and practice prompts on this page are original course material.\n\n1.4.1 ← Previous Chapter overview Continue to Lab 1 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html#footnotes",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-2/index.html#footnotes",
+    "title": "1.4.2 Simple events",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nKhan Academy. (n.d.). Probability: the basics. Accessed December 4, 2026.↩︎"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html",
+    "title": "1.3 Functions and graphs",
+    "section": "",
+    "text": "Applied Statistics / Mathematical Foundations"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html#learning-goal",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html#learning-goal",
+    "title": "1.3 Functions and graphs",
+    "section": "Learning goal",
+    "text": "Learning goal\nEvaluate a function and interpret axes, slope, and intercepts with their units."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html#learn-with-khan-academy",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html#learn-with-khan-academy",
+    "title": "1.3 Functions and graphs",
+    "section": "Learn with Khan Academy",
+    "text": "Learn with Khan Academy\nUse these external lessons alongside the course explanation below.\n\nFunctions — Khan Academy: Review function notation and evaluating functions from equations and graphs.1\nGraphing lines and slope — Khan Academy: Practice reading intercepts and slope before interpreting a fitted line.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html#course-explanation",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html#course-explanation",
+    "title": "1.3 Functions and graphs",
+    "section": "Course explanation",
+    "text": "Course explanation\nA function maps each permitted input to exactly one output. We write \\(y=f(x)\\).\n\nLinear functions\nThe equation\n\\[\ny=\\beta_0+\\beta_1x\n\\]\ndescribes a straight line. The intercept \\(\\beta_0\\) is the expected value of \\(y\\) when \\(x=0\\). The slope \\(\\beta_1\\) is the expected change in \\(y\\) for a one-unit increase in \\(x\\).\n\nInterpreting a model\nFor \\(\\widehat{Score}=62+3.5(Hours)\\):\n\nThe predicted score at zero study hours is 62.\nEach additional study hour is associated with a 3.5-point increase in the predicted score.\nAt 4 hours, the predicted score is \\(62+3.5(4)=76\\).\n\n\n\n\nReading a graph\nBefore interpreting a graph, ask:\n\nWhat quantities are on the axes?\nWhat are their units and scales?\nDoes the graph show individual observations, summaries, or model predictions?\nIs the relationship increasing, decreasing, curved, clustered, or interrupted by outliers?\nDoes the graph support description, prediction, or a causal conclusion?\n\n\n\nCheck 1.3: In \\(\\hat y=18-0.7x\\), what does the slope mean?\n\n\nFor every one-unit increase in \\(x\\), the predicted value of \\(y\\) decreases by 0.7 units. The negative sign indicates the direction."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html#practice",
+    "title": "1.3 Functions and graphs",
+    "section": "Practice",
+    "text": "Practice\nFor \\(f(x)=10+2x\\), find \\(f(3)\\) and explain the slope.\n\n\nShow answer\n\n\n\\(f(3)=16\\). Each one-unit increase in the input adds 2 units to the output."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html#sources",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html#sources",
+    "title": "1.3 Functions and graphs",
+    "section": "Sources",
+    "text": "Sources\nThe Khan Academy lessons are linked study resources. Course explanations, statistical examples, and practice prompts on this page are original course material.\n\n1.2 ← Previous Chapter overview Next → 1.4"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html#footnotes",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-3/index.html#footnotes",
+    "title": "1.3 Functions and graphs",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nKhan Academy. (n.d.). Functions. Accessed December 4, 2026.↩︎\nKhan Academy. (n.d.). Graphing lines and slope. Accessed December 4, 2026.↩︎"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html",
+    "title": "1.1 Fractions, percentages, and exponents",
+    "section": "",
+    "text": "Applied Statistics / Mathematical Foundations"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html#learning-goal",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html#learning-goal",
+    "title": "1.1 Fractions, percentages, and exponents",
+    "section": "Learning goal",
+    "text": "Learning goal\nConvert fractions to decimals and percentages, explain percentage change, and evaluate powers and roots."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html#learn-with-khan-academy",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html#learn-with-khan-academy",
+    "title": "1.1 Fractions, percentages, and exponents",
+    "section": "Learn with Khan Academy",
+    "text": "Learn with Khan Academy\nUse these external lessons alongside the course explanation below.\n\nUnderstand fractions — Khan Academy: Review fraction models and equivalent fractions.1\nIntro to exponents — Khan Academy: Review bases and exponents, then write a power as repeated multiplication.2\nIntro to percents — Khan Academy: Connect a percentage to an amount per hundred.3"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html#course-explanation",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html#course-explanation",
+    "title": "1.1 Fractions, percentages, and exponents",
+    "section": "Course explanation",
+    "text": "Course explanation\n\nFractions and proportions\nA fraction represents a part relative to a whole. A proportion states that two ratios are equal.\n\\[\n\\frac{a}{b}=\\frac{c}{d}\n\\]\nCross-multiplication gives \\(ad=bc\\), which lets us solve for an unknown quantity.\n\nStatistical example\nIn a sample of 80 observations, 28 belong to category A. The sample proportion is\n\\[\n\\hat p=\\frac{28}{80}=0.35.\n\\]\nThis can be reported as a decimal, \\(0.35\\), or a percentage, \\(35\\%\\).\n\n\n\nPercentages and percentage change\nTo convert a proportion to a percentage, multiply by 100. Percentage change compares the change to the original value:\n\\[\n\\text{Percentage change}=\\frac{\\text{new}-\\text{original}}{\\text{original}}\\times100\\%.\n\\]\nIf a group mean increases from 40 to 46, the absolute increase is 6 and the percentage increase is\n\\[\n\\frac{46-40}{40}\\times100\\%=15\\%.\n\\]\nAn increase of 6 points and an increase of 15% describe the same change using different scales.\n\n\nExponents and roots\nExponents describe repeated multiplication. Roots reverse exponentiation.\n\n\\(a^m a^n=a^{m+n}\\)    ·    \\(\\frac{a^m}{a^n}=a^{m-n}\\)    ·    \\((a^m)^n=a^{mn}\\)    ·    \\(a^{-n}=\\frac{1}{a^n}\\)\n\nSquare roots appear throughout statistics. For example, the standard error of a mean is\n\\[\nSE_{\\bar x}=\\frac{s}{\\sqrt n}.\n\\]\nWhen \\(s=12\\) and \\(n=36\\), \\(SE=12/6=2\\).\n\n\nCheck 1.1: A sample contains 45 successes among 120 observations. What percentage are successes?\n\n\n\\(\\hat p=45/120=0.375\\). Multiplying by 100 gives 37.5%."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html#practice",
+    "title": "1.1 Fractions, percentages, and exponents",
+    "section": "Practice",
+    "text": "Practice\nA response rate rises from 20% to 25%. Give the change in percentage points and the relative percentage increase.\n\n\nShow answer\n\n\nThe change is 5 percentage points. Relative to 20%, the increase is \\((25-20)/20=0.25\\), or 25%."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html#sources",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html#sources",
+    "title": "1.1 Fractions, percentages, and exponents",
+    "section": "Sources",
+    "text": "Sources\nThe Khan Academy lessons are linked study resources. Course explanations, statistical examples, and practice prompts on this page are original course material.\n\nChapter overview Next → 1.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html#footnotes",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-1/index.html#footnotes",
+    "title": "1.1 Fractions, percentages, and exponents",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nKhan Academy. (n.d.). Understand fractions. Accessed December 4, 2026.↩︎\nKhan Academy. (n.d.). Intro to exponents. Accessed December 4, 2026.↩︎\nKhan Academy. (n.d.). Intro to percents. Accessed December 4, 2026.↩︎"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#topic-pages",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#topic-pages",
+    "title": "Chapter 1: Mathematical Foundations",
+    "section": "Topic pages",
+    "text": "Topic pages\nFollow the numbered topics in order. Nested items expand their parent topic.\n\n1.1 Fractions, percentages, and exponents\n1.2 Basic algebra\n1.3 Functions and graphs\n1.4 Introduction to probability\n\n1.4.1 Coin flip\n1.4.2 Simple events"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#khan-academy-study-guide",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/index.html#khan-academy-study-guide",
+    "title": "Chapter 1: Mathematical Foundations",
+    "section": "Khan Academy study guide",
+    "text": "Khan Academy study guide\nEach topic page includes a guided Khan Academy reading or video, a course explanation, practice, and source citations. Start with 1.1 Fractions, percentages, and exponents and continue in order. The chapter explanation above is original course material.\nAdditional course libraries:\n\nArithmetic practice — Khan Academy\nAlgebra basics — Khan Academy\nFunctions — Khan Academy\nProbability library — Khan Academy\n\n\n← Chapter directory Continue to Lab 1 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html",
+    "title": "1.2 Basic algebra",
+    "section": "",
+    "text": "Applied Statistics / Mathematical Foundations"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html#learning-goal",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html#learning-goal",
+    "title": "1.2 Basic algebra",
+    "section": "Learning goal",
+    "text": "Learning goal\nEvaluate expressions, solve equations, and rearrange formulas used in statistics."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html#learn-with-khan-academy",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html#learn-with-khan-academy",
+    "title": "1.2 Basic algebra",
+    "section": "Learn with Khan Academy",
+    "text": "Learn with Khan Academy\nUse these external lessons alongside the course explanation below.\n\nLinear equations and inequalities — Khan Academy: Work through one-step and two-step equations before equations with variables on both sides.1\nFoundations — Khan Academy: Review signed numbers and order of operations before rearranging a statistical formula.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html#course-explanation",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html#course-explanation",
+    "title": "1.2 Basic algebra",
+    "section": "Course explanation",
+    "text": "Course explanation\n\nOrder of operations\nEvaluate expressions in this order: grouping symbols, exponents, multiplication and division, then addition and subtraction.\nFor \\(3+2(5-1)^2\\):\n\\[\n3+2(4)^2=3+2(16)=35.\n\\]\n\n\nSolving equations\nAn equation stays balanced when the same valid operation is applied to both sides.\n\nSolve for an unknown mean\nSuppose the standardized score is \\(z=1.5\\), the raw score is \\(x=86\\), and the standard deviation is \\(s=8\\):\n\\[\nz=\\frac{x-\\bar x}{s}.\n\\]\nSubstitute and solve:\n\\[\n1.5=\\frac{86-\\bar x}{8}\n\\quad\\Rightarrow\\quad\n12=86-\\bar x\n\\quad\\Rightarrow\\quad\n\\bar x=74.\n\\]\n\n\n\nSummation notation\nThe symbol \\(\\sum\\) tells us to add a sequence of values. For observations \\(x_1,x_2,\\ldots,x_n\\),\n\\[\n\\sum_{i=1}^{n}x_i=x_1+x_2+\\cdots+x_n.\n\\]\nThe sample mean is\n\\[\n\\bar x=\\frac{1}{n}\\sum_{i=1}^{n}x_i.\n\\]\nFor scores \\(4,7,8,11\\), the mean is \\((4+7+8+11)/4=7.5\\).\n\n\nCheck 1.2: Rearrange \\(SE=s/\\sqrt n\\) to solve for \\(n\\).\n\n\nMultiply by \\(\\sqrt n\\), divide by \\(SE\\), and square both sides:\n\\[\n\\sqrt n=\\frac{s}{SE}\n\\quad\\Rightarrow\\quad\nn=\\left(\\frac{s}{SE}\\right)^2.\n\\]"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html#practice",
+    "title": "1.2 Basic algebra",
+    "section": "Practice",
+    "text": "Practice\nIf \\(z=(x-m)/s\\), solve for \\(x\\) and evaluate it at \\(z=2\\), \\(m=50\\), and \\(s=6\\).\n\n\nShow answer\n\n\n\\(x=m+zs=50+2(6)=62\\)."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html#sources",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html#sources",
+    "title": "1.2 Basic algebra",
+    "section": "Sources",
+    "text": "Sources\nThe Khan Academy lessons are linked study resources. Course explanations, statistical examples, and practice prompts on this page are original course material.\n\n1.1 ← Previous Chapter overview Next → 1.3"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html#footnotes",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-2/index.html#footnotes",
+    "title": "1.2 Basic algebra",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nKhan Academy. (n.d.). Linear equations and inequalities. Accessed December 4, 2026.↩︎\nKhan Academy. (n.d.). Foundations. Accessed December 4, 2026.↩︎"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html",
+    "title": "1.4.1 Coin flip",
+    "section": "",
+    "text": "Applied Statistics / Mathematical Foundations"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html#learning-goal",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html#learning-goal",
+    "title": "1.4.1 Coin flip",
+    "section": "Learning goal",
+    "text": "Learning goal\nList ordered outcomes for independent fair coin flips and calculate event probabilities."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html#learn-with-khan-academy",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html#learn-with-khan-academy",
+    "title": "1.4.1 Coin flip",
+    "section": "Learn with Khan Academy",
+    "text": "Learn with Khan Academy\nUse these external lessons alongside the course explanation below.\n\nExample: All the ways you can flip a coin — Khan Academy: Pause before the answer and list the ordered outcomes yourself.1"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html#course-explanation",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html#course-explanation",
+    "title": "1.4.1 Coin flip",
+    "section": "Course explanation",
+    "text": "Course explanation\nFor one fair coin flip, \\(S=\\{H,T\\}\\), and\n\\[\nP(H)=P(T)=\\frac12.\n\\]\nFor two independent fair flips, \\(S=\\{HH,HT,TH,TT\\}\\). The probability of exactly one head is\n\\[\nP(HT\\text{ or }TH)=\\frac24=\\frac12.\n\\]"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html#practice",
+    "title": "1.4.1 Coin flip",
+    "section": "Practice",
+    "text": "Practice\nIn two independent fair flips, what is the probability of exactly one tail?\n\n\nShow answer\n\n\nThe four equally likely outcomes are HH, HT, TH, and TT. HT and TH satisfy the event, so the probability is \\(2/4=1/2\\)."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html#sources",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html#sources",
+    "title": "1.4.1 Coin flip",
+    "section": "Sources",
+    "text": "Sources\nThe Khan Academy lessons are linked study resources. Course explanations, statistical examples, and practice prompts on this page are original course material.\n\n1.4 ← Previous Chapter overview Next → 1.4.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html#footnotes",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4-1/index.html#footnotes",
+    "title": "1.4.1 Coin flip",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nKhan Academy. (n.d.). Example: All the ways you can flip a coin. Accessed December 4, 2026.↩︎"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html",
+    "title": "1.4 Introduction to probability",
+    "section": "",
+    "text": "Applied Statistics / Mathematical Foundations"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#learning-goal",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#learning-goal",
+    "title": "1.4 Introduction to probability",
+    "section": "Learning goal",
+    "text": "Learning goal\nDefine a sample space, distinguish events from outcomes, and calculate simple probabilities."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#learn-with-khan-academy",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#learn-with-khan-academy",
+    "title": "1.4 Introduction to probability",
+    "section": "Learn with Khan Academy",
+    "text": "Learn with Khan Academy\nUse these external lessons alongside the course explanation below.\n\nProbability: the basics — Khan Academy: Begin with outcomes and events, then connect an event to its probability.1\nExample: All the ways you can flip a coin — Khan Academy: List ordered outcomes and identify the ones that satisfy the event.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#course-explanation",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#course-explanation",
+    "title": "1.4 Introduction to probability",
+    "section": "Course explanation",
+    "text": "Course explanation\nProbability quantifies uncertainty on a scale from 0 to 1.\n\\[\n0\\leq P(A)\\leq1.\n\\]\nThe sample space contains every possible outcome. An event is a collection of outcomes within that sample space.\n\n1.4.1 Coin flips\nFor one fair coin flip, \\(S=\\{H,T\\}\\), and\n\\[\nP(H)=P(T)=\\frac12.\n\\]\nFor two independent fair flips, \\(S=\\{HH,HT,TH,TT\\}\\). The probability of exactly one head is\n\\[\nP(HT\\text{ or }TH)=\\frac24=\\frac12.\n\\]\n\n\n1.4.2 Simple events\nThe complement \\(A^c\\) contains outcomes where \\(A\\) does not occur:\n\\[\nP(A^c)=1-P(A).\n\\]\nFor mutually exclusive events \\(A\\) and \\(B\\):\n\\[\nP(A\\text{ or }B)=P(A)+P(B).\n\\]\nFor independent events:\n\\[\nP(A\\text{ and }B)=P(A)P(B).\n\\]\n\nUse the complement\nIf the probability that an instrument fails on a given trial is \\(0.03\\), the probability it does not fail is\n\\[\n1-0.03=0.97.\n\\]\n\n\n\nCheck 1.4: What is the probability of at least one head in two fair coin flips?\n\n\nUse the complement. The only outcome with no heads is \\(TT\\), which has probability \\(1/4\\):\n\\[\nP(\\text{at least one head})=1-P(TT)=1-\\frac14=\\frac34.\n\\]"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#explore-the-subtopics",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#explore-the-subtopics",
+    "title": "1.4 Introduction to probability",
+    "section": "Explore the subtopics",
+    "text": "Explore the subtopics\n\n1.4.1 Coin flip\n1.4.2 Simple events"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#practice",
+    "title": "1.4 Introduction to probability",
+    "section": "Practice",
+    "text": "Practice\nFor a fair six-sided die, find the probability of an even number and its complement.\n\n\nShow answer\n\n\nThe even outcomes are \\(\\{2,4,6\\}\\), so the probability is \\(3/6=1/2\\). Its complement also has probability \\(1/2\\)."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#sources",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#sources",
+    "title": "1.4 Introduction to probability",
+    "section": "Sources",
+    "text": "Sources\nThe Khan Academy lessons are linked study resources. Course explanations, statistical examples, and practice prompts on this page are original course material.\n\n1.3 ← Previous Chapter overview Next → 1.4.1"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#footnotes",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-01/topic-1-4/index.html#footnotes",
+    "title": "1.4 Introduction to probability",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nKhan Academy. (n.d.). Probability: the basics. Accessed December 4, 2026.↩︎\nKhan Academy. (n.d.). Example: All the ways you can flip a coin. Accessed December 4, 2026.↩︎"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-1/index.html",
+    "title": "2.1.1 Categorical versus numerical",
+    "section": "",
+    "text": "Applied Statistics / Introduction to Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-1/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-1/index.html#learning-objectives",
+    "title": "2.1.1 Categorical versus numerical",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-1/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-1/index.html#key-ideas",
+    "title": "2.1.1 Categorical versus numerical",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-1/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-1/index.html#worked-example",
+    "title": "2.1.1 Categorical versus numerical",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-1/index.html#practice",
+    "title": "2.1.1 Categorical versus numerical",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-1/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1-1/index.html#sources-and-further-reading",
+    "title": "2.1.1 Categorical versus numerical",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n2.1 ← Previous Chapter overview Next → 2.1.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html",
+    "title": "2.1 Types of data",
+    "section": "",
+    "text": "Applied Statistics / Introduction to Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html#learning-objectives",
+    "title": "2.1 Types of data",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html#key-ideas",
+    "title": "2.1 Types of data",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html#subtopics",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html#subtopics",
+    "title": "2.1 Types of data",
+    "section": "Subtopics",
+    "text": "Subtopics\n\n2.1.1 Categorical versus numerical\n2.1.2 Discrete versus continuous"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html#worked-example",
+    "title": "2.1 Types of data",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html#practice",
+    "title": "2.1 Types of data",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-1/index.html#sources-and-further-reading",
+    "title": "2.1 Types of data",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\nChapter overview Next → 2.1.1"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-1/index.html",
+    "title": "2.3.1 Mean, median, and mode",
+    "section": "",
+    "text": "Applied Statistics / Introduction to Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-1/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-1/index.html#learning-objectives",
+    "title": "2.3.1 Mean, median, and mode",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-1/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-1/index.html#key-ideas",
+    "title": "2.3.1 Mean, median, and mode",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-1/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-1/index.html#worked-example",
+    "title": "2.3.1 Mean, median, and mode",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-1/index.html#practice",
+    "title": "2.3.1 Mean, median, and mode",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-1/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3-1/index.html#sources-and-further-reading",
+    "title": "2.3.1 Mean, median, and mode",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n2.3 ← Previous Chapter overview Next → 2.3.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html",
+    "title": "2.3 Descriptive statistics",
+    "section": "",
+    "text": "Applied Statistics / Introduction to Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html#learning-objectives",
+    "title": "2.3 Descriptive statistics",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html#key-ideas",
+    "title": "2.3 Descriptive statistics",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html#subtopics",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html#subtopics",
+    "title": "2.3 Descriptive statistics",
+    "section": "Subtopics",
+    "text": "Subtopics\n\n2.3.1 Mean, median, and mode\n2.3.2 Range, variance, and standard deviation"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html#worked-example",
+    "title": "2.3 Descriptive statistics",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html#practice",
+    "title": "2.3 Descriptive statistics",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-3/index.html#sources-and-further-reading",
+    "title": "2.3 Descriptive statistics",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n2.2 ← Previous Chapter overview Next → 2.3.1"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html",
+    "title": "2.4 Data visualizations",
+    "section": "",
+    "text": "Applied Statistics / Introduction to Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html#learning-objectives",
+    "title": "2.4 Data visualizations",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html#key-ideas",
+    "title": "2.4 Data visualizations",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html#subtopics",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html#subtopics",
+    "title": "2.4 Data visualizations",
+    "section": "Subtopics",
+    "text": "Subtopics\n\n2.4.1 Histograms and boxplots"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html#worked-example",
+    "title": "2.4 Data visualizations",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html#practice",
+    "title": "2.4 Data visualizations",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-02/topic-2-4/index.html#sources-and-further-reading",
+    "title": "2.4 Data visualizations",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n2.3.2 ← Previous Chapter overview Next → 2.4.1"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-1/index.html",
+    "title": "3.1 Probability rules and intuition",
+    "section": "",
+    "text": "Applied Statistics / Probability Basics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-1/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-1/index.html#learning-objectives",
+    "title": "3.1 Probability rules and intuition",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-1/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-1/index.html#key-ideas",
+    "title": "3.1 Probability rules and intuition",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-1/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-1/index.html#worked-example",
+    "title": "3.1 Probability rules and intuition",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-1/index.html#practice",
+    "title": "3.1 Probability rules and intuition",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-1/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-1/index.html#sources-and-further-reading",
+    "title": "3.1 Probability rules and intuition",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\nChapter overview Next → 3.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-3/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-3/index.html",
+    "title": "3.3 Bayes’ theorem—conceptual first",
+    "section": "",
+    "text": "Applied Statistics / Probability Basics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-3/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-3/index.html#learning-objectives",
+    "title": "3.3 Bayes’ theorem—conceptual first",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-3/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-3/index.html#key-ideas",
+    "title": "3.3 Bayes’ theorem—conceptual first",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-3/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-3/index.html#worked-example",
+    "title": "3.3 Bayes’ theorem—conceptual first",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-3/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-3/index.html#practice",
+    "title": "3.3 Bayes’ theorem—conceptual first",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-3/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-3/index.html#sources-and-further-reading",
+    "title": "3.3 Bayes’ theorem—conceptual first",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n3.2 ← Previous Chapter overview Next → 3.4"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-1/index.html",
+    "title": "3.5.1 Discrete: Bernoulli, binomial, and Poisson",
+    "section": "",
+    "text": "Applied Statistics / Probability Basics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-1/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-1/index.html#learning-objectives",
+    "title": "3.5.1 Discrete: Bernoulli, binomial, and Poisson",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-1/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-1/index.html#key-ideas",
+    "title": "3.5.1 Discrete: Bernoulli, binomial, and Poisson",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-1/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-1/index.html#worked-example",
+    "title": "3.5.1 Discrete: Bernoulli, binomial, and Poisson",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-1/index.html#practice",
+    "title": "3.5.1 Discrete: Bernoulli, binomial, and Poisson",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-1/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5-1/index.html#sources-and-further-reading",
+    "title": "3.5.1 Discrete: Bernoulli, binomial, and Poisson",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n3.5 ← Previous Chapter overview Next → 3.5.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html",
+    "title": "3.5 Probability distributions",
+    "section": "",
+    "text": "Applied Statistics / Probability Basics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html#learning-objectives",
+    "title": "3.5 Probability distributions",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html#key-ideas",
+    "title": "3.5 Probability distributions",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html#subtopics",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html#subtopics",
+    "title": "3.5 Probability distributions",
+    "section": "Subtopics",
+    "text": "Subtopics\n\n3.5.1 Discrete: Bernoulli, binomial, and Poisson\n3.5.2 Continuous: uniform and normal"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html#worked-example",
+    "title": "3.5 Probability distributions",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html#practice",
+    "title": "3.5 Probability distributions",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-03/topic-3-5/index.html#sources-and-further-reading",
+    "title": "3.5 Probability distributions",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n3.4 ← Previous Chapter overview Next → 3.5.1"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-1/index.html",
+    "title": "4.1 Sampling distributions",
+    "section": "",
+    "text": "Applied Statistics / Statistical Inference"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-1/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-1/index.html#learning-objectives",
+    "title": "4.1 Sampling distributions",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-1/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-1/index.html#key-ideas",
+    "title": "4.1 Sampling distributions",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-1/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-1/index.html#worked-example",
+    "title": "4.1 Sampling distributions",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-1/index.html#practice",
+    "title": "4.1 Sampling distributions",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-1/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-1/index.html#sources-and-further-reading",
+    "title": "4.1 Sampling distributions",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\nChapter overview Next → 4.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-3/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-3/index.html",
+    "title": "4.3 Confidence intervals",
+    "section": "",
+    "text": "Applied Statistics / Statistical Inference"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-3/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-3/index.html#learning-objectives",
+    "title": "4.3 Confidence intervals",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-3/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-3/index.html#key-ideas",
+    "title": "4.3 Confidence intervals",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-3/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-3/index.html#worked-example",
+    "title": "4.3 Confidence intervals",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-3/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-3/index.html#practice",
+    "title": "4.3 Confidence intervals",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-3/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-3/index.html#sources-and-further-reading",
+    "title": "4.3 Confidence intervals",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n4.2 ← Previous Chapter overview Next → 4.4"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-2/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-2/index.html",
+    "title": "4.4.2 P-values: what they mean—and what they do not mean",
+    "section": "",
+    "text": "Applied Statistics / Statistical Inference"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-2/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-2/index.html#learning-objectives",
+    "title": "4.4.2 P-values: what they mean—and what they do not mean",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-2/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-2/index.html#key-ideas",
+    "title": "4.4.2 P-values: what they mean—and what they do not mean",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-2/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-2/index.html#worked-example",
+    "title": "4.4.2 P-values: what they mean—and what they do not mean",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-2/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-2/index.html#practice",
+    "title": "4.4.2 P-values: what they mean—and what they do not mean",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-2/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-4-2/index.html#sources-and-further-reading",
+    "title": "4.4.2 P-values: what they mean—and what they do not mean",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\nSupplementary video: P-values: what they mean—and what they do not mean\n\n\n\n4.4.1 ← Previous Chapter overview Next → 4.5"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-5/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-5/index.html",
+    "title": "4.5 Type I and Type II errors",
+    "section": "",
+    "text": "Applied Statistics / Statistical Inference"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-5/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-5/index.html#learning-objectives",
+    "title": "4.5 Type I and Type II errors",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-5/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-5/index.html#key-ideas",
+    "title": "4.5 Type I and Type II errors",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-5/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-5/index.html#worked-example",
+    "title": "4.5 Type I and Type II errors",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-5/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-5/index.html#practice",
+    "title": "4.5 Type I and Type II errors",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-5/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-04/topic-4-5/index.html#sources-and-further-reading",
+    "title": "4.5 Type I and Type II errors",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n4.4.2 ← Previous Chapter overview Next → 4.6"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/index.html#topic-pages",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/index.html#topic-pages",
+    "title": "Chapter 5: Comparing Groups",
+    "section": "Topic pages",
+    "text": "Topic pages\nFollow the numbered topics in order. Nested items expand their parent topic.\n\n5.1 One-sample, two-sample, and paired t-tests\n5.2 One-way and two-way ANOVA\n5.3 Chi-square tests\n5.4 Correlation versus causation"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/index.html#develop-this-chapter",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/index.html#develop-this-chapter",
+    "title": "Chapter 5: Comparing Groups",
+    "section": "Develop this chapter",
+    "text": "Develop this chapter\nUse the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.\nDevelopment workspace\n\n← Chapter 4 Chapter 6 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-2/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-2/index.html",
+    "title": "5.2 One-way and two-way ANOVA",
+    "section": "",
+    "text": "Applied Statistics / Comparing Groups"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-2/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-2/index.html#learning-objectives",
+    "title": "5.2 One-way and two-way ANOVA",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-2/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-2/index.html#key-ideas",
+    "title": "5.2 One-way and two-way ANOVA",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-2/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-2/index.html#worked-example",
+    "title": "5.2 One-way and two-way ANOVA",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-2/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-2/index.html#practice",
+    "title": "5.2 One-way and two-way ANOVA",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-2/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-2/index.html#sources-and-further-reading",
+    "title": "5.2 One-way and two-way ANOVA",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n5.1 ← Previous Chapter overview Next → 5.3"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-4/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-4/index.html",
+    "title": "5.4 Correlation versus causation",
+    "section": "",
+    "text": "Applied Statistics / Comparing Groups"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-4/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-4/index.html#learning-objectives",
+    "title": "5.4 Correlation versus causation",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-4/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-4/index.html#key-ideas",
+    "title": "5.4 Correlation versus causation",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-4/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-4/index.html#worked-example",
+    "title": "5.4 Correlation versus causation",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-4/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-4/index.html#practice",
+    "title": "5.4 Correlation versus causation",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-4/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-05/topic-5-4/index.html#sources-and-further-reading",
+    "title": "5.4 Correlation versus causation",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n5.3 ← Previous Chapter overview Continue to Lab 5 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-1/index.html",
+    "title": "6.1 Simple linear regression",
+    "section": "",
+    "text": "Applied Statistics / Regression and Modeling"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-1/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-1/index.html#learning-objectives",
+    "title": "6.1 Simple linear regression",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-1/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-1/index.html#key-ideas",
+    "title": "6.1 Simple linear regression",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-1/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-1/index.html#worked-example",
+    "title": "6.1 Simple linear regression",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-1/index.html#practice",
+    "title": "6.1 Simple linear regression",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-1/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-1/index.html#sources-and-further-reading",
+    "title": "6.1 Simple linear regression",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\nChapter overview Next → 6.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-3/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-3/index.html",
+    "title": "6.3 Interpretation of coefficients",
+    "section": "",
+    "text": "Applied Statistics / Regression and Modeling"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-3/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-3/index.html#learning-objectives",
+    "title": "6.3 Interpretation of coefficients",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-3/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-3/index.html#key-ideas",
+    "title": "6.3 Interpretation of coefficients",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-3/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-3/index.html#worked-example",
+    "title": "6.3 Interpretation of coefficients",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-3/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-3/index.html#practice",
+    "title": "6.3 Interpretation of coefficients",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-3/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-3/index.html#sources-and-further-reading",
+    "title": "6.3 Interpretation of coefficients",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n6.2 ← Previous Chapter overview Next → 6.4"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-5/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-5/index.html",
+    "title": "6.5 Logistic regression for binary outcomes",
+    "section": "",
+    "text": "Applied Statistics / Regression and Modeling"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-5/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-5/index.html#learning-objectives",
+    "title": "6.5 Logistic regression for binary outcomes",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-5/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-5/index.html#key-ideas",
+    "title": "6.5 Logistic regression for binary outcomes",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-5/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-5/index.html#worked-example",
+    "title": "6.5 Logistic regression for binary outcomes",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-5/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-5/index.html#practice",
+    "title": "6.5 Logistic regression for binary outcomes",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-5/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-06/topic-6-5/index.html#sources-and-further-reading",
+    "title": "6.5 Logistic regression for binary outcomes",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n6.4 ← Previous Chapter overview Next → 6.6"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/index.html#topic-pages",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/index.html#topic-pages",
+    "title": "Chapter 7: Modern and Applied Statistics",
+    "section": "Topic pages",
+    "text": "Topic pages\nFollow the numbered topics in order. Nested items expand their parent topic.\n\n7.1 Nonparametric methods\n7.2 Bootstrapping\n7.3 Cross-validation\n7.4 Missing data\n7.5 Introduction to Bayesian statistics\n7.6 Introduction to time series"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/index.html#develop-this-chapter",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/index.html#develop-this-chapter",
+    "title": "Chapter 7: Modern and Applied Statistics",
+    "section": "Develop this chapter",
+    "text": "Develop this chapter\nUse the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.\nDevelopment workspace\n\n← Chapter 6 Chapter 8 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-2/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-2/index.html",
+    "title": "7.2 Bootstrapping",
+    "section": "",
+    "text": "Applied Statistics / Modern and Applied Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-2/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-2/index.html#learning-objectives",
+    "title": "7.2 Bootstrapping",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-2/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-2/index.html#key-ideas",
+    "title": "7.2 Bootstrapping",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-2/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-2/index.html#worked-example",
+    "title": "7.2 Bootstrapping",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-2/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-2/index.html#practice",
+    "title": "7.2 Bootstrapping",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-2/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-2/index.html#sources-and-further-reading",
+    "title": "7.2 Bootstrapping",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n7.1 ← Previous Chapter overview Next → 7.3"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-4/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-4/index.html",
+    "title": "7.4 Missing data",
+    "section": "",
+    "text": "Applied Statistics / Modern and Applied Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-4/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-4/index.html#learning-objectives",
+    "title": "7.4 Missing data",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-4/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-4/index.html#key-ideas",
+    "title": "7.4 Missing data",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-4/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-4/index.html#worked-example",
+    "title": "7.4 Missing data",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-4/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-4/index.html#practice",
+    "title": "7.4 Missing data",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-4/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-4/index.html#sources-and-further-reading",
+    "title": "7.4 Missing data",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n7.3 ← Previous Chapter overview Next → 7.5"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-6/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-6/index.html",
+    "title": "7.6 Introduction to time series",
+    "section": "",
+    "text": "Applied Statistics / Modern and Applied Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-6/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-6/index.html#learning-objectives",
+    "title": "7.6 Introduction to time series",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-6/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-6/index.html#key-ideas",
+    "title": "7.6 Introduction to time series",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-6/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-6/index.html#worked-example",
+    "title": "7.6 Introduction to time series",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-6/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-6/index.html#practice",
+    "title": "7.6 Introduction to time series",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-6/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-07/topic-7-6/index.html#sources-and-further-reading",
+    "title": "7.6 Introduction to time series",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n7.5 ← Previous Chapter overview Continue to Lab 7 →"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-1/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-1/index.html",
+    "title": "8.1 Formal probability theory",
+    "section": "",
+    "text": "Applied Statistics / Mathematical Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-1/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-1/index.html#learning-objectives",
+    "title": "8.1 Formal probability theory",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-1/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-1/index.html#key-ideas",
+    "title": "8.1 Formal probability theory",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-1/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-1/index.html#worked-example",
+    "title": "8.1 Formal probability theory",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-1/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-1/index.html#practice",
+    "title": "8.1 Formal probability theory",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-1/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-1/index.html#sources-and-further-reading",
+    "title": "8.1 Formal probability theory",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\nChapter overview Next → 8.2"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-3/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-3/index.html",
+    "title": "8.3 Estimation theory: MLE and MAP",
+    "section": "",
+    "text": "Applied Statistics / Mathematical Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-3/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-3/index.html#learning-objectives",
+    "title": "8.3 Estimation theory: MLE and MAP",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-3/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-3/index.html#key-ideas",
+    "title": "8.3 Estimation theory: MLE and MAP",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-3/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-3/index.html#worked-example",
+    "title": "8.3 Estimation theory: MLE and MAP",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-3/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-3/index.html#practice",
+    "title": "8.3 Estimation theory: MLE and MAP",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-3/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-3/index.html#sources-and-further-reading",
+    "title": "8.3 Estimation theory: MLE and MAP",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n8.2 ← Previous Chapter overview Next → 8.4"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-5/index.html",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-5/index.html",
+    "title": "8.5 Asymptotics",
+    "section": "",
+    "text": "Applied Statistics / Mathematical Statistics"
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-5/index.html#learning-objectives",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-5/index.html#learning-objectives",
+    "title": "8.5 Asymptotics",
+    "section": "Learning objectives",
+    "text": "Learning objectives\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-5/index.html#key-ideas",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-5/index.html#key-ideas",
+    "title": "8.5 Asymptotics",
+    "section": "Key ideas",
+    "text": "Key ideas\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-5/index.html#worked-example",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-5/index.html#worked-example",
+    "title": "8.5 Asymptotics",
+    "section": "Worked example",
+    "text": "Worked example\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-5/index.html#practice",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-5/index.html#practice",
+    "title": "8.5 Asymptotics",
+    "section": "Practice",
+    "text": "Practice\n\nTo be developed."
+  },
+  {
+    "objectID": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-5/index.html#sources-and-further-reading",
+    "href": "teaching/courses/applied-statistics/lectures/chapter-08/topic-8-5/index.html#sources-and-further-reading",
+    "title": "8.5 Asymptotics",
+    "section": "Sources and further reading",
+    "text": "Sources and further reading\n\n\n8.4 ← Previous Chapter overview Continue to Lab 8 →"
   }
 ]

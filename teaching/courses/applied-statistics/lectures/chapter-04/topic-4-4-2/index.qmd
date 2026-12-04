@@ -1,0 +1,54 @@
+---
+title: "4.4.2 P-values: what they mean—and what they do not mean"
+description: "Applied Statistics · Statistical Inference · P-values: what they mean—and what they do not mean"
+categories: [Teaching, Applied Statistics]
+page-layout: full
+toc: true
+toc-depth: 3
+body-classes: statx-content-page
+css: ../../../chapter-pages.css
+---
+
+[Applied Statistics](../../../#learning-path) / [Statistical Inference](../)
+
+::: {.callout-note}
+## Lesson in development
+
+This topic is a workspace for upcoming course material.
+:::
+
+## Learning objectives
+
+<!-- Add observable learning objectives for P-values: what they mean—and what they do not mean. -->
+
+*To be developed.*
+
+## Key ideas
+
+<!-- Add definitions, intuition, notation, and assumptions. -->
+
+*To be developed.*
+
+## Worked example
+
+<!-- Add a question, reasoning, calculation, and interpretation. -->
+
+*To be developed.*
+
+## Practice
+
+<!-- Add exercises and feedback. -->
+
+*To be developed.*
+
+## Sources and further reading
+
+- [Supplementary video: P-values: what they mean—and what they do not mean](https://www.youtube.com/watch?v=Xni5YVlgiiQ)
+
+<!-- Add citations for lesson content and resources here. -->
+
+::: {.statx-page-nav}
+[4.4.1 ← Previous](../topic-4-4-1/)
+[Chapter overview](../)
+[Next → 4.5](../topic-4-5/)
+:::

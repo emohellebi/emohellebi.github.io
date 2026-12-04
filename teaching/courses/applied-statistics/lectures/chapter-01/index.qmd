@@ -47,6 +47,17 @@ Describe sample spaces and calculate probabilities for simple events and complem
 :::
 :::
 
+## Topic pages
+
+Follow the numbered topics in order. Nested items expand their parent topic.
+
+- [1.1 Fractions, percentages, and exponents](topic-1-1/)
+- [1.2 Basic algebra](topic-1-2/)
+- [1.3 Functions and graphs](topic-1-3/)
+- [1.4 Introduction to probability](topic-1-4/)
+    - [1.4.1 Coin flip](topic-1-4-1/)
+    - [1.4.2 Simple events](topic-1-4-2/)
+
 ## 1.1 Fractions, percentages, and exponents
 
 ### Fractions and proportions
@@ -103,14 +114,14 @@ $$
 
 When $s=12$ and $n=36$, $SE=12/6=2$.
 
-::: {.statx-check}
+<details class="statx-check">
 <summary>Check 1.1: A sample contains 45 successes among 120 observations. What percentage are successes?</summary>
 <div>
 
 $\hat p=45/120=0.375$. Multiplying by 100 gives **37.5%**.
 
 </div>
-:::
+</details>
 
 ## 1.2 Basic algebra
 
@@ -164,7 +175,7 @@ $$
 
 For scores $4,7,8,11$, the mean is $(4+7+8+11)/4=7.5$.
 
-::: {.statx-check}
+<details class="statx-check">
 <summary>Check 1.2: Rearrange $SE=s/\sqrt n$ to solve for $n$.</summary>
 <div>
 
@@ -177,7 +188,7 @@ n=\left(\frac{s}{SE}\right)^2.
 $$
 
 </div>
-:::
+</details>
 
 ## 1.3 Functions and graphs
 
@@ -213,14 +224,14 @@ Before interpreting a graph, ask:
 4. Is the relationship increasing, decreasing, curved, clustered, or interrupted by outliers?
 5. Does the graph support description, prediction, or a causal conclusion?
 
-::: {.statx-check}
+<details class="statx-check">
 <summary>Check 1.3: In $\hat y=18-0.7x$, what does the slope mean?</summary>
 <div>
 
 For every one-unit increase in $x$, the predicted value of $y$ **decreases by 0.7 units**. The negative sign indicates the direction.
 
 </div>
-:::
+</details>
 
 ## 1.4 Introduction to probability
 
@@ -276,7 +287,7 @@ $$
 $$
 :::
 
-::: {.statx-check}
+<details class="statx-check">
 <summary>Check 1.4: What is the probability of at least one head in two fair coin flips?</summary>
 <div>
 
@@ -287,7 +298,7 @@ P(\text{at least one head})=1-P(TT)=1-\frac14=\frac34.
 $$
 
 </div>
-:::
+</details>
 
 ## Chapter synthesis
 
@@ -322,9 +333,11 @@ Define outcomes and events before applying probability rules.
 :::
 :::
 
-## Further practice
+## Khan Academy study guide
 
-These optional resources provide additional practice. The lesson above is original course content and does not reproduce Khan Academy materials.
+Each topic page includes a guided Khan Academy reading or video, a course explanation, practice, and source citations. Start with [1.1 Fractions, percentages, and exponents](topic-1-1/) and continue in order. The chapter explanation above is original course material.
+
+Additional course libraries:
 
 - [Arithmetic practice — Khan Academy](https://www.khanacademy.org/math/arithmetic){target="_blank" rel="noopener"}
 - [Algebra basics — Khan Academy](https://www.khanacademy.org/math/algebra-basics){target="_blank" rel="noopener"}

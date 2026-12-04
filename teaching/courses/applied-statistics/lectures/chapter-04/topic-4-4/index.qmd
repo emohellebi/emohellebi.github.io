@@ -1,0 +1,57 @@
+---
+title: "4.4 Hypothesis testing"
+description: "Applied Statistics · Statistical Inference · Hypothesis testing"
+categories: [Teaching, Applied Statistics]
+page-layout: full
+toc: true
+toc-depth: 3
+body-classes: statx-content-page
+css: ../../../chapter-pages.css
+---
+
+[Applied Statistics](../../../#learning-path) / [Statistical Inference](../)
+
+::: {.callout-note}
+## Lesson in development
+
+This topic is a workspace for upcoming course material.
+:::
+
+## Learning objectives
+
+<!-- Add observable learning objectives for Hypothesis testing. -->
+
+*To be developed.*
+
+## Key ideas
+
+<!-- Add definitions, intuition, notation, and assumptions. -->
+
+*To be developed.*
+
+## Subtopics
+
+- [4.4.1 Null versus alternative hypotheses](../topic-4-4-1/)
+- [4.4.2 P-values: what they mean—and what they do not mean](../topic-4-4-2/)
+
+## Worked example
+
+<!-- Add a question, reasoning, calculation, and interpretation. -->
+
+*To be developed.*
+
+## Practice
+
+<!-- Add exercises and feedback. -->
+
+*To be developed.*
+
+## Sources and further reading
+
+<!-- Add citations for lesson content and resources here. -->
+
+::: {.statx-page-nav}
+[4.3 ← Previous](../topic-4-3/)
+[Chapter overview](../)
+[Next → 4.4.1](../topic-4-4-1/)
+:::

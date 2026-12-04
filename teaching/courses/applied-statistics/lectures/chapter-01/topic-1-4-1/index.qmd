@@ -1,0 +1,62 @@
+---
+title: "1.4.1 Coin flip"
+description: "Applied Statistics · Mathematical Foundations · Coin flip"
+categories: [Teaching, Applied Statistics]
+page-layout: full
+toc: true
+toc-depth: 3
+body-classes: statx-content-page
+css: ../../../chapter-pages.css
+---
+
+[Applied Statistics](../../../#learning-path) / [Mathematical Foundations](../)
+
+## Learning goal
+
+List ordered outcomes for independent fair coin flips and calculate event probabilities.
+
+## Learn with Khan Academy
+
+Use these external lessons alongside the course explanation below.
+
+- **[Example: All the ways you can flip a coin — Khan Academy](https://www.khanacademy.org/v/coin-flipping-example)**: Pause before the answer and list the ordered outcomes yourself.[^coin]
+
+## Course explanation
+
+For one fair coin flip, $S=\{H,T\}$, and
+
+$$
+P(H)=P(T)=\frac12.
+$$
+
+For two independent fair flips, $S=\{HH,HT,TH,TT\}$. The probability of exactly one head is
+
+$$
+P(HT\text{ or }TH)=\frac24=\frac12.
+$$
+
+## Practice
+
+In two independent fair flips, what is the probability of exactly one tail?
+
+<details class="statx-check">
+<summary>Show answer</summary>
+<div>
+
+The four equally likely outcomes are HH, HT, TH, and TT. HT and TH satisfy the event, so the probability is $2/4=1/2$.
+
+</div>
+</details>
+
+## Sources
+
+The Khan Academy lessons are linked study resources. Course explanations, statistical examples, and practice prompts on this page are original course material.
+
+[^coin]: Khan Academy. (n.d.). *[Example: All the ways you can flip a coin](https://www.khanacademy.org/v/coin-flipping-example)*. Accessed December 4, 2026.
+
+
+::: {.statx-page-nav}
+[1.4 ← Previous](../topic-1-4/)
+[Chapter overview](../)
+[Next → 1.4.2](../topic-1-4-2/)
+:::

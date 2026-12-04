@@ -1,0 +1,94 @@
+---
+title: "1.3 Functions and graphs"
+description: "Applied Statistics · Mathematical Foundations · Functions and graphs"
+categories: [Teaching, Applied Statistics]
+page-layout: full
+toc: true
+toc-depth: 3
+body-classes: statx-content-page
+css: ../../../chapter-pages.css
+---
+
+[Applied Statistics](../../../#learning-path) / [Mathematical Foundations](../)
+
+## Learning goal
+
+Evaluate a function and interpret axes, slope, and intercepts with their units.
+
+## Learn with Khan Academy
+
+Use these external lessons alongside the course explanation below.
+
+- **[Functions — Khan Academy](https://www.khanacademy.org/math/algebra-home/alg-functions/alg-functions-and-equations)**: Review function notation and evaluating functions from equations and graphs.[^functions]
+- **[Graphing lines and slope — Khan Academy](https://www.khanacademy.org/math/algebra-basics/core-algebra-graphing-lines-slope)**: Practice reading intercepts and slope before interpreting a fitted line.[^slope]
+
+## Course explanation
+
+A function maps each permitted input to exactly one output. We write $y=f(x)$.
+
+### Linear functions
+
+The equation
+
+$$
+y=\beta_0+\beta_1x
+$$
+
+describes a straight line. The intercept $\beta_0$ is the expected value of $y$ when $x=0$. The slope $\beta_1$ is the expected change in $y$ for a one-unit increase in $x$.
+
+::: {.statx-example}
+**Interpreting a model**
+
+For $\widehat{Score}=62+3.5(Hours)$:
+
+- The predicted score at zero study hours is 62.
+- Each additional study hour is associated with a 3.5-point increase in the predicted score.
+- At 4 hours, the predicted score is $62+3.5(4)=76$.
+:::
+
+### Reading a graph
+
+Before interpreting a graph, ask:
+
+1. What quantities are on the axes?
+2. What are their units and scales?
+3. Does the graph show individual observations, summaries, or model predictions?
+4. Is the relationship increasing, decreasing, curved, clustered, or interrupted by outliers?
+5. Does the graph support description, prediction, or a causal conclusion?
+
+<details class="statx-check">
+<summary>Check 1.3: In $\hat y=18-0.7x$, what does the slope mean?</summary>
+<div>
+
+For every one-unit increase in $x$, the predicted value of $y$ **decreases by 0.7 units**. The negative sign indicates the direction.
+
+</div>
+</details>
+
+## Practice
+
+For $f(x)=10+2x$, find $f(3)$ and explain the slope.
+
+<details class="statx-check">
+<summary>Show answer</summary>
+<div>
+
+$f(3)=16$. Each one-unit increase in the input adds 2 units to the output.
+
+</div>
+</details>
+
+## Sources
+
+The Khan Academy lessons are linked study resources. Course explanations, statistical examples, and practice prompts on this page are original course material.
+
+[^functions]: Khan Academy. (n.d.). *[Functions](https://www.khanacademy.org/math/algebra-home/alg-functions/alg-functions-and-equations)*. Accessed December 4, 2026.
+
+[^slope]: Khan Academy. (n.d.). *[Graphing lines and slope](https://www.khanacademy.org/math/algebra-basics/core-algebra-graphing-lines-slope)*. Accessed December 4, 2026.
+
+
+::: {.statx-page-nav}
+[1.2 ← Previous](../topic-1-2/)
+[Chapter overview](../)
+[Next → 1.4](../topic-1-4/)
+:::
