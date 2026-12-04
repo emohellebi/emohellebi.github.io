@@ -70,6 +70,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
@@ -346,6 +375,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
   <li><a href="#key-ideas" id="toc-key-ideas" class="nav-link" data-scroll-target="#key-ideas">Key ideas</a></li>
   <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#interpretation-and-pitfalls" id="toc-interpretation-and-pitfalls" class="nav-link" data-scroll-target="#interpretation-and-pitfalls">Interpretation and pitfalls</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
@@ -390,36 +420,51 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Lesson in development
+Draft lesson
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This topic is a workspace for upcoming course material.</p>
+<p>Initial course draft for review and revision. Examples are illustrative unless a dataset is named.</p>
 </div>
 </div>
 <section id="learning-objectives" class="level2">
 <h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
-<!-- Add observable learning objectives for Null versus alternative hypotheses. -->
-<p><em>To be developed.</em></p>
+<ul>
+<li>Write hypotheses about population parameters.</li>
+<li>Choose a one-sided or two-sided alternative before testing.</li>
+</ul>
 </section>
 <section id="key-ideas" class="level2">
 <h2 class="anchored" data-anchor-id="key-ideas">Key ideas</h2>
-<!-- Add definitions, intuition, notation, and assumptions. -->
-<p><em>To be developed.</em></p>
+<p>A statistical hypothesis concerns a population parameter or model. For a single mean, a common pair is <span class="math inline">\(H_0:\mu=\mu_0\)</span> and <span class="math inline">\(H_A:\mu\ne\mu_0\)</span>. For two means, write hypotheses about <span class="math inline">\(\mu_A-\mu_B\)</span>, rather than about the observed sample means, which are already known.</p>
+<p>A two-sided alternative allows departures in either direction. A one-sided alternative specifies a direction, such as <span class="math inline">\(H_A:\mu_A-\mu_B&gt;0\)</span>, with the complementary null including zero and negative values. The direction should follow the research aim and consequences, not the sign of the observed result.</p>
+<p>Superiority, equivalence, and noninferiority ask different questions. To show an effect is sufficiently small, define a meaningful margin and use an equivalence framework; simply failing to reject zero is insufficient. Hypotheses should also identify the outcome, measurement scale, population, and time point.</p>
 </section>
 <section id="worked-example" class="level2">
 <h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
-<!-- Add a question, reasoning, calculation, and interpretation. -->
-<p><em>To be developed.</em></p>
+<p>A study asks whether mean growth differs between two fertilizers. Let <span class="math inline">\(\Delta=\mu_A-\mu_B\)</span> in centimeters after six weeks. Use <span class="math inline">\(H_0:\Delta=0\)</span> versus <span class="math inline">\(H_A:\Delta\ne0\)</span>. If the scientific aim was specifically to establish an increase larger than a meaningful margin, the hypotheses would need to encode that margin rather than merely test zero.</p>
+</section>
+<section id="interpretation-and-pitfalls" class="level2">
+<h2 class="anchored" data-anchor-id="interpretation-and-pitfalls">Interpretation and pitfalls</h2>
+<p>Do not switch to a one-sided test after seeing which direction the sample difference takes.</p>
 </section>
 <section id="practice" class="level2">
 <h2 class="anchored" data-anchor-id="practice">Practice</h2>
-<!-- Add exercises and feedback. -->
-<p><em>To be developed.</em></p>
+<p>Write hypotheses for a prespecified claim that a process mean exceeds 100.</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>A directional formulation is <span class="math inline">\(H_0:\mu\leq100\)</span> against <span class="math inline">\(H_A:\mu&gt;100\)</span>, with the boundary value 100 used to calibrate a common one-sided test.</p>
+</div>
+</details>
 </section>
 <section id="sources-and-further-reading" class="level2">
 <h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
-<!-- Add citations for lesson content and resources here. -->
+<ul>
+<li>NIST/SEMATECH. <em><a href="https://www.itl.nist.gov/div898/handbook/dtoc.htm">e-Handbook of Statistical Methods: Detailed Table of Contents</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../topic-4-4/">4.4 ← Previous</a> <a href="../">Chapter overview</a> <a href="../topic-4-4-2/">Next → 4.4.2</a></p>
 </div>

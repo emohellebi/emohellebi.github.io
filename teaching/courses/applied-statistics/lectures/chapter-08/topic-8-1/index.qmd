@@ -12,38 +12,51 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Mathematical Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Formal probability theory. -->
-
-*To be developed.*
+- Identify the components of a probability space.
+- Connect random variables with expectations and event probabilities.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A probability space is a triple $(\Omega,\mathcal F,P)$. The sample space $\Omega$ contains elementary outcomes. The sigma-algebra $\mathcal F$ specifies events and is closed under complements and countable unions. The probability measure satisfies nonnegativity, $P(\Omega)=1$, and countable additivity for disjoint events.
 
-*To be developed.*
+A real-valued random variable is a measurable function $X:\Omega\to\mathbb R$. Measurability ensures statements such as $\{X\leq x\}$ are events with defined probabilities. Its distribution is the induced probability assignment on numerical values.
+
+For discrete X, $E(X)=\sum_x xP(X=x)$ when the expectation exists; for a density f, $E(X)=\int x f(x)\,dx$ under suitable integrability. Variance is $E[(X-E(X))^2]$ when finite. Two variables are independent when their joint event probabilities factor for all appropriate sets. Zero covariance alone does not generally establish independence.
+
+These definitions support the simpler counting rules and models used earlier; they clarify which operations require assumptions.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For a fair die, let $\Omega=\{1,2,3,4,5,6\}$, take every subset as an event, and assign each elementary outcome probability 1/6. Define X=1 for an even roll and X=0 otherwise. Then $P(X=1)=1/2$, so X is Bernoulli(1/2), although the underlying experiment has six elementary outcomes.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+A random variable and an elementary outcome are different mathematical objects.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Let A and B be disjoint. Why does $P(A\cup B)=P(A)+P(B)$ follow from the probability axioms?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Countable additivity applies to disjoint events; taking two nonempty events and the remaining events empty gives the two-event rule.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[Introduction to Probability Theory](https://online.stat.psu.edu/statprogram/stat414)*. Accessed December 4, 2026.
+- Penn State STAT 414. *[Continuous Random Variables](https://online.stat.psu.edu/stat414/Lesson14)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [Chapter overview](../)

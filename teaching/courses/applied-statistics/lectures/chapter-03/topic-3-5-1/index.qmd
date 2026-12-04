@@ -12,38 +12,60 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Probability Basics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Discrete: Bernoulli, binomial, and Poisson. -->
-
-*To be developed.*
+- Match Bernoulli, binomial, and Poisson models to experiments.
+- Calculate a discrete probability and inspect model assumptions.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A Bernoulli variable is 1 with probability $p$ and 0 otherwise. Its mean is $p$ and variance is $p(1-p)$. For n independent Bernoulli trials with the same p, their sum is binomial:
 
-*To be developed.*
+$$P(X=k)=\binom nk p^k(1-p)^{n-k},\quad E(X)=np,\quad \operatorname{Var}(X)=np(1-p).$$
+
+A Poisson model has $P(X=k)=e^{-\lambda}\lambda^k/k!$ for nonnegative integers k, with mean and variance both $\lambda$. A homogeneous Poisson process motivates it through independent event increments and a constant event rate; for exposure t and rate r, $\lambda=rt$.
+
+Strong clustering, dependence, or a changing rate can make a simple Poisson model inadequate. A binomial count has an upper bound n; a Poisson count has no finite upper bound. Choose the model before calculating the probability.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+If four independent seeds each germinate with probability 0.75, the probability exactly three germinate is $\binom43(0.75)^3(0.25)=0.421875$. If events follow a Poisson model with mean 2 per hour, the probability of no events in an hour is $e^{-2}\approx0.1353$.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+dbinom(3, size = 4, prob = 0.75)  # exactly three successes
+dpois(0, lambda = 2)             # no events
+```
+
+## Interpretation and pitfalls
+
+Repeated trials are not binomial when their success probabilities vary or their outcomes depend on one another.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+For $X\sim\operatorname{Binomial}(10,0.2)$, give the mean and variance. For a Poisson variable with mean 2, give the variance.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The binomial mean is 2 and its variance is $10(0.2)(0.8)=1.6$. The Poisson variance is 2. Equal means do not imply equal distributions.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[Introduction to Probability Theory](https://online.stat.psu.edu/statprogram/stat414)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [3.5 ← Previous](../topic-3-5/)

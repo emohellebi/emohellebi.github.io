@@ -12,38 +12,48 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Introduction to Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Categorical versus numerical. -->
-
-*To be developed.*
+- Distinguish category labels from measurements.
+- Explain why ordered categories require care.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A categorical value answers “which group?” A numerical value answers “how many?” or “how much?” Arithmetic on numerical measurements is meaningful when the measurement scale supports it. Coding control as 0 and treatment as 1 creates a useful indicator, but the codes still represent categories.
 
-*To be developed.*
+Nominal categories have no natural ranking. Ordinal categories have an order, but the gap between neighboring categories need not be equal. A single five-level agreement item is ordinal; treating it as equally spaced is an analytical choice that needs justification. A bar chart retains the original ordering without assuming equal distances.
+
+Binary indicators are a useful bridge: the mean of values coded 0 and 1 is the proportion coded 1. This does not make all category codes suitable for averaging.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For responses “yes, no, yes, yes,” encode yes as 1 and no as 0. The mean is $(1+0+1+1)/4=0.75$: 75% answered yes. If soil types are coded 1, 2, and 3, a mean code of 2 does not establish that the typical soil is type 2; the codes have no measurement distances.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+Do not impose numeric distances on labels just because software accepts the calculation.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Blood type is coded 1–4. Is the mean code meaningful? How would you summarize the data?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+No. The code values are arbitrary labels. Report counts or proportions for each blood type, using a table or bar chart.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[The Big Picture](https://online.stat.psu.edu/stat414/Lesson01)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [2.1 ← Previous](../topic-2-1/)

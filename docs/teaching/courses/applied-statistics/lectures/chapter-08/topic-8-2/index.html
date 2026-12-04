@@ -21,6 +21,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -70,6 +105,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
@@ -346,6 +410,8 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
   <li><a href="#key-ideas" id="toc-key-ideas" class="nav-link" data-scroll-target="#key-ideas">Key ideas</a></li>
   <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#try-it-in-r" id="toc-try-it-in-r" class="nav-link" data-scroll-target="#try-it-in-r">Try it in R</a></li>
+  <li><a href="#interpretation-and-pitfalls" id="toc-interpretation-and-pitfalls" class="nav-link" data-scroll-target="#interpretation-and-pitfalls">Interpretation and pitfalls</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
@@ -390,36 +456,62 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Lesson in development
+Draft lesson
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This topic is a workspace for upcoming course material.</p>
+<p>Initial course draft for review and revision. Examples are illustrative unless a dataset is named.</p>
 </div>
 </div>
 <section id="learning-objectives" class="level2">
 <h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
-<!-- Add observable learning objectives for Likelihood. -->
-<p><em>To be developed.</em></p>
+<ul>
+<li>Construct a likelihood for a specified sampling model.</li>
+<li>Distinguish likelihood from a posterior distribution.</li>
+</ul>
 </section>
 <section id="key-ideas" class="level2">
 <h2 class="anchored" data-anchor-id="key-ideas">Key ideas</h2>
-<!-- Add definitions, intuition, notation, and assumptions. -->
-<p><em>To be developed.</em></p>
+<p>A likelihood views the observed data as fixed and compares parameter values through the sampling model. For independent observations with density or mass function <span class="math inline">\(f(y_i\mid\theta)\)</span>,</p>
+<p><span class="math display">\[L(\theta;y)=\prod_{i=1}^n f(y_i\mid\theta),\qquad \ell(\theta;y)=\sum_{i=1}^n\log f(y_i\mid\theta).\]</span></p>
+<p>Maximizing log-likelihood is equivalent to maximizing likelihood where the likelihood is positive, and sums are numerically more convenient than long products. Factors independent of theta can be omitted when comparing theta values for the same observed data.</p>
+<p>Likelihood is not generally a probability distribution over theta. To obtain a Bayesian posterior, multiply by a prior and normalize. The parameter space and support constraints are part of the model: candidate parameters assigning zero probability or density to observed data have zero likelihood.</p>
+<p>For continuous data, densities rather than point probabilities enter the likelihood. The event of one exact continuous value has probability zero, but its density can still compare parameter values.</p>
 </section>
 <section id="worked-example" class="level2">
 <h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
-<!-- Add a question, reasoning, calculation, and interpretation. -->
-<p><em>To be developed.</em></p>
+<p>For an ordered sequence with 3 successes and 1 failure under independent Bernoulli sampling, <span class="math inline">\(L(p)=p^3(1-p)\)</span>. At p=0.75, likelihood is 0.10546875; at p=0.5 it is 0.0625. The likelihood ratio is 1.6875 in favor of 0.75 relative to 0.5. This ratio is not the posterior odds unless prior odds and the compared model setup justify that interpretation.</p>
+</section>
+<section id="try-it-in-r" class="level2">
+<h2 class="anchored" data-anchor-id="try-it-in-r">Try it in R</h2>
+<p>This self-contained example uses base R. Run it in your own R session.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>p <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="fl">0.5</span>, <span class="fl">0.75</span>)</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>likelihood <span class="ot">&lt;-</span> p<span class="sc">^</span><span class="dv">3</span> <span class="sc">*</span> (<span class="dv">1</span> <span class="sc">-</span> p)</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="fu">cbind</span>(p, likelihood)</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>likelihood[<span class="dv">2</span>] <span class="sc">/</span> likelihood[<span class="dv">1</span>]</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="interpretation-and-pitfalls" class="level2">
+<h2 class="anchored" data-anchor-id="interpretation-and-pitfalls">Interpretation and pitfalls</h2>
+<p>Likelihood values depend on the observed-data representation; compare parameters within the same model and data.</p>
 </section>
 <section id="practice" class="level2">
 <h2 class="anchored" data-anchor-id="practice">Practice</h2>
-<!-- Add exercises and feedback. -->
-<p><em>To be developed.</em></p>
+<p>For 2 successes in 5 independent Bernoulli trials, write a likelihood proportional to the likelihood for p.</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>It is <span class="math inline">\(L(p)\propto p^2(1-p)^3\)</span> for <span class="math inline">\(0\leq p\leq1\)</span>. A binomial coefficient can be omitted for maximizing over p because it does not depend on p.</p>
+</div>
+</details>
 </section>
 <section id="sources-and-further-reading" class="level2">
 <h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
-<!-- Add citations for lesson content and resources here. -->
+<ul>
+<li>Penn State STAT 415. <em><a href="https://online.stat.psu.edu/stat415/Lesson04">Maximum Likelihood Estimation (MLE) (Part I)</a></em>. Accessed December 4, 2026.</li>
+<li>R Core Team. <em><a href="https://cran.r-project.org/doc/manuals/r-release/R-intro.html">An Introduction to R</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../topic-8-1/">8.1 ← Previous</a> <a href="../">Chapter overview</a> <a href="../topic-8-3/">Next → 8.3</a></p>
 </div>

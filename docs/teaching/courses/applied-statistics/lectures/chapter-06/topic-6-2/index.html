@@ -70,6 +70,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
@@ -346,6 +375,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
   <li><a href="#key-ideas" id="toc-key-ideas" class="nav-link" data-scroll-target="#key-ideas">Key ideas</a></li>
   <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#interpretation-and-pitfalls" id="toc-interpretation-and-pitfalls" class="nav-link" data-scroll-target="#interpretation-and-pitfalls">Interpretation and pitfalls</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
@@ -390,36 +420,54 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Lesson in development
+Draft lesson
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This topic is a workspace for upcoming course material.</p>
+<p>Initial course draft for review and revision. Examples are illustrative unless a dataset is named.</p>
 </div>
 </div>
 <section id="learning-objectives" class="level2">
 <h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
-<!-- Add observable learning objectives for Multiple regression. -->
-<p><em>To be developed.</em></p>
+<ul>
+<li>Interpret coefficients conditionally on other predictors.</li>
+<li>Recognize collinearity and limits of adjustment.</li>
+</ul>
 </section>
 <section id="key-ideas" class="level2">
 <h2 class="anchored" data-anchor-id="key-ideas">Key ideas</h2>
-<!-- Add definitions, intuition, notation, and assumptions. -->
-<p><em>To be developed.</em></p>
+<p>Multiple linear regression extends the conditional mean to several predictors:</p>
+<p><span class="math display">\[E(Y\mid X)=\beta_0+\beta_1X_1+\cdots+\beta_pX_p.\]</span></p>
+<p>A coefficient describes a modeled change in the mean for one predictor while holding the others fixed. This comparison only makes sense where the data support the predictor combination. It need not equal the association seen in a simple regression because the compared groups have changed.</p>
+<p>Categorical predictors are usually represented by indicators relative to a reference category. Interactions allow one predictor’s association to depend on another; transformations can represent curvature. Select terms using the question and subject knowledge rather than treating automatic inclusion as scientific explanation.</p>
+<p>Strong collinearity makes separate coefficient estimates unstable: multiple predictors convey overlapping information. It can inflate standard errors even when overall prediction remains useful. Perfect collinearity prevents unique estimation without removing a redundant term or adding constraints. Adjustment does not automatically establish a causal effect, especially if relevant causes are unmeasured or inappropriate variables are controlled.</p>
 </section>
 <section id="worked-example" class="level2">
 <h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
-<!-- Add a question, reasoning, calculation, and interpretation. -->
-<p><em>To be developed.</em></p>
+<p>A fitted model is <span class="math inline">\(\widehat{Growth}=5+2\,Water+3\,Treatment\)</span>, with treatment coded 0 or 1. At Water=4, predicted means are 13 for control and 16 for treatment. The modeled adjusted treatment difference is 3 units at every water level because this version has no interaction. At Water=20, predictions may be unreliable if observed water values ranged only from 2 to 6.</p>
+</section>
+<section id="interpretation-and-pitfalls" class="level2">
+<h2 class="anchored" data-anchor-id="interpretation-and-pitfalls">Interpretation and pitfalls</h2>
+<p>“Holding other variables fixed” is a model comparison, not proof that the predictor was experimentally manipulated.</p>
 </section>
 <section id="practice" class="level2">
 <h2 class="anchored" data-anchor-id="practice">Practice</h2>
-<!-- Add exercises and feedback. -->
-<p><em>To be developed.</em></p>
+<p>In <span class="math inline">\(\hat y=10+0.5x_1-2x_2\)</span>, what is the predicted change if x1 increases by 4 and x2 stays fixed?</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>The modeled mean increases by <span class="math inline">\(0.5(4)=2\)</span> units. This says nothing by itself about a causal intervention.</p>
+</div>
+</details>
 </section>
 <section id="sources-and-further-reading" class="level2">
 <h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
-<!-- Add citations for lesson content and resources here. -->
+<ul>
+<li>NIST/SEMATECH. <em><a href="https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm">Linear Least Squares Regression</a></em>. Accessed December 4, 2026.</li>
+<li>James, Witten, Hastie, and Tibshirani. <em><a href="https://www.statlearning.com/">An Introduction to Statistical Learning, with Applications in R, second edition</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../topic-6-1/">6.1 ← Previous</a> <a href="../">Chapter overview</a> <a href="../topic-6-3/">Next → 6.3</a></p>
 </div>

@@ -12,38 +12,53 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Statistical Inference](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Type I and Type II errors. -->
-
-*To be developed.*
+- Define Type I and Type II errors in a study’s context.
+- Explain the role of effect size in power.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A Type I error occurs when a procedure rejects a true null hypothesis. Its probability is controlled by the significance level $\alpha$ under the null model’s conditions. A Type II error occurs when the procedure fails to reject a false null; its probability is $\beta$ for a specified alternative. Power is $1-\beta$.
 
-*To be developed.*
+| True state | Do not reject | Reject |
+|---|---|---|
+| Null true | Correct non-rejection | Type I error |
+| Specified alternative true | Type II error | Correct detection |
+
+Beta is not a single property of a test without specifying the actual effect and other design features. Larger effects are usually easier to detect. Lowering alpha while holding the design fixed generally reduces power. Error costs also differ across applications, so a decision threshold should reflect the research purpose.
+
+These are repeated-use error probabilities. They are not the probabilities that a particular conclusion is wrong after observing a result.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+A quality-control test has alpha=0.05 and power 0.80 for a specified process shift. Across 100 tests of truly unchanged processes, the expected number of false alarms is about 5. Across 100 independent studies with that shift, about 80 detections and 20 misses are expected. Neither rate predicts exactly how many errors any one batch will contain.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+Power must be associated with a stated effect and design; it is not simply one minus the observed p-value.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+If power is 0.90 for a meaningful effect, what is beta at that effect?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Beta is 0.10. The test misses that specified effect in about 10% of repeated studies under the assumptions.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- NIST/SEMATECH. *[e-Handbook of Statistical Methods: Detailed Table of Contents](https://www.itl.nist.gov/div898/handbook/dtoc.htm)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [4.4.2 ← Previous](../topic-4-4-2/)

@@ -18,6 +18,12 @@ css: ../../chapter-pages.css
 [Open Lab 4 →](../../labs/lab-04/)
 :::
 
+::: {.callout-note}
+## Chapter draft
+
+This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.
+:::
+
 ## Chapter purpose
 
 Move from describing observed data to reasoning about a population while making uncertainty and decision errors explicit.
@@ -35,44 +41,55 @@ Follow the numbered topics in order. Nested items expand their parent topic.
 - [4.5 Type I and Type II errors](topic-4-5/)
 - [4.6 Power and sample size](topic-4-6/)
 
-## Topics
+## Learning objectives
 
-::: {.statx-topic-grid}
-::: {.statx-topic-card}
-<span>4.1–4.2</span>
+- Explain a sampling distribution and standard error.
+- Construct and interpret an interval for a population mean.
+- State hypotheses, interpret a p-value, and describe decision errors.
 
-### Sampling distributions
+## The chapter in practice
 
-Repeated sampling, standard error, and the Central Limit Theorem.
-:::
-::: {.statx-topic-card}
-<span>4.3</span>
+Inference goes beyond the observed dataset by specifying how samples could have varied. A sampling distribution describes an estimator across possible samples under the same design. Standard error quantifies that estimator’s sampling variability. It differs from standard deviation, which measures spread among observations.
 
-### Confidence intervals
+The Central Limit Theorem provides a normal approximation for certain standardized averages under conditions such as independent sampling and finite variance. It does not make every dataset normal, guarantee an approximation at n=30, or fix a biased sampling process.
 
-Estimate plausible values and communicate precision.
-:::
-::: {.statx-topic-card}
-<span>4.4</span>
+Confidence intervals combine an estimate with a method for representing repeated-sample uncertainty. Hypothesis tests instead assess a specified null model through a statistic and reference distribution. In a matching two-sided procedure, rejection of a point null and exclusion of that value from the corresponding confidence interval agree. Mismatched methods need not produce that correspondence.
 
-### Hypothesis testing
+Write the substantive conclusion last, after checking the design, model, magnitude, and uncertainty. A small p-value does not imply a large effect, and a large p-value does not demonstrate equivalence. Plan sample size using a meaningful effect or desired precision. Both Type I error and power are properties of repeated use under stated conditions.
 
-Null and alternative hypotheses, test statistics, and p-values.
-:::
-::: {.statx-topic-card}
-<span>4.5–4.6</span>
+## Visual intuition
 
-### Errors and power
+![Forty simulated 95% intervals for a mean, using independent normal samples with known population standard deviation. Some intervals can miss the fixed true mean; 95% refers to long-run coverage under the model.](../../figures/chapter-04.png){fig-alt="Forty horizontal confidence intervals with a vertical reference at the true population mean; intervals missing the reference have a different color and a cross symbol."}
 
-Type I and II errors, practical consequences, power, and sample size.
-:::
-:::
+## Worked example
 
-## Develop this chapter
+An independent normal sample has n=25, mean 52, and standard deviation 10. The estimated standard error is 2. A 95% t interval, using 24 degrees of freedom, is approximately $52\pm2.064(2)$, or [47.87, 56.13]. Testing a null mean of 50 with the corresponding two-sided t procedure gives t=1 and p about 0.327. The interval includes 50, and the test does not reject at 0.05. Neither result proves the mean is exactly 50.
 
-Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.
+## Chapter practice
 
-<span class="statx-status">Development workspace</span>
+A 95% confidence interval for a mean difference is [-1, 7]. Can you conclude no difference exists? What information is useful for planning the next study?
+
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+No. The interval includes zero but also several positive differences. Compare it with a practical importance margin and use plausible variability, independent-unit counts, and a meaningful target effect or precision to plan follow-up.
+
+</div>
+</details>
+
+## Before moving on
+
+- Explain the main ideas in words before using a formula.
+- Identify the observational unit, target quantity, and assumptions in the worked example.
+- Complete the numbered topic lessons and compare your practice answers with the suggested solutions.
+- Record questions, alternative examples, and revisions as you review.
+
+## Sources and further reading
+
+- NIST/SEMATECH. *[What are confidence intervals?](https://www.itl.nist.gov/div898/handbook/prc/section1/prc14.htm)*. Accessed December 4, 2026.
+- Penn State STAT 414. *[The Central Limit Theorem](https://online.stat.psu.edu/stat414/Lesson27)*. Accessed December 4, 2026.
+- Wasserstein and Lazar (2016). *[The ASA Statement on p-Values: Context, Process, and Purpose](https://doi.org/10.1080/00031305.2016.1154108)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [← Chapter 3](../chapter-03/)

@@ -70,6 +70,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
@@ -346,6 +375,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
   <li><a href="#key-ideas" id="toc-key-ideas" class="nav-link" data-scroll-target="#key-ideas">Key ideas</a></li>
   <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#interpretation-and-pitfalls" id="toc-interpretation-and-pitfalls" class="nav-link" data-scroll-target="#interpretation-and-pitfalls">Interpretation and pitfalls</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
@@ -390,36 +420,53 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Lesson in development
+Draft lesson
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This topic is a workspace for upcoming course material.</p>
+<p>Initial course draft for review and revision. Examples are illustrative unless a dataset is named.</p>
 </div>
 </div>
 <section id="learning-objectives" class="level2">
 <h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
-<!-- Add observable learning objectives for Range, variance, and standard deviation. -->
-<p><em>To be developed.</em></p>
+<ul>
+<li>Compute sample variance and standard deviation.</li>
+<li>Interpret spread using the correct units.</li>
+</ul>
 </section>
 <section id="key-ideas" class="level2">
 <h2 class="anchored" data-anchor-id="key-ideas">Key ideas</h2>
-<!-- Add definitions, intuition, notation, and assumptions. -->
-<p><em>To be developed.</em></p>
+<p>The range is <span class="math inline">\(\max(x)-\min(x)\)</span> and uses only the two extremes. Sample variance averages squared deviations with a degrees-of-freedom correction:</p>
+<p><span class="math display">\[s^2=\frac{\sum_{i=1}^{n}(x_i-\bar x)^2}{n-1},\qquad s=\sqrt{s^2}.\]</span></p>
+<p>The denominator <span class="math inline">\(n-1\)</span> corrects the bias that would arise from estimating the population variance using deviations around an estimated mean, under independent identically distributed sampling with finite variance. It does not make <span class="math inline">\(s\)</span> exactly unbiased for the population standard deviation.</p>
+<p>Variance has squared units; standard deviation has the original units. Adding a constant to every value changes the mean but leaves spread unchanged. Multiplying every value by <span class="math inline">\(c\)</span> multiplies the standard deviation by <span class="math inline">\(|c|\)</span> and variance by <span class="math inline">\(c^2\)</span>.</p>
+<p>Outliers can dominate squared deviations. Pair standard deviation with a plot, and consider IQR when the central spread is the quantity of interest.</p>
 </section>
 <section id="worked-example" class="level2">
 <h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
-<!-- Add a question, reasoning, calculation, and interpretation. -->
-<p><em>To be developed.</em></p>
+<p>For <span class="math inline">\(2,4,6\)</span>, the mean is 4. The squared deviations are 4, 0, and 4, so <span class="math inline">\(s^2=8/2=4\)</span> and <span class="math inline">\(s=2\)</span>. The range is 4. If these values are centimeters, variance is 4 square centimeters and standard deviation is 2 centimeters.</p>
+</section>
+<section id="interpretation-and-pitfalls" class="level2">
+<h2 class="anchored" data-anchor-id="interpretation-and-pitfalls">Interpretation and pitfalls</h2>
+<p>Variance and standard deviation are not interchangeable, and neither is a confidence interval.</p>
 </section>
 <section id="practice" class="level2">
 <h2 class="anchored" data-anchor-id="practice">Practice</h2>
-<!-- Add exercises and feedback. -->
-<p><em>To be developed.</em></p>
+<p>Multiply <span class="math inline">\(2,4,6\)</span> by 10. What happens to the mean, standard deviation, and variance?</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>The mean becomes 40, the sample standard deviation becomes 20, and the sample variance becomes 400.</p>
+</div>
+</details>
 </section>
 <section id="sources-and-further-reading" class="level2">
 <h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
-<!-- Add citations for lesson content and resources here. -->
+<ul>
+<li>OpenStax. <em><a href="https://openstax.org/books/introductory-statistics-2e/pages/2-introduction">Descriptive Statistics</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../topic-2-3-1/">2.3.1 ← Previous</a> <a href="../">Chapter overview</a> <a href="../topic-2-4/">Next → 2.4</a></p>
 </div>

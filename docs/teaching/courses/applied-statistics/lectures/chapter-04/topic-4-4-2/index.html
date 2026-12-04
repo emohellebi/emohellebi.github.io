@@ -70,6 +70,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
@@ -346,6 +375,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
   <li><a href="#key-ideas" id="toc-key-ideas" class="nav-link" data-scroll-target="#key-ideas">Key ideas</a></li>
   <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#interpretation-and-pitfalls" id="toc-interpretation-and-pitfalls" class="nav-link" data-scroll-target="#interpretation-and-pitfalls">Interpretation and pitfalls</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
@@ -390,39 +420,52 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Lesson in development
+Draft lesson
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This topic is a workspace for upcoming course material.</p>
+<p>Initial course draft for review and revision. Examples are illustrative unless a dataset is named.</p>
 </div>
 </div>
 <section id="learning-objectives" class="level2">
 <h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
-<!-- Add observable learning objectives for P-values: what they mean—and what they do not mean. -->
-<p><em>To be developed.</em></p>
+<ul>
+<li>State what a p-value conditions on.</li>
+<li>Distinguish evidence, effect size, and posterior probability.</li>
+</ul>
 </section>
 <section id="key-ideas" class="level2">
 <h2 class="anchored" data-anchor-id="key-ideas">Key ideas</h2>
-<!-- Add definitions, intuition, notation, and assumptions. -->
-<p><em>To be developed.</em></p>
+<p>The p-value is calculated assuming the null model and the testing procedure’s assumptions. For a two-sided normal z test it is</p>
+<p><span class="math display">\[p=2P(Z\geq|z_{\mathrm{obs}}|),\qquad Z\sim N(0,1).\]</span></p>
+<p>It is not the probability that the null is true, the chance the result is a false positive, or the probability that chance alone generated the data. A small value indicates tension between the observed statistic and the specified null model; possible explanations include an effect, model failure, bias, or selection of an unusually favorable analysis.</p>
+<p>A p-value does not measure effect magnitude. Large samples can detect small departures, while small samples can yield imprecise estimates even for substantial effects. Interpret a p-value with the estimate, interval, design, measurement quality, and full set of analyses considered. Values just above and below 0.05 should not be treated as radically different evidence.</p>
 </section>
 <section id="worked-example" class="level2">
 <h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
-<!-- Add a question, reasoning, calculation, and interpretation. -->
-<p><em>To be developed.</em></p>
+<p>For z=2, the two-sided normal p-value is about 0.0455: about 4.55% of null-generated z statistics are at least 2 units from zero in either direction. This statement concerns the statistic under a null model. It does not mean there is a 4.55% probability the null hypothesis is true.</p>
+</section>
+<section id="interpretation-and-pitfalls" class="level2">
+<h2 class="anchored" data-anchor-id="interpretation-and-pitfalls">Interpretation and pitfalls</h2>
+<p>A threshold cannot compensate for selective reporting or an unsuitable probability model.</p>
 </section>
 <section id="practice" class="level2">
 <h2 class="anchored" data-anchor-id="practice">Practice</h2>
-<!-- Add exercises and feedback. -->
-<p><em>To be developed.</em></p>
+<p>A tiny effect has p=0.001 in a huge sample. What additional information is needed?</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>Report the effect in meaningful units, its interval, the study design, and a practical importance threshold. Statistical detectability alone does not show that an effect matters.</p>
+</div>
+</details>
 </section>
 <section id="sources-and-further-reading" class="level2">
 <h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
 <ul>
-<li><a href="https://www.youtube.com/watch?v=Xni5YVlgiiQ">Supplementary video: P-values: what they mean—and what they do not mean</a></li>
+<li>Wasserstein and Lazar (2016). <em><a href="https://doi.org/10.1080/00031305.2016.1154108">The ASA Statement on p-Values: Context, Process, and Purpose</a></em>. Accessed December 4, 2026.</li>
 </ul>
-<!-- Add citations for lesson content and resources here. -->
 <div class="statx-page-nav">
 <p><a href="../topic-4-4-1/">4.4.1 ← Previous</a> <a href="../">Chapter overview</a> <a href="../topic-4-5/">Next → 4.5</a></p>
 </div>

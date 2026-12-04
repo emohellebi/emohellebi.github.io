@@ -71,6 +71,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../styles-20260924.css">
@@ -346,8 +375,13 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#chapter-purpose" id="toc-chapter-purpose" class="nav-link active" data-scroll-target="#chapter-purpose">Chapter purpose</a></li>
   <li><a href="#topic-pages" id="toc-topic-pages" class="nav-link" data-scroll-target="#topic-pages">Topic pages</a></li>
-  <li><a href="#topics" id="toc-topics" class="nav-link" data-scroll-target="#topics">Topics</a></li>
-  <li><a href="#develop-this-chapter" id="toc-develop-this-chapter" class="nav-link" data-scroll-target="#develop-this-chapter">Develop this chapter</a></li>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#the-chapter-in-practice" id="toc-the-chapter-in-practice" class="nav-link" data-scroll-target="#the-chapter-in-practice">The chapter in practice</a></li>
+  <li><a href="#visual-intuition" id="toc-visual-intuition" class="nav-link" data-scroll-target="#visual-intuition">Visual intuition</a></li>
+  <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#chapter-practice" id="toc-chapter-practice" class="nav-link" data-scroll-target="#chapter-practice">Chapter practice</a></li>
+  <li><a href="#before-moving-on" id="toc-before-moving-on" class="nav-link" data-scroll-target="#before-moving-on">Before moving on</a></li>
+  <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
 </nav>
     </div>
@@ -397,6 +431,19 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p><a href="../../labs/lab-04/">Open Lab 4 →</a></p>
 </div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Chapter draft
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.</p>
+</div>
+</div>
 <section id="chapter-purpose" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-purpose">Chapter purpose</h2>
 <p>Move from describing observed data to reasoning about a population while making uncertainty and decision errors explicit.</p>
@@ -417,43 +464,62 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="topic-4-6/">4.6 Power and sample size</a></li>
 </ul>
 </section>
-<section id="topics" class="level2">
-<h2 class="anchored" data-anchor-id="topics">Topics</h2>
-<div class="statx-topic-grid">
-<div class="statx-topic-card">
-<p><span>4.1–4.2</span></p>
-<section id="sampling-distributions" class="level3">
-<h3 class="anchored" data-anchor-id="sampling-distributions">Sampling distributions</h3>
-<p>Repeated sampling, standard error, and the Central Limit Theorem.</p>
+<section id="learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
+<ul>
+<li>Explain a sampling distribution and standard error.</li>
+<li>Construct and interpret an interval for a population mean.</li>
+<li>State hypotheses, interpret a p-value, and describe decision errors.</li>
+</ul>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>4.3</span></p>
-<section id="confidence-intervals" class="level3">
-<h3 class="anchored" data-anchor-id="confidence-intervals">Confidence intervals</h3>
-<p>Estimate plausible values and communicate precision.</p>
+<section id="the-chapter-in-practice" class="level2">
+<h2 class="anchored" data-anchor-id="the-chapter-in-practice">The chapter in practice</h2>
+<p>Inference goes beyond the observed dataset by specifying how samples could have varied. A sampling distribution describes an estimator across possible samples under the same design. Standard error quantifies that estimator’s sampling variability. It differs from standard deviation, which measures spread among observations.</p>
+<p>The Central Limit Theorem provides a normal approximation for certain standardized averages under conditions such as independent sampling and finite variance. It does not make every dataset normal, guarantee an approximation at n=30, or fix a biased sampling process.</p>
+<p>Confidence intervals combine an estimate with a method for representing repeated-sample uncertainty. Hypothesis tests instead assess a specified null model through a statistic and reference distribution. In a matching two-sided procedure, rejection of a point null and exclusion of that value from the corresponding confidence interval agree. Mismatched methods need not produce that correspondence.</p>
+<p>Write the substantive conclusion last, after checking the design, model, magnitude, and uncertainty. A small p-value does not imply a large effect, and a large p-value does not demonstrate equivalence. Plan sample size using a meaningful effect or desired precision. Both Type I error and power are properties of repeated use under stated conditions.</p>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>4.4</span></p>
-<section id="hypothesis-testing" class="level3">
-<h3 class="anchored" data-anchor-id="hypothesis-testing">Hypothesis testing</h3>
-<p>Null and alternative hypotheses, test statistics, and p-values.</p>
-</section>
-</div>
-<div class="statx-topic-card">
-<p><span>4.5–4.6</span></p>
-<section id="errors-and-power" class="level3">
-<h3 class="anchored" data-anchor-id="errors-and-power">Errors and power</h3>
-<p>Type I and II errors, practical consequences, power, and sample size.</p>
-</section>
-</div>
+<section id="visual-intuition" class="level2">
+<h2 class="anchored" data-anchor-id="visual-intuition">Visual intuition</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../figures/chapter-04.png" class="img-fluid figure-img" alt="Forty horizontal confidence intervals with a vertical reference at the true population mean; intervals missing the reference have a different color and a cross symbol."></p>
+<figcaption>Forty simulated 95% intervals for a mean, using independent normal samples with known population standard deviation. Some intervals can miss the fixed true mean; 95% refers to long-run coverage under the model.</figcaption>
+</figure>
 </div>
 </section>
-<section id="develop-this-chapter" class="level2">
-<h2 class="anchored" data-anchor-id="develop-this-chapter">Develop this chapter</h2>
-<p>Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.</p>
-<p><span class="statx-status">Development workspace</span></p>
+<section id="worked-example" class="level2">
+<h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
+<p>An independent normal sample has n=25, mean 52, and standard deviation 10. The estimated standard error is 2. A 95% t interval, using 24 degrees of freedom, is approximately <span class="math inline">\(52\pm2.064(2)\)</span>, or [47.87, 56.13]. Testing a null mean of 50 with the corresponding two-sided t procedure gives t=1 and p about 0.327. The interval includes 50, and the test does not reject at 0.05. Neither result proves the mean is exactly 50.</p>
+</section>
+<section id="chapter-practice" class="level2">
+<h2 class="anchored" data-anchor-id="chapter-practice">Chapter practice</h2>
+<p>A 95% confidence interval for a mean difference is [-1, 7]. Can you conclude no difference exists? What information is useful for planning the next study?</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>No.&nbsp;The interval includes zero but also several positive differences. Compare it with a practical importance margin and use plausible variability, independent-unit counts, and a meaningful target effect or precision to plan follow-up.</p>
+</div>
+</details>
+</section>
+<section id="before-moving-on" class="level2">
+<h2 class="anchored" data-anchor-id="before-moving-on">Before moving on</h2>
+<ul>
+<li>Explain the main ideas in words before using a formula.</li>
+<li>Identify the observational unit, target quantity, and assumptions in the worked example.</li>
+<li>Complete the numbered topic lessons and compare your practice answers with the suggested solutions.</li>
+<li>Record questions, alternative examples, and revisions as you review.</li>
+</ul>
+</section>
+<section id="sources-and-further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
+<ul>
+<li>NIST/SEMATECH. <em><a href="https://www.itl.nist.gov/div898/handbook/prc/section1/prc14.htm">What are confidence intervals?</a></em>. Accessed December 4, 2026.</li>
+<li>Penn State STAT 414. <em><a href="https://online.stat.psu.edu/stat414/Lesson27">The Central Limit Theorem</a></em>. Accessed December 4, 2026.</li>
+<li>Wasserstein and Lazar (2016). <em><a href="https://doi.org/10.1080/00031305.2016.1154108">The ASA Statement on p-Values: Context, Process, and Purpose</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../chapter-03/">← Chapter 3</a> <a href="../chapter-05/">Chapter 5 →</a></p>
 </div>

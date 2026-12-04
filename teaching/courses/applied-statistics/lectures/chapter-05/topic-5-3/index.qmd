@@ -12,38 +12,60 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Comparing Groups](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Chi-square tests. -->
-
-*To be developed.*
+- Construct expected counts under independence.
+- Check the sampling structure and limitations of a chi-square approximation.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A chi-square test of independence compares observed category counts with counts expected if two variables were independent. For cell i,j,
 
-*To be developed.*
+$$E_{ij}=\frac{(\text{row total}_i)(\text{column total}_j)}{N},\qquad X^2=\sum_{i,j}\frac{(O_{ij}-E_{ij})^2}{E_{ij}}.$$
+
+For an r-by-c table with the usual unconstrained independence model, reference degrees of freedom are $(r-1)(c-1)$. The data should be counts of independent units in mutually exclusive categories. Sparse expected counts can make the large-sample approximation unreliable; consider a suitable exact or simulation-based procedure. A familiar screening guideline is expected counts around 5 or larger, but applicability depends on the table and method.
+
+A goodness-of-fit test instead compares one categorical distribution with specified probabilities. Degrees of freedom must account for parameters estimated from the same data. For either test, inspect which cells contribute most and report proportions or an association measure for context.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+A two-by-two table has rows (30,20) and (20,30). Each row and column total is 50 and N=100, so all four expected counts are 25. The uncorrected statistic is $4(5^2/25)=4$, with one degree of freedom and p approximately 0.0455. Some software uses a continuity correction by default; state the method used.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+counts <- matrix(c(30, 20, 20, 30), nrow = 2, byrow = TRUE)
+chisq.test(counts, correct = FALSE)  # uncorrected statistic used above
+```
+
+## Interpretation and pitfalls
+
+Use actual counts rather than percentages; paired categorical outcomes need methods that account for pairing.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+A table has 3 rows and 4 columns. What are the usual independence-test degrees of freedom?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+They are $(3-1)(4-1)=6$, assuming the standard model with no structural constraints.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- NIST/SEMATECH. *[e-Handbook of Statistical Methods: Detailed Table of Contents](https://www.itl.nist.gov/div898/handbook/dtoc.htm)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [5.2 ← Previous](../topic-5-2/)

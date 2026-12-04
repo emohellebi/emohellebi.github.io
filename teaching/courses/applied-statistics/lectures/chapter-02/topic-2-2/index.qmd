@@ -12,38 +12,49 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Introduction to Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Population versus sample. -->
-
-*To be developed.*
+- Distinguish populations, samples, parameters, and statistics.
+- Explain how selection and assignment affect conclusions.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+The **population** is the set of units about which the question is asked. The **sample** is the subset observed. A population quantity, such as mean height $\mu$, is a parameter; a sample quantity, such as $\bar x$, is a statistic. Inference uses sample information to learn about a parameter.
 
-*To be developed.*
+Define the population by place, time, and eligibility. A sampling frame is the operational list from which units can be selected; it may omit part of the target population. Random sampling supports generalization to a defined population. Random assignment of treatments supports causal comparison within an experiment. They solve different design problems.
+
+Selection bias, nonresponse, and measurement error can distort estimates. A larger sample reduces ordinary sampling variability under suitable conditions, but does not automatically fix systematic bias. Repeated measurements from the same person also do not supply the same information as the same number of independent people.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+To estimate mean commute time for all enrolled students, a researcher surveys 80 volunteers from one morning class. The 80 students are the sample; all enrolled students are the intended population. The sample mean is a statistic. Class timing and volunteer participation may overrepresent particular commuting patterns, so the estimate may not generalize to all students.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+Do not use a large convenience sample as evidence that selection bias has disappeared.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+A university randomly samples 200 students, but only 60 respond. What remains uncertain?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Random selection helps at the invitation stage. Nonresponse can still bias the result if response is related to the outcome. Compare respondents with the sampling frame and discuss the likely direction of bias.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- OpenStax. *[Introductory Statistics 2e](https://openstax.org/books/introductory-statistics-2e/pages/1-introduction)*. Accessed December 4, 2026.
+- Penn State STAT 414. *[The Big Picture](https://online.stat.psu.edu/stat414/Lesson01)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [2.1.2 ← Previous](../topic-2-1-2/)

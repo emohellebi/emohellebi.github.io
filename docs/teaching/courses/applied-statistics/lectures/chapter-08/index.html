@@ -71,6 +71,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../styles-20260924.css">
@@ -346,8 +375,13 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#chapter-purpose" id="toc-chapter-purpose" class="nav-link active" data-scroll-target="#chapter-purpose">Chapter purpose</a></li>
   <li><a href="#topic-pages" id="toc-topic-pages" class="nav-link" data-scroll-target="#topic-pages">Topic pages</a></li>
-  <li><a href="#topics" id="toc-topics" class="nav-link" data-scroll-target="#topics">Topics</a></li>
-  <li><a href="#develop-this-chapter" id="toc-develop-this-chapter" class="nav-link" data-scroll-target="#develop-this-chapter">Develop this chapter</a></li>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#the-chapter-in-practice" id="toc-the-chapter-in-practice" class="nav-link" data-scroll-target="#the-chapter-in-practice">The chapter in practice</a></li>
+  <li><a href="#visual-intuition" id="toc-visual-intuition" class="nav-link" data-scroll-target="#visual-intuition">Visual intuition</a></li>
+  <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#chapter-practice" id="toc-chapter-practice" class="nav-link" data-scroll-target="#chapter-practice">Chapter practice</a></li>
+  <li><a href="#before-moving-on" id="toc-before-moving-on" class="nav-link" data-scroll-target="#before-moving-on">Before moving on</a></li>
+  <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
 </nav>
     </div>
@@ -397,6 +431,19 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p><a href="../../labs/lab-08/">Open Lab 8 →</a></p>
 </div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Chapter draft
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.</p>
+</div>
+</div>
 <section id="chapter-purpose" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-purpose">Chapter purpose</h2>
 <p>Study the mathematical structure that explains why statistical estimators behave as they do and when their guarantees apply.</p>
@@ -412,43 +459,62 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="topic-8-5/">8.5 Asymptotics</a></li>
 </ul>
 </section>
-<section id="topics" class="level2">
-<h2 class="anchored" data-anchor-id="topics">Topics</h2>
-<div class="statx-topic-grid">
-<div class="statx-topic-card">
-<p><span>8.1</span></p>
-<section id="formal-probability" class="level3">
-<h3 class="anchored" data-anchor-id="formal-probability">Formal probability</h3>
-<p>Probability spaces, events, random variables, expectations, and variance.</p>
+<section id="learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
+<ul>
+<li>Connect probability spaces, distributions, and likelihoods.</li>
+<li>Derive simple MLE and Bayesian point estimates.</li>
+<li>Compare estimators and recognize the scope of asymptotic results.</li>
+</ul>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>8.2</span></p>
-<section id="likelihood" class="level3">
-<h3 class="anchored" data-anchor-id="likelihood">Likelihood</h3>
-<p>Represent the support that observed data provide for parameter values.</p>
+<section id="the-chapter-in-practice" class="level2">
+<h2 class="anchored" data-anchor-id="the-chapter-in-practice">The chapter in practice</h2>
+<p>Mathematical statistics makes the structure behind earlier procedures explicit. A probability space defines events and their probabilities, and a random variable maps outcomes to numerical quantities. Its distribution supplies expectations, variances, and the sampling model used for inference.</p>
+<p>A likelihood holds the data fixed and compares parameter values. Independence often turns it into a product, and logarithms turn the product into a sum. Maximum likelihood chooses a maximizer over the allowed parameter space. Bayesian inference additionally uses a prior; MAP and posterior mean summarize the resulting posterior differently.</p>
+<p>Evaluate an estimator across possible datasets. Bias describes systematic displacement, variance describes sample-to-sample instability, and squared bias plus variance gives mean squared error. For prediction under squared loss, irreducible outcome noise adds a third component. This connects mathematical estimation to the practical problem of overfitting.</p>
+<p>Large-sample theory describes sequences of estimators. Consistency concerns convergence to a target; asymptotic normality describes scaled fluctuations. These properties require conditions and can fail at boundaries or under misspecification. A derivation should state its parameter space, assumptions, and approximation before being used as a guarantee about a particular small dataset.</p>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>8.3</span></p>
-<section id="estimation-theory" class="level3">
-<h3 class="anchored" data-anchor-id="estimation-theory">Estimation theory</h3>
-<p>Maximum likelihood, maximum a posteriori estimation, and estimator properties.</p>
-</section>
-</div>
-<div class="statx-topic-card">
-<p><span>8.4–8.5</span></p>
-<section id="generalization-and-limits" class="level3">
-<h3 class="anchored" data-anchor-id="generalization-and-limits">Generalization and limits</h3>
-<p>Bias–variance tradeoff, consistency, limiting distributions, and asymptotics.</p>
-</section>
-</div>
+<section id="visual-intuition" class="level2">
+<h2 class="anchored" data-anchor-id="visual-intuition">Visual intuition</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../figures/chapter-08.png" class="img-fluid figure-img" alt="Prior, normalized-for-display likelihood, and posterior curves over a success probability."></p>
+<figcaption>For 8 successes in 10 Bernoulli trials, compare a Beta(2,2) prior, the likelihood rescaled to integrate to one for display, and the Beta(10,4) posterior. The likelihood’s rescaling does not make it a posterior.</figcaption>
+</figure>
 </div>
 </section>
-<section id="develop-this-chapter" class="level2">
-<h2 class="anchored" data-anchor-id="develop-this-chapter">Develop this chapter</h2>
-<p>Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.</p>
-<p><span class="statx-status">Development workspace</span></p>
+<section id="worked-example" class="level2">
+<h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
+<p>For 8 successes in 10 independent Bernoulli trials, the MLE is 0.8. Under a Beta(2,2) prior, the posterior is Beta(10,4), with mode 0.75 and mean about 0.714. These answers arise from different estimation rules. To choose among them, state the inferential framework, loss or summary of interest, and the role of the prior; do not select the value closest to a preferred conclusion.</p>
+</section>
+<section id="chapter-practice" class="level2">
+<h2 class="anchored" data-anchor-id="chapter-practice">Chapter practice</h2>
+<p>Estimator A is unbiased with variance 9. Estimator B has bias 1 and variance 4. Which has smaller mean squared error?</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>A has MSE 9; B has MSE <span class="math inline">\(1^2+4=5\)</span>. B has smaller MSE under squared-error loss even though it is biased. Unbiasedness alone does not determine overall performance.</p>
+</div>
+</details>
+</section>
+<section id="before-moving-on" class="level2">
+<h2 class="anchored" data-anchor-id="before-moving-on">Before moving on</h2>
+<ul>
+<li>Explain the main ideas in words before using a formula.</li>
+<li>Identify the observational unit, target quantity, and assumptions in the worked example.</li>
+<li>Complete the numbered topic lessons and compare your practice answers with the suggested solutions.</li>
+<li>Record questions, alternative examples, and revisions as you review.</li>
+</ul>
+</section>
+<section id="sources-and-further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
+<ul>
+<li>Penn State STAT 415. <em><a href="https://online.stat.psu.edu/stat415/Lesson02">Estimation (Part I)</a></em>. Accessed December 4, 2026.</li>
+<li>Penn State STAT 415. <em><a href="https://online.stat.psu.edu/stat415/Lesson04">Maximum Likelihood Estimation (MLE) (Part I)</a></em>. Accessed December 4, 2026.</li>
+<li>Penn State STAT 415. <em><a href="https://stats-web.quarto.pub/stat_415_q_dev/Lesson11.html">Bayesian Methods</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../chapter-07/">← Chapter 7</a> <a href="../">Chapter directory →</a></p>
 </div>

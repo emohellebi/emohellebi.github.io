@@ -12,38 +12,63 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Regression and Modeling](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Assumptions and diagnostics. -->
-
-*To be developed.*
+- Use residual displays to investigate model assumptions.
+- Distinguish unusual outcomes from high leverage and influence.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A model earns interpretation through both design and diagnostics. For ordinary least squares, a correctly specified conditional mean and suitable exogeneity conditions support coefficient interpretation; classical standard errors additionally assume a particular variance and dependence structure. Normal errors are useful for exact small-sample t and F inference, rather than a requirement for calculating a least-squares line.
 
-*To be developed.*
+Inspect residuals versus fitted values for curvature and changing spread. Inspect a Q–Q plot for unusual tail behavior. Plot residuals in time or collection order to look for dependence. Heteroskedasticity can call for a better variance model or suitable robust standard errors; clustered data need methods that reflect the clustering.
+
+An outlier is unusual in outcome relative to the fit. A high-leverage observation has an unusual predictor combination. Influence concerns how much a fitted result changes when an observation is altered or removed. These concepts overlap but are not identical. Investigate data quality and report sensitivity rather than deleting points to improve significance.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+A residual-versus-fitted plot has a U shape. A straight-line conditional mean may be missing curvature. A funnel-shaped spread instead suggests nonconstant variance. A point at an extreme x value may strongly determine the slope even if its residual is small; leave-one-out sensitivity helps assess influence.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+fit <- lm(mpg ~ wt + hp, data = mtcars)
+plot(fitted(fit), residuals(fit), xlab = "Fitted fuel economy",
+     ylab = "Residual", main = "Residuals versus fitted values")
+abline(h = 0, lty = 2)
+qqnorm(residuals(fit))
+qqline(residuals(fit))
+```
+
+## Interpretation and pitfalls
+
+A successful normality test does not establish independence or correct functional form.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Residuals from repeated readings on each subject are similar within subjects. Is a larger ordinary regression sample size enough to fix the issue?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+No. Within-subject dependence changes the information and uncertainty. Consider a model or standard-error procedure that represents the repeated-measure structure.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- NIST/SEMATECH. *[Linear Least Squares Regression](https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm)*. Accessed December 4, 2026.
+- NIST/SEMATECH. *[e-Handbook of Statistical Methods: Detailed Table of Contents](https://www.itl.nist.gov/div898/handbook/dtoc.htm)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [6.3 ← Previous](../topic-6-3/)

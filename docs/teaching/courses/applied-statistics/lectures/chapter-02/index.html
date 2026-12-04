@@ -71,6 +71,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../styles-20260924.css">
@@ -346,8 +375,13 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#chapter-purpose" id="toc-chapter-purpose" class="nav-link active" data-scroll-target="#chapter-purpose">Chapter purpose</a></li>
   <li><a href="#topic-pages" id="toc-topic-pages" class="nav-link" data-scroll-target="#topic-pages">Topic pages</a></li>
-  <li><a href="#topics" id="toc-topics" class="nav-link" data-scroll-target="#topics">Topics</a></li>
-  <li><a href="#develop-this-chapter" id="toc-develop-this-chapter" class="nav-link" data-scroll-target="#develop-this-chapter">Develop this chapter</a></li>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#the-chapter-in-practice" id="toc-the-chapter-in-practice" class="nav-link" data-scroll-target="#the-chapter-in-practice">The chapter in practice</a></li>
+  <li><a href="#visual-intuition" id="toc-visual-intuition" class="nav-link" data-scroll-target="#visual-intuition">Visual intuition</a></li>
+  <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#chapter-practice" id="toc-chapter-practice" class="nav-link" data-scroll-target="#chapter-practice">Chapter practice</a></li>
+  <li><a href="#before-moving-on" id="toc-before-moving-on" class="nav-link" data-scroll-target="#before-moving-on">Before moving on</a></li>
+  <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
 </nav>
     </div>
@@ -397,6 +431,19 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p><a href="../../labs/lab-02/">Open Lab 2 →</a></p>
 </div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Chapter draft
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.</p>
+</div>
+</div>
 <section id="chapter-purpose" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-purpose">Chapter purpose</h2>
 <p>Learn how statistical questions connect populations, samples, variables, numerical summaries, and visual evidence.</p>
@@ -422,44 +469,61 @@ ul.task-list li input[type="checkbox"] {
 </ul></li>
 </ul>
 </section>
-<section id="topics" class="level2">
-<h2 class="anchored" data-anchor-id="topics">Topics</h2>
-<div class="statx-topic-grid">
-<div class="statx-topic-card">
-<p><span>2.1</span></p>
-<section id="types-of-data" class="level3">
-<h3 class="anchored" data-anchor-id="types-of-data">Types of data</h3>
-<p>Categorical versus numerical; discrete versus continuous.</p>
+<section id="learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
+<ul>
+<li>Define a population, sample, observational unit, and variable.</li>
+<li>Select summaries and plots suited to a measurement scale.</li>
+<li>Explain what descriptive results can and cannot establish.</li>
+</ul>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>2.2</span></p>
-<section id="population-versus-sample" class="level3">
-<h3 class="anchored" data-anchor-id="population-versus-sample">Population versus sample</h3>
-<p>Parameters, statistics, sampling, representativeness, and bias.</p>
+<section id="the-chapter-in-practice" class="level2">
+<h2 class="anchored" data-anchor-id="the-chapter-in-practice">The chapter in practice</h2>
+<p>Start with a question about a defined population, then identify what was actually observed. A dataset’s rows should have a clear meaning: a person, a field plot, or one occasion on which a unit was measured. If rows are repeated observations on the same unit, that dependence matters later.</p>
+<p>Next, make a data dictionary. Record variable definitions, units, category meanings, missing-value codes, and the sampling process. A column of numbers might contain measurements, category codes, or identifiers; arithmetic is only meaningful when the underlying scale supports it.</p>
+<p>Describe numerical distributions with center, spread, shape, and unusual values together. Use mean and standard deviation when they communicate the question well, and consider median and IQR for a skewed distribution. For categories, report counts and proportions with their denominators. Graphs should reveal information that summaries omit.</p>
+<p>Descriptive work is also an audit. Check impossible values, duplicate records, and discrepancies in units. Do not automatically delete a surprising observation: investigate its origin and report consequential decisions. These steps provide the foundation for later inference; they do not remove selection bias or establish causal effects.</p>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>2.3</span></p>
-<section id="descriptive-statistics" class="level3">
-<h3 class="anchored" data-anchor-id="descriptive-statistics">Descriptive statistics</h3>
-<p>Mean, median, mode, range, variance, and standard deviation.</p>
-</section>
-</div>
-<div class="statx-topic-card">
-<p><span>2.4</span></p>
-<section id="data-visualization" class="level3">
-<h3 class="anchored" data-anchor-id="data-visualization">Data visualization</h3>
-<p>Histograms, boxplots, distribution shape, center, spread, and unusual observations.</p>
-</section>
-</div>
+<section id="visual-intuition" class="level2">
+<h2 class="anchored" data-anchor-id="visual-intuition">Visual intuition</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../figures/chapter-02.png" class="img-fluid figure-img" alt="Five waiting times at 2, 3, 3, 4, and 18 minutes, with mean 6 and median 3 indicated."></p>
+<figcaption>The same five illustrative waiting times shown individually and as a boxplot. The long wait influences the mean more than the median.</figcaption>
+</figure>
 </div>
 </section>
-<section id="develop-this-chapter" class="level2">
-<h2 class="anchored" data-anchor-id="develop-this-chapter">Develop this chapter</h2>
-<p>Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.</p>
-<p><span class="statx-status">Development workspace</span></p>
-<p>This page is ready for detailed lessons, worked examples, visual demonstrations, knowledge checks, and links to datasets.</p>
+<section id="worked-example" class="level2">
+<h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
+<p>A researcher records waiting times of 2, 3, 3, 4, and 18 minutes for five visitors. The mean is 6 minutes, the median is 3, and the range is 16. A summary of “mean wait: 6 minutes” hides the central cluster and the long wait. Report the sample size and a plot, investigate whether 18 is valid, and state how the visitors were selected. Five visitors from one morning are not automatically representative of every visitor throughout the year.</p>
+</section>
+<section id="chapter-practice" class="level2">
+<h2 class="anchored" data-anchor-id="chapter-practice">Chapter practice</h2>
+<p>A classroom has 10 students with mean score 60 and another has 30 with mean score 80. Find the combined mean and explain why an unweighted mean of 70 answers a different question.</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>The combined mean is <span class="math inline">\((10(60)+30(80))/40=75\)</span>. A value of 70 weights classrooms equally; 75 weights individual students equally. The target determines the correct weights.</p>
+</div>
+</details>
+</section>
+<section id="before-moving-on" class="level2">
+<h2 class="anchored" data-anchor-id="before-moving-on">Before moving on</h2>
+<ul>
+<li>Explain the main ideas in words before using a formula.</li>
+<li>Identify the observational unit, target quantity, and assumptions in the worked example.</li>
+<li>Complete the numbered topic lessons and compare your practice answers with the suggested solutions.</li>
+<li>Record questions, alternative examples, and revisions as you review.</li>
+</ul>
+</section>
+<section id="sources-and-further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
+<ul>
+<li>Penn State STAT 414. <em><a href="https://online.stat.psu.edu/stat414/Lesson01">The Big Picture</a></em>. Accessed December 4, 2026.</li>
+<li>OpenStax. <em><a href="https://openstax.org/books/introductory-statistics-2e/pages/2-introduction">Descriptive Statistics</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../chapter-01/">← Chapter 1</a> <a href="../chapter-03/">Chapter 3 →</a></p>
 </div>

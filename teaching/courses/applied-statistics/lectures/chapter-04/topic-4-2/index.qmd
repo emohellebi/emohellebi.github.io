@@ -12,38 +12,65 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Statistical Inference](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Central Limit Theorem—a major milestone. -->
-
-*To be developed.*
+- State the scope of the classical Central Limit Theorem.
+- Recognize when a normal approximation may be poor.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+For independent identically distributed observations with finite mean $\mu$ and finite positive variance $\sigma^2$, the classical Central Limit Theorem (CLT) states
 
-*To be developed.*
+$$\frac{\bar X-\mu}{\sigma/\sqrt n}\xrightarrow{d}N(0,1).$$
+
+The theorem concerns the distribution of a standardized mean as sample size grows. It does not say the observations become normally distributed. In an exponential population, for example, individual values remain right-skewed while averages become increasingly close to a normal shape.
+
+There is no universal sample-size cutoff that guarantees a good approximation. Tail behavior, skewness, dependence, and the probability being approximated all matter. Rare-event binomial proportions and heavy-tailed data can require special care. If observations themselves are normal, the sample mean is exactly normal for every n.
+
+Use the CLT as a bridge from a sampling design to an approximate reference distribution. Inspect whether the assumptions and approximation are reasonable for the particular question.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+A process produces independent observations with mean 20 and standard deviation 8. For n=64, the mean has standard error 1. A CLT approximation gives $P(\bar X>22)\approx P(Z>2)=0.0228$. This approximation may be poor at n=64 if the population has unusually extreme tails; sample size alone does not settle the issue.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+set.seed(42)
+means <- replicate(2000, mean(rexp(64, rate = 1 / 20)))
+# This simulation uses an exponential population with mean and SD both 20.
+hist(means, breaks = 30, xlab = "Sample mean", main = "Means of 64 observations")
+c(simulated_SE = sd(means), theoretical_SE = 20 / sqrt(64))
+```
+
+## Interpretation and pitfalls
+
+The CLT does not repair selection bias, dependence, or infinite variance in the classical setting.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+If data are highly right-skewed, does increasing n make their individual-value histogram normal?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+No. The population shape persists. The sampling distribution of a suitably standardized mean may approach normality under the theorem’s conditions.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[The Central Limit Theorem](https://online.stat.psu.edu/stat414/Lesson27)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [4.1 ← Previous](../topic-4-1/)

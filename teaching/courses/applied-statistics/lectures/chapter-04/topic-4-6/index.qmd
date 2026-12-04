@@ -12,38 +12,53 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Statistical Inference](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Power and sample size. -->
-
-*To be developed.*
+- Plan a study using a meaningful target effect or precision.
+- Explain how variability, sample size, and alpha affect power.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Sample-size planning starts with a scientific question: what difference matters, or how narrow should an interval be? Specify the outcome scale, sampling structure, anticipated variability, decision threshold, and desired power or precision before collecting data.
 
-*To be developed.*
+For a mean with known standard deviation $\sigma$, a normal-based two-sided margin of error m suggests
+
+$$n\geq\left(\frac{z_{1-\alpha/2}\sigma}{m}\right)^2.$$
+
+Round upward. When sigma is estimated, samples are clustered, or the analysis is more complex, this calculation needs refinement. Plan for missing outcomes and distinguish the number of independent units from the number of measurements.
+
+Power increases with a larger true effect, greater effective sample size, or lower noise, other things equal. Report a range of plausible planning assumptions. A retrospective power value obtained by substituting the observed effect adds little to the observed p-value; confidence intervals are more useful for describing precision after a study.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+With known sigma=10 and a target 95% margin of error no greater than 2, the normal calculation gives $n\geq(1.96\cdot10/2)^2=96.04$, so at least 97 independent observations are needed. If only 80% are expected to provide usable outcomes, invite at least $\lceil97/0.8\rceil=122$, while also addressing possible nonresponse bias.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+More repeated measurements within a few clusters may add much less information than more independent clusters.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Under this formula, how does n change when the target margin of error is halved?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+It must be multiplied by four because n is proportional to $1/m^2$.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- NIST/SEMATECH. *[What are confidence intervals?](https://www.itl.nist.gov/div898/handbook/prc/section1/prc14.htm)*. Accessed December 4, 2026.
+- NIST/SEMATECH. *[e-Handbook of Statistical Methods: Detailed Table of Contents](https://www.itl.nist.gov/div898/handbook/dtoc.htm)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [4.5 ← Previous](../topic-4-5/)

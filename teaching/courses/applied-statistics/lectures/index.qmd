@@ -11,10 +11,10 @@ css: ../chapter-pages.css
 
 ## Eight-chapter learning path
 
-Each chapter develops one layer of statistical reasoning and connects directly to a guided laboratory.
+Each chapter develops one layer of statistical reasoning through draft explanations, worked examples, practice questions, and references. Topic lessons include suggested answers. The linked laboratories remain a separate course component in development.
 
 ::: {.statx-directory}
-<a class="statx-directory-card" href="chapter-01/"><span>CHAPTER 01 · AVAILABLE</span><h3>Mathematical Foundations</h3><p>Fractions, percentages, exponents, algebra, functions, graphs, and introductory probability.</p><b>START CHAPTER →</b></a>
+<a class="statx-directory-card" href="chapter-01/"><span>CHAPTER 01 · DRAFT</span><h3>Mathematical Foundations</h3><p>Fractions, percentages, exponents, algebra, functions, graphs, and introductory probability.</p><b>START CHAPTER →</b></a>
 
 <a class="statx-directory-card" href="chapter-02/"><span>CHAPTER 02</span><h3>Introduction to Statistics</h3><p>Data types, populations and samples, descriptive statistics, and visualization.</p><b>OPEN CHAPTER →</b></a>
 

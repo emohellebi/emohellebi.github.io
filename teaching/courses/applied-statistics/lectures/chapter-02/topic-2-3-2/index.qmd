@@ -12,38 +12,52 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Introduction to Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Range, variance, and standard deviation. -->
-
-*To be developed.*
+- Compute sample variance and standard deviation.
+- Interpret spread using the correct units.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+The range is $\max(x)-\min(x)$ and uses only the two extremes. Sample variance averages squared deviations with a degrees-of-freedom correction:
 
-*To be developed.*
+$$s^2=\frac{\sum_{i=1}^{n}(x_i-\bar x)^2}{n-1},\qquad s=\sqrt{s^2}.$$
+
+The denominator $n-1$ corrects the bias that would arise from estimating the population variance using deviations around an estimated mean, under independent identically distributed sampling with finite variance. It does not make $s$ exactly unbiased for the population standard deviation.
+
+Variance has squared units; standard deviation has the original units. Adding a constant to every value changes the mean but leaves spread unchanged. Multiplying every value by $c$ multiplies the standard deviation by $|c|$ and variance by $c^2$.
+
+Outliers can dominate squared deviations. Pair standard deviation with a plot, and consider IQR when the central spread is the quantity of interest.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For $2,4,6$, the mean is 4. The squared deviations are 4, 0, and 4, so $s^2=8/2=4$ and $s=2$. The range is 4. If these values are centimeters, variance is 4 square centimeters and standard deviation is 2 centimeters.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+Variance and standard deviation are not interchangeable, and neither is a confidence interval.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Multiply $2,4,6$ by 10. What happens to the mean, standard deviation, and variance?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The mean becomes 40, the sample standard deviation becomes 20, and the sample variance becomes 400.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- OpenStax. *[Descriptive Statistics](https://openstax.org/books/introductory-statistics-2e/pages/2-introduction)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [2.3.1 ← Previous](../topic-2-3-1/)

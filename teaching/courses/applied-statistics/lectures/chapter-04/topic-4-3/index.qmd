@@ -12,38 +12,65 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Statistical Inference](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Confidence intervals. -->
-
-*To be developed.*
+- Construct a confidence interval with an appropriate reference distribution.
+- Interpret confidence as a property of repeated use of a procedure.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A confidence interval combines an estimate with its uncertainty. For a mean from an independent normal sample with unknown population variance, the usual interval is
 
-*To be developed.*
+$$\bar x\pm t_{n-1,1-\alpha/2}\frac{s}{\sqrt n}.$$
+
+The t distribution accounts for estimating the population standard deviation. With large, well-behaved samples the procedure can also serve as an approximation. The interval’s validity still depends on the design and assumptions, especially with small samples, strong skewness, or outliers.
+
+A 95% procedure covers the fixed population parameter in 95% of repeated samples under its conditions. After observing an interval, the ordinary frequentist interpretation does not assign a 95% posterior probability to the fixed parameter. A confidence interval for a mean also differs from a prediction interval for a future observation.
+
+Wider confidence levels increase interval width. Larger effective sample sizes usually decrease it. Report units, the parameter being estimated, and the method alongside the endpoints.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For n=25, $\bar x=52$, and s=10, standard error is 2. With 24 degrees of freedom, the 95% t critical value is about 2.064. The interval is $52\pm2.064(2)$, or approximately [47.87, 56.13]. It describes uncertainty about the population mean, not the range containing 95% of individual observations.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+n <- 25
+xbar <- 52
+s <- 10
+xbar + c(-1, 1) * qt(0.975, df = n - 1) * s / sqrt(n)
+```
+
+## Interpretation and pitfalls
+
+An interval excluding zero does not establish that an effect is large or practically important.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Holding the data fixed, would a 99% interval be wider or narrower than a 95% interval? Why?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Wider. The procedure must cover the parameter more often across repeated samples, requiring a larger critical value.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- NIST/SEMATECH. *[What are confidence intervals?](https://www.itl.nist.gov/div898/handbook/prc/section1/prc14.htm)*. Accessed December 4, 2026.
+- NIST/SEMATECH. *[Confidence Limits for the Mean](https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [4.2 ← Previous](../topic-4-2/)

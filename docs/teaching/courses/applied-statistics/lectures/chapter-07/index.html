@@ -346,8 +346,13 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#chapter-purpose" id="toc-chapter-purpose" class="nav-link active" data-scroll-target="#chapter-purpose">Chapter purpose</a></li>
   <li><a href="#topic-pages" id="toc-topic-pages" class="nav-link" data-scroll-target="#topic-pages">Topic pages</a></li>
-  <li><a href="#topics" id="toc-topics" class="nav-link" data-scroll-target="#topics">Topics</a></li>
-  <li><a href="#develop-this-chapter" id="toc-develop-this-chapter" class="nav-link" data-scroll-target="#develop-this-chapter">Develop this chapter</a></li>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#the-chapter-in-practice" id="toc-the-chapter-in-practice" class="nav-link" data-scroll-target="#the-chapter-in-practice">The chapter in practice</a></li>
+  <li><a href="#visual-intuition" id="toc-visual-intuition" class="nav-link" data-scroll-target="#visual-intuition">Visual intuition</a></li>
+  <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#chapter-practice" id="toc-chapter-practice" class="nav-link" data-scroll-target="#chapter-practice">Chapter practice</a></li>
+  <li><a href="#before-moving-on" id="toc-before-moving-on" class="nav-link" data-scroll-target="#before-moving-on">Before moving on</a></li>
+  <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
 </nav>
     </div>
@@ -397,6 +402,19 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p><a href="../../labs/lab-07/">Open Lab 7 →</a></p>
 </div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Chapter draft
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.</p>
+</div>
+</div>
 <section id="chapter-purpose" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-purpose">Chapter purpose</h2>
 <p>Extend classical methods using flexible tools for data that are small, irregular, incomplete, highly predictive, or dependent over time.</p>
@@ -413,43 +431,62 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="topic-7-6/">7.6 Introduction to time series</a></li>
 </ul>
 </section>
-<section id="topics" class="level2">
-<h2 class="anchored" data-anchor-id="topics">Topics</h2>
-<div class="statx-topic-grid">
-<div class="statx-topic-card">
-<p><span>7.1–7.2</span></p>
-<section id="distribution-light-methods" class="level3">
-<h3 class="anchored" data-anchor-id="distribution-light-methods">Distribution-light methods</h3>
-<p>Nonparametric comparisons and bootstrap uncertainty.</p>
+<section id="learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
+<ul>
+<li>Match rank-based, resampling, and Bayesian tools to a question.</li>
+<li>Handle missingness and dependence as modeling choices.</li>
+<li>Validate an entire analysis procedure without leakage.</li>
+</ul>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>7.3</span></p>
-<section id="cross-validation" class="level3">
-<h3 class="anchored" data-anchor-id="cross-validation">Cross-validation</h3>
-<p>Estimate how well a model generalizes beyond its training data.</p>
+<section id="the-chapter-in-practice" class="level2">
+<h2 class="anchored" data-anchor-id="the-chapter-in-practice">The chapter in practice</h2>
+<p>Modern statistical practice extends classical methods while retaining the same discipline: define the target, specify assumptions, quantify uncertainty, and evaluate the conclusion. Flexible methods should solve a concrete problem rather than merely add complexity.</p>
+<p>Rank-based methods can reduce reliance on a particular outcome distribution, but their interpretation still depends on design and distributional structure. Bootstrap methods resample suitable independent units to approximate estimator variability. Cross-validation estimates out-of-sample performance by holding observations or groups out of fitting. These procedures answer different questions and should not be treated as interchangeable.</p>
+<p>Missing data require a mechanism and an uncertainty strategy. Distinguish MCAR, MAR, and MNAR; consider imputation models and sensitivity to unobserved departures. Imputation for prediction belongs inside training folds. Bayesian methods combine a prior with the likelihood and allow posterior and posterior predictive statements, conditional on those choices.</p>
+<p>Time series add ordering and dependence. Forecast evaluation must respect what information was available at the prediction date. Resampling individual time points or randomly shuffling months can destroy the process being modeled. Across these methods, the correct unit and information boundary matter as much as the calculation.</p>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>7.4</span></p>
-<section id="missing-data" class="level3">
-<h3 class="anchored" data-anchor-id="missing-data">Missing data</h3>
-<p>Recognize missingness mechanisms and the risks of incomplete-case analysis.</p>
-</section>
-</div>
-<div class="statx-topic-card">
-<p><span>7.5–7.6</span></p>
-<section id="bayesian-and-time-dependent-reasoning" class="level3">
-<h3 class="anchored" data-anchor-id="bayesian-and-time-dependent-reasoning">Bayesian and time-dependent reasoning</h3>
-<p>Introduce Bayesian updating and the special structure of time series.</p>
-</section>
-</div>
+<section id="visual-intuition" class="level2">
+<h2 class="anchored" data-anchor-id="visual-intuition">Visual intuition</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../figures/chapter-07.png" class="img-fluid figure-img" alt="A synthetic time series split into an earlier training period and a later evaluation period, with a naive forecast."></p>
+<figcaption>A time-ordered evaluation boundary keeps future observations out of training. The dashed line is a last-observation forecast benchmark. All values are simulated.</figcaption>
+</figure>
 </div>
 </section>
-<section id="develop-this-chapter" class="level2">
-<h2 class="anchored" data-anchor-id="develop-this-chapter">Develop this chapter</h2>
-<p>Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.</p>
-<p><span class="statx-status">Development workspace</span></p>
+<section id="worked-example" class="level2">
+<h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
+<p>A dataset records repeated monthly measurements from ten farms, with some missed visits. To predict a future month at a new farm, a random row split is insufficient: it may expose the same farms and future months during training. Define whether the target is new farms, future times, or both, then design evaluation accordingly. Fit any imputation only within each training set and discuss whether missing visits depend on unobserved poor outcomes.</p>
+</section>
+<section id="chapter-practice" class="level2">
+<h2 class="anchored" data-anchor-id="chapter-practice">Chapter practice</h2>
+<p>How do the main questions answered by bootstrap resampling and cross-validation differ?</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>A bootstrap commonly approximates how an estimator varies across samples, while cross-validation evaluates prediction from a fitting procedure on held-out observations. Both require schemes consistent with the dependence and sampling structure.</p>
+</div>
+</details>
+</section>
+<section id="before-moving-on" class="level2">
+<h2 class="anchored" data-anchor-id="before-moving-on">Before moving on</h2>
+<ul>
+<li>Explain the main ideas in words before using a formula.</li>
+<li>Identify the observational unit, target quantity, and assumptions in the worked example.</li>
+<li>Complete the numbered topic lessons and compare your practice answers with the suggested solutions.</li>
+<li>Record questions, alternative examples, and revisions as you review.</li>
+</ul>
+</section>
+<section id="sources-and-further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
+<ul>
+<li>James, Witten, Hastie, and Tibshirani. <em><a href="https://www.statlearning.com/">An Introduction to Statistical Learning, with Applications in R, second edition</a></em>. Accessed December 4, 2026.</li>
+<li>Stan Development Team. <em><a href="https://mc-stan.org/docs/stan-users-guide/multiple-imputation.html">Multiple Imputation</a></em>. Accessed December 4, 2026.</li>
+<li>Hyndman and Athanasopoulos. <em><a href="https://otexts.com/fpp3/toolbox.html">Forecasting: Principles and Practice, third edition: The forecaster’s toolbox</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../chapter-06/">← Chapter 6</a> <a href="../chapter-08/">Chapter 8 →</a></p>
 </div>

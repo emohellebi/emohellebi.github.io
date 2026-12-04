@@ -12,38 +12,64 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Regression and Modeling](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Logistic regression for binary outcomes. -->
-
-*To be developed.*
+- Convert between probability, odds, and log-odds.
+- Interpret a conditional odds ratio without calling it a risk ratio.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+For a binary outcome, logistic regression models the log-odds of success:
 
-*To be developed.*
+$$\log\frac{p}{1-p}=\eta=\beta_0+\beta_1x,\qquad p=\frac{1}{1+e^{-\eta}}.$$
+
+The inverse-logit transformation keeps predicted probabilities between 0 and 1. For an additive predictor without relevant interactions, $e^{\beta_1}$ is the conditional odds ratio for a one-unit increase in x. It is not generally a probability ratio or a constant change in probability. The probability change depends on the starting value.
+
+Model fitting usually maximizes a Bernoulli likelihood. Perfect separation can prevent finite ordinary maximum-likelihood coefficient estimates, and sparse outcomes can make estimates unstable. Assess calibration as well as discrimination. A classification threshold turns probabilities into decisions; choose it according to error costs and context rather than assuming 0.5 is always best.
+
+For grouped or repeated binary outcomes, consider dependence and exposure structure instead of treating every record as independent.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For $\eta=-2+0.8x$, x=1 gives $p=1/(1+e^{1.2})\approx0.231$. At x=2, p is about 0.401. The odds ratio for one extra unit is $e^{0.8}\approx2.226$, while the probability increase in this comparison is about 0.170. Doubling odds does not double probability in general.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+x <- c(1, 2)
+p <- plogis(-2 + 0.8 * x)
+cbind(x = x, probability = p)
+exp(0.8)  # conditional odds ratio
+```
+
+## Interpretation and pitfalls
+
+An odds ratio should not be described as a risk ratio except as a justified approximation in an appropriate setting.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+If the log-odds is zero, what are the odds and probability?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Odds are $e^0=1$, and probability is $1/(1+1)=0.5$.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- James, Witten, Hastie, and Tibshirani. *[An Introduction to Statistical Learning, with Applications in R, second edition](https://www.statlearning.com/)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [6.4 ← Previous](../topic-6-4/)

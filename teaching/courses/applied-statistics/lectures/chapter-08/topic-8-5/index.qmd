@@ -12,38 +12,64 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Mathematical Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Asymptotics. -->
-
-*To be developed.*
+- Distinguish consistency from asymptotic normality.
+- Explain why large-sample approximations require conditions.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Asymptotics studies sequences of procedures as sample size grows. An estimator is consistent if it converges in probability to the target parameter. This describes concentration near the truth, rather than exact unbiasedness at any finite n.
 
-*To be developed.*
+Asymptotic normality additionally describes a scaled error. For an iid sample mean with finite positive variance,
+
+$$\sqrt n(\bar X-\mu)\xrightarrow{d}N(0,\sigma^2).$$
+
+Under suitable regularity and correct-model conditions, many maximum-likelihood estimators have a similar form with covariance related to inverse Fisher information. These results can fail at boundaries, under nonidentifiability, with unsuitable tails, or when dependence is ignored.
+
+The delta method transfers an asymptotic approximation through a differentiable transformation g. For a smooth transformation of a sample mean, an approximate standard error is $|g'(\bar x)|SE(\bar x)$ when the required conditions hold. Large n does not remove bias from selecting the wrong population or consistently estimating the wrong target under model misspecification.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For a binomial proportion with true p away from 0 and 1, an approximate standard error is $\sqrt{\hat p(1-\hat p)/n}$. At n=100 and observed proportion 0.4, it is approximately 0.0490. At zero observed successes, this formula returns zero, a sign that this simple plug-in normal approximation is unsuitable; uncertainty has not actually vanished.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+p_hat <- 0.4
+n <- 100
+sqrt(p_hat * (1 - p_hat) / n)
+```
+
+## Interpretation and pitfalls
+
+“Asymptotically valid” does not supply a universal sample-size threshold or protect against design bias.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Is an estimator that always equals 7 consistent for an unknown population mean?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Only when the true target is 7. Consistency concerns convergence to the actual parameter, not stability or lack of sampling variation alone.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[The Central Limit Theorem](https://online.stat.psu.edu/stat414/Lesson27)*. Accessed December 4, 2026.
+- Penn State STAT 415. *[Estimation (Part I)](https://online.stat.psu.edu/stat415/Lesson02)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [8.4 ← Previous](../topic-8-4/)

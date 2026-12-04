@@ -70,6 +70,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
@@ -346,6 +375,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
   <li><a href="#key-ideas" id="toc-key-ideas" class="nav-link" data-scroll-target="#key-ideas">Key ideas</a></li>
   <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#interpretation-and-pitfalls" id="toc-interpretation-and-pitfalls" class="nav-link" data-scroll-target="#interpretation-and-pitfalls">Interpretation and pitfalls</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
@@ -390,36 +420,53 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Lesson in development
+Draft lesson
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This topic is a workspace for upcoming course material.</p>
+<p>Initial course draft for review and revision. Examples are illustrative unless a dataset is named.</p>
 </div>
 </div>
 <section id="learning-objectives" class="level2">
 <h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
-<!-- Add observable learning objectives for Formal probability theory. -->
-<p><em>To be developed.</em></p>
+<ul>
+<li>Identify the components of a probability space.</li>
+<li>Connect random variables with expectations and event probabilities.</li>
+</ul>
 </section>
 <section id="key-ideas" class="level2">
 <h2 class="anchored" data-anchor-id="key-ideas">Key ideas</h2>
-<!-- Add definitions, intuition, notation, and assumptions. -->
-<p><em>To be developed.</em></p>
+<p>A probability space is a triple <span class="math inline">\((\Omega,\mathcal F,P)\)</span>. The sample space <span class="math inline">\(\Omega\)</span> contains elementary outcomes. The sigma-algebra <span class="math inline">\(\mathcal F\)</span> specifies events and is closed under complements and countable unions. The probability measure satisfies nonnegativity, <span class="math inline">\(P(\Omega)=1\)</span>, and countable additivity for disjoint events.</p>
+<p>A real-valued random variable is a measurable function <span class="math inline">\(X:\Omega\to\mathbb R\)</span>. Measurability ensures statements such as <span class="math inline">\(\{X\leq x\}\)</span> are events with defined probabilities. Its distribution is the induced probability assignment on numerical values.</p>
+<p>For discrete X, <span class="math inline">\(E(X)=\sum_x xP(X=x)\)</span> when the expectation exists; for a density f, <span class="math inline">\(E(X)=\int x f(x)\,dx\)</span> under suitable integrability. Variance is <span class="math inline">\(E[(X-E(X))^2]\)</span> when finite. Two variables are independent when their joint event probabilities factor for all appropriate sets. Zero covariance alone does not generally establish independence.</p>
+<p>These definitions support the simpler counting rules and models used earlier; they clarify which operations require assumptions.</p>
 </section>
 <section id="worked-example" class="level2">
 <h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
-<!-- Add a question, reasoning, calculation, and interpretation. -->
-<p><em>To be developed.</em></p>
+<p>For a fair die, let <span class="math inline">\(\Omega=\{1,2,3,4,5,6\}\)</span>, take every subset as an event, and assign each elementary outcome probability 1/6. Define X=1 for an even roll and X=0 otherwise. Then <span class="math inline">\(P(X=1)=1/2\)</span>, so X is Bernoulli(1/2), although the underlying experiment has six elementary outcomes.</p>
+</section>
+<section id="interpretation-and-pitfalls" class="level2">
+<h2 class="anchored" data-anchor-id="interpretation-and-pitfalls">Interpretation and pitfalls</h2>
+<p>A random variable and an elementary outcome are different mathematical objects.</p>
 </section>
 <section id="practice" class="level2">
 <h2 class="anchored" data-anchor-id="practice">Practice</h2>
-<!-- Add exercises and feedback. -->
-<p><em>To be developed.</em></p>
+<p>Let A and B be disjoint. Why does <span class="math inline">\(P(A\cup B)=P(A)+P(B)\)</span> follow from the probability axioms?</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>Countable additivity applies to disjoint events; taking two nonempty events and the remaining events empty gives the two-event rule.</p>
+</div>
+</details>
 </section>
 <section id="sources-and-further-reading" class="level2">
 <h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
-<!-- Add citations for lesson content and resources here. -->
+<ul>
+<li>Penn State STAT 414. <em><a href="https://online.stat.psu.edu/statprogram/stat414">Introduction to Probability Theory</a></em>. Accessed December 4, 2026.</li>
+<li>Penn State STAT 414. <em><a href="https://online.stat.psu.edu/stat414/Lesson14">Continuous Random Variables</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../">Chapter overview</a> <a href="../topic-8-2/">Next → 8.2</a></p>
 </div>

@@ -12,38 +12,63 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Modern and Applied Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Bootstrapping. -->
-
-*To be developed.*
+- Describe a nonparametric bootstrap resampling scheme.
+- Identify situations requiring a different resampling unit.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+The nonparametric bootstrap approximates an estimator’s sampling behavior by repeatedly sampling n observations with replacement from the observed n units. Recalculate the statistic in each resample. The spread of bootstrap estimates provides an estimated standard error:
 
-*To be developed.*
+$$SE_{boot}=\sqrt{\frac{1}{B-1}\sum_{b=1}^B(\hat\theta_b^*-\bar\theta^*)^2}.$$
+
+This procedure treats the empirical distribution as a stand-in for the population. It is useful when an analytic standard error is inconvenient, but its validity depends on the statistic and the sampling structure. A percentile interval uses empirical quantiles of bootstrap estimates; it can have poor coverage for biased estimators, boundary parameters, or very small samples.
+
+Resample independent units. For paired outcomes, resample pairs. For cluster sampling, a cluster bootstrap may be needed. Time series can require blocks or a model-based scheme. Merely increasing B reduces simulation noise; it does not fix an unrepresentative original sample or an unsuitable bootstrap design.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For observations (2,4,6,8), one size-four bootstrap resample is (2,2,6,8), whose mean is 4.5. Another is (4,8,8,8), whose mean is 7. Repeating the procedure creates a distribution of means around the original mean of 5. The original data are not expanded into new independent scientific observations.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+set.seed(42)
+x <- c(2, 4, 6, 8)
+boot_means <- replicate(2000, mean(sample(x, length(x), replace = TRUE)))
+sd(boot_means)
+quantile(boot_means, c(0.025, 0.975)) # illustrative percentile interval
+```
+
+## Interpretation and pitfalls
+
+Bootstrap resampling cannot recover portions of a population absent from a biased sample.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+When bootstrapping a before/after mean difference, why resample pairs instead of the two columns separately?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Resampling pairs preserves within-unit association. Sampling columns independently destroys the pairing and changes the uncertainty structure.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- James, Witten, Hastie, and Tibshirani. *[An Introduction to Statistical Learning, with Applications in R, second edition](https://www.statlearning.com/)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [7.1 ← Previous](../topic-7-1/)

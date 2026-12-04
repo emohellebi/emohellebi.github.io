@@ -12,38 +12,67 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Comparing Groups](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for One-sample, two-sample, and paired t-tests. -->
-
-*To be developed.*
+- Choose a t-test from the study design.
+- Distinguish independent and paired standard errors.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A one-sample t-test compares one population mean with a reference value. For independent, approximately normal observations,
 
-*To be developed.*
+$$t=\frac{\bar x-\mu_0}{s/\sqrt n},\qquad df=n-1.$$
+
+A paired t-test is a one-sample test on within-pair differences. It requires independent pairs and a suitable distribution of differences; the two measurements within each pair are intentionally related. The question concerns the mean difference.
+
+For two independent groups, Welch’s t-test uses
+
+$$t=\frac{\bar x_A-\bar x_B-\Delta_0}{\sqrt{s_A^2/n_A+s_B^2/n_B}}.$$
+
+Its degrees of freedom are approximated from group sizes and variances. Unlike a pooled-variance test, it does not assume equal population variances. For small samples, outliers and strong nonnormality require attention. Independence follows from design, rather than from a normality test.
+
+Report the estimated difference, interval, group sizes, and units alongside the test result.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+A sample of 16 independent measurements has mean 13 and standard deviation 4. Testing a reference mean of 10 gives $t=(13-10)/(4/4)=3$ with 15 degrees of freedom. The two-sided p-value is about 0.009 and a 95% interval for the population mean is approximately [10.87, 15.13]. For before/after measurements on the same units, calculate a t statistic from their differences instead.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+difference <- c(2, 4, 6)
+t.test(difference, mu = 0)  # one-sample test on paired differences
+```
+
+## Interpretation and pitfalls
+
+Do not analyze paired outcomes as independent groups; doing so discards the matching structure.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Three paired improvements are 2, 4, and 6. Find the mean difference, its standard error, and the t statistic for zero change.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The mean difference is 4, sample standard deviation is 2, and standard error is $2/\sqrt3\approx1.155$. Thus $t\approx3.464$ with 2 degrees of freedom. The very small sample makes assumptions especially important.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- NIST/SEMATECH. *[Confidence Limits for the Mean](https://www.itl.nist.gov/div898/handbook/eda/section3/eda352.htm)*. Accessed December 4, 2026.
+- NIST/SEMATECH. *[Two-Sample t-Test for Equal Means](https://www.itl.nist.gov/div898/handbook/eda/section3/eda353.htm)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [Chapter overview](../)

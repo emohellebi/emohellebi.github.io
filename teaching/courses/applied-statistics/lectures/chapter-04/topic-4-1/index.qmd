@@ -12,38 +12,52 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Statistical Inference](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Sampling distributions. -->
-
-*To be developed.*
+- Distinguish the distribution of data from the distribution of an estimator.
+- Calculate a mean’s standard error under independent sampling.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A statistic changes from sample to sample. Its **sampling distribution** describes the values it would take under repeated sampling using the same design and sample size. This is different from the distribution of individual observations in one sample.
 
-*To be developed.*
+For independent identically distributed observations with mean $\mu$ and variance $\sigma^2$,
+
+$$E(\bar X)=\mu,\qquad \operatorname{Var}(\bar X)=\frac{\sigma^2}{n},\qquad SE(\bar X)=\frac{\sigma}{\sqrt n}.$$
+
+When the population standard deviation is unknown, estimate the standard error with $s/\sqrt n$. This formula depends on the sampling structure. Clusters, repeated measurements, time dependence, and a substantial sampling fraction from a finite population can require different calculations.
+
+A standard deviation summarizes variation among observations. A standard error summarizes variation in an estimator across possible samples. Increasing n can reduce standard error even when the population itself remains just as variable.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+Suppose a population has standard deviation 12 units. With independent samples of size 36, the sample mean has standard error $12/6=2$. With samples of size 144, standard error is $12/12=1$. Individual observations still have standard deviation 12 in both experiments; averaging more observations improves precision.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+The histogram of one sample is not the sampling distribution of its mean.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+If sample size grows from 25 to 100 and all other conditions stay fixed, what happens to the standard error?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+It is halved because $\sqrt{100}/\sqrt{25}=2$. Quadrupling n, rather than doubling it, halves this standard error.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[The Central Limit Theorem](https://online.stat.psu.edu/stat414/Lesson27)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [Chapter overview](../)

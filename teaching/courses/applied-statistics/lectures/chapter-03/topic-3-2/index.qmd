@@ -12,38 +12,52 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Probability Basics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Conditional probability. -->
-
-*To be developed.*
+- Calculate conditional probability from a table.
+- Identify how the conditioning event changes the denominator.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Conditional probability restricts attention to a known event. If $P(B)>0$,
 
-*To be developed.*
+$$P(A\mid B)=\frac{P(A\cap B)}{P(B)}.$$
+
+The denominator represents the outcomes still possible after learning $B$. In a frequency table, divide the joint count by the count in the conditioning group. Reversing the condition generally changes the answer: $P(A\mid B)$ need not equal $P(B\mid A)$.
+
+The multiplication rule follows immediately: $P(A\cap B)=P(A\mid B)P(B)$. This works for dependent events as well as independent ones. Independence is the special case $P(A\mid B)=P(A)$, when the condition has positive probability.
+
+Be explicit about sampling with or without replacement. Removing one item usually changes subsequent probabilities and therefore creates dependence between draws.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+Among 100 plots, 40 receive irrigation and 30 of those irrigated plots reach a growth target. Of the remaining 60 plots, 18 reach the target. Thus $P(\text{target}\mid\text{irrigated})=30/40=0.75$, while $P(\text{irrigated}\mid\text{target})=30/48=0.625$. The numerators agree, but the denominators answer different questions.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+Never report a conditional probability without naming the group on which you conditioned.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+A bag has 3 red and 2 blue balls. Two are drawn without replacement. Find the probability both are red.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The probability is $(3/5)(2/4)=3/10$. After the first red ball, only 2 of the remaining 4 balls are red.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[Introduction to Probability Theory](https://online.stat.psu.edu/statprogram/stat414)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [3.1 ← Previous](../topic-3-1/)

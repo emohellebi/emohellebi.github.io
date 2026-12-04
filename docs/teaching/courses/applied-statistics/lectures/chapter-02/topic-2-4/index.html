@@ -347,6 +347,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#key-ideas" id="toc-key-ideas" class="nav-link" data-scroll-target="#key-ideas">Key ideas</a></li>
   <li><a href="#subtopics" id="toc-subtopics" class="nav-link" data-scroll-target="#subtopics">Subtopics</a></li>
   <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#interpretation-and-pitfalls" id="toc-interpretation-and-pitfalls" class="nav-link" data-scroll-target="#interpretation-and-pitfalls">Interpretation and pitfalls</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
@@ -391,22 +392,25 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Lesson in development
+Draft lesson
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This topic is a workspace for upcoming course material.</p>
+<p>Initial course draft for review and revision. Examples are illustrative unless a dataset is named.</p>
 </div>
 </div>
 <section id="learning-objectives" class="level2">
 <h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
-<!-- Add observable learning objectives for Data visualizations. -->
-<p><em>To be developed.</em></p>
+<ul>
+<li>Match plots to variable types and analytical questions.</li>
+<li>Identify visual choices that can change an interpretation.</li>
+</ul>
 </section>
 <section id="key-ideas" class="level2">
 <h2 class="anchored" data-anchor-id="key-ideas">Key ideas</h2>
-<!-- Add definitions, intuition, notation, and assumptions. -->
-<p><em>To be developed.</em></p>
+<p>A visualization should make a comparison explicit. Use a bar chart for category frequencies, a histogram or density display for one numerical variable, a boxplot for distribution comparisons, a scatterplot for two numerical variables, and a line plot when sequence or time matters.</p>
+<p>Label axes with units, distinguish counts from proportions, and display group sample sizes. A truncated bar-chart axis can exaggerate magnitude because bar length encodes amount. Scatterplots may appropriately use a restricted scale when the range is clearly labeled. Histograms depend on bin boundaries; check more than one reasonable choice.</p>
+<p>Look for center, spread, shape, gaps, clusters, and unusual observations. Show raw points when the sample is small. If a plot aggregates data, ask what information was lost. Group differences can reverse after accounting for a third variable, so visual association should prompt questions about design and confounding.</p>
 </section>
 <section id="subtopics" class="level2">
 <h2 class="anchored" data-anchor-id="subtopics">Subtopics</h2>
@@ -416,17 +420,30 @@ Lesson in development
 </section>
 <section id="worked-example" class="level2">
 <h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
-<!-- Add a question, reasoning, calculation, and interpretation. -->
-<p><em>To be developed.</em></p>
+<p>Two treatments each have mean growth of 12 cm. A mean-only chart suggests identical outcomes. Raw points show one treatment clustered between 11 and 13 and the other between 4 and 20. Their average growth agrees, but their reliability differs. A side-by-side dot plot or boxplot makes the variation visible.</p>
+</section>
+<section id="interpretation-and-pitfalls" class="level2">
+<h2 class="anchored" data-anchor-id="interpretation-and-pitfalls">Interpretation and pitfalls</h2>
+<p>A trend line does not prove causation, and a mean-only chart does not display variability.</p>
 </section>
 <section id="practice" class="level2">
 <h2 class="anchored" data-anchor-id="practice">Practice</h2>
-<!-- Add exercises and feedback. -->
-<p><em>To be developed.</em></p>
+<p>Choose a plot for soil category frequencies, daily temperature, and height versus biomass.</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>Use a bar chart for soil frequencies, a time-ordered line plot for daily temperature, and a scatterplot for height versus biomass.</p>
+</div>
+</details>
 </section>
 <section id="sources-and-further-reading" class="level2">
 <h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
-<!-- Add citations for lesson content and resources here. -->
+<ul>
+<li>OpenStax. <em><a href="https://openstax.org/books/introductory-statistics-2e/pages/2-introduction">Descriptive Statistics</a></em>. Accessed December 4, 2026.</li>
+<li>Penn State STAT 414. <em><a href="https://online.stat.psu.edu/stat414/Lesson01">The Big Picture</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../topic-2-3-2/">2.3.2 ← Previous</a> <a href="../">Chapter overview</a> <a href="../topic-2-4-1/">Next → 2.4.1</a></p>
 </div>

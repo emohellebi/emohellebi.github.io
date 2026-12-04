@@ -12,38 +12,52 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Probability Basics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Probability rules and intuition. -->
-
-*To be developed.*
+- Apply complement and addition rules.
+- Distinguish mutual exclusivity from independence.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A probability model specifies possible outcomes and their probabilities. Probabilities lie between 0 and 1, and the probabilities across the entire sample space sum to 1. An event is a collection of outcomes.
 
-*To be developed.*
+The complement rule is $P(A^c)=1-P(A)$. The general addition rule is
+
+$$P(A\cup B)=P(A)+P(B)-P(A\cap B).$$
+
+Subtract the intersection because those outcomes were counted twice. Events are mutually exclusive when their intersection is empty. Events are independent when learning one occurred does not change the probability of the other; then $P(A\cap B)=P(A)P(B)$.
+
+Mutually exclusive events with positive probabilities are not independent: occurrence of one rules out the other. Counting favorable outcomes divided by total outcomes works only when elementary outcomes are equally likely. Otherwise add their assigned probabilities.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+In a class, 40% use a bus, 30% use a bicycle, and 10% use both during the week. The probability a randomly selected student uses at least one is $0.40+0.30-0.10=0.60$. The probability they use neither is $1-0.60=0.40$.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+“Or” in probability usually includes the possibility that both events occur.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+If $P(A)=0.5$, $P(B)=0.4$, and $P(A\cap B)=0.2$, find $P(A\cup B)$. Are A and B independent?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The union has probability 0.7. They are independent because $0.5\times0.4=0.2$.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[Introduction to Probability Theory](https://online.stat.psu.edu/statprogram/stat414)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [Chapter overview](../)

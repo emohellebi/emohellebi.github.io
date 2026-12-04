@@ -18,6 +18,12 @@ css: ../../chapter-pages.css
 [Open Lab 3 →](../../labs/lab-03/)
 :::
 
+::: {.callout-note}
+## Chapter draft
+
+This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.
+:::
+
 ## Chapter purpose
 
 Develop probability as the language of uncertainty, beginning with intuitive events and progressing to random variables and distributions.
@@ -34,44 +40,54 @@ Follow the numbered topics in order. Nested items expand their parent topic.
     - [3.5.1 Discrete: Bernoulli, binomial, and Poisson](topic-3-5-1/)
     - [3.5.2 Continuous: uniform and normal](topic-3-5-2/)
 
-## Topics
+## Learning objectives
 
-::: {.statx-topic-grid}
-::: {.statx-topic-card}
-<span>3.1–3.2</span>
+- Build sample spaces and distinguish independence from mutual exclusivity.
+- Calculate conditional probabilities and update a base rate.
+- Choose probability models using support and assumptions.
 
-### Rules and conditions
+## The chapter in practice
 
-Probability rules, intuition, dependence, independence, and conditional probability.
-:::
-::: {.statx-topic-card}
-<span>3.3</span>
+Probability begins by defining a repeatable experiment and its outcomes. Events collect outcomes that satisfy a condition. Assign probabilities before calculating; counting equally likely outcomes is only one way to build a model.
 
-### Bayes’ theorem
+The complement rule simplifies “at least one” questions. The addition rule handles overlapping events, while conditioning changes the reference group. Independence is a substantive statement about joint behavior, rather than a synonym for events being different. A sequence of draws without replacement, for instance, usually changes the next draw’s probabilities.
 
-Update prior understanding when new evidence becomes available.
-:::
-::: {.statx-topic-card}
-<span>3.4</span>
+Random variables translate outcomes into numbers. Their distributions describe possible values and the probabilities attached to them. Expectation summarizes a model average; variance summarizes its spread. The mean may be a value the variable never takes in a single trial.
 
-### Random variables
+Choose distribution families according to the process: a fixed number of binary trials suggests a binomial model only if common probability and independence are credible. Counts across exposure may suggest a Poisson model, while continuous quantities require probabilities over intervals. These assumptions carry forward into statistical inference, where observed data are compared with model-based sampling behavior.
 
-Connect uncertain outcomes to numerical quantities.
-:::
-::: {.statx-topic-card}
-<span>3.5</span>
+## Visual intuition
 
-### Distributions
+![Left: binomial probabilities are masses at integer counts. Right: a normal density represents probability through area over intervals.](../../figures/chapter-03.png){fig-alt="A discrete binomial probability plot beside a continuous normal density curve."}
 
-Bernoulli, binomial, Poisson, uniform, and normal distributions.
-:::
-:::
+## Worked example
 
-## Develop this chapter
+Ten percent of items are defective. A detector flags 80% of defects and 20% of good items. In 1,000 items, the expected flagged counts are 80 defective and 180 good. Among flags, the defective proportion is $80/260\approx30.8\%$. The 80% sensitivity describes flags conditional on a defect; 30.8% describes defects conditional on a flag. Reversing the condition requires the base rate.
 
-Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.
+## Chapter practice
 
-<span class="statx-status">Development workspace</span>
+In two independent fair coin flips, find the probability of at least one head. Are “first flip is head” and “second flip is head” mutually exclusive?
+
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The complement is TT, with probability 1/4, so the answer is 3/4. The two head events are independent but not mutually exclusive: both occur on HH.
+
+</div>
+</details>
+
+## Before moving on
+
+- Explain the main ideas in words before using a formula.
+- Identify the observational unit, target quantity, and assumptions in the worked example.
+- Complete the numbered topic lessons and compare your practice answers with the suggested solutions.
+- Record questions, alternative examples, and revisions as you review.
+
+## Sources and further reading
+
+- Penn State STAT 414. *[Introduction to Probability Theory](https://online.stat.psu.edu/statprogram/stat414)*. Accessed December 4, 2026.
+- Penn State STAT 414. *[Continuous Random Variables](https://online.stat.psu.edu/stat414/Lesson14)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [← Chapter 2](../chapter-02/)

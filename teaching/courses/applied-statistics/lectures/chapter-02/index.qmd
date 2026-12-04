@@ -18,6 +18,12 @@ css: ../../chapter-pages.css
 [Open Lab 2 →](../../labs/lab-02/)
 :::
 
+::: {.callout-note}
+## Chapter draft
+
+This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.
+:::
+
 ## Chapter purpose
 
 Learn how statistical questions connect populations, samples, variables, numerical summaries, and visual evidence.
@@ -36,46 +42,54 @@ Follow the numbered topics in order. Nested items expand their parent topic.
 - [2.4 Data visualizations](topic-2-4/)
     - [2.4.1 Histograms and boxplots](topic-2-4-1/)
 
-## Topics
+## Learning objectives
 
-::: {.statx-topic-grid}
-::: {.statx-topic-card}
-<span>2.1</span>
+- Define a population, sample, observational unit, and variable.
+- Select summaries and plots suited to a measurement scale.
+- Explain what descriptive results can and cannot establish.
 
-### Types of data
+## The chapter in practice
 
-Categorical versus numerical; discrete versus continuous.
-:::
-::: {.statx-topic-card}
-<span>2.2</span>
+Start with a question about a defined population, then identify what was actually observed. A dataset’s rows should have a clear meaning: a person, a field plot, or one occasion on which a unit was measured. If rows are repeated observations on the same unit, that dependence matters later.
 
-### Population versus sample
+Next, make a data dictionary. Record variable definitions, units, category meanings, missing-value codes, and the sampling process. A column of numbers might contain measurements, category codes, or identifiers; arithmetic is only meaningful when the underlying scale supports it.
 
-Parameters, statistics, sampling, representativeness, and bias.
-:::
-::: {.statx-topic-card}
-<span>2.3</span>
+Describe numerical distributions with center, spread, shape, and unusual values together. Use mean and standard deviation when they communicate the question well, and consider median and IQR for a skewed distribution. For categories, report counts and proportions with their denominators. Graphs should reveal information that summaries omit.
 
-### Descriptive statistics
+Descriptive work is also an audit. Check impossible values, duplicate records, and discrepancies in units. Do not automatically delete a surprising observation: investigate its origin and report consequential decisions. These steps provide the foundation for later inference; they do not remove selection bias or establish causal effects.
 
-Mean, median, mode, range, variance, and standard deviation.
-:::
-::: {.statx-topic-card}
-<span>2.4</span>
+## Visual intuition
 
-### Data visualization
+![The same five illustrative waiting times shown individually and as a boxplot. The long wait influences the mean more than the median.](../../figures/chapter-02.png){fig-alt="Five waiting times at 2, 3, 3, 4, and 18 minutes, with mean 6 and median 3 indicated."}
 
-Histograms, boxplots, distribution shape, center, spread, and unusual observations.
-:::
-:::
+## Worked example
 
-## Develop this chapter
+A researcher records waiting times of 2, 3, 3, 4, and 18 minutes for five visitors. The mean is 6 minutes, the median is 3, and the range is 16. A summary of “mean wait: 6 minutes” hides the central cluster and the long wait. Report the sample size and a plot, investigate whether 18 is valid, and state how the visitors were selected. Five visitors from one morning are not automatically representative of every visitor throughout the year.
 
-Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.
+## Chapter practice
 
-<span class="statx-status">Development workspace</span>
+A classroom has 10 students with mean score 60 and another has 30 with mean score 80. Find the combined mean and explain why an unweighted mean of 70 answers a different question.
 
-This page is ready for detailed lessons, worked examples, visual demonstrations, knowledge checks, and links to datasets.
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The combined mean is $(10(60)+30(80))/40=75$. A value of 70 weights classrooms equally; 75 weights individual students equally. The target determines the correct weights.
+
+</div>
+</details>
+
+## Before moving on
+
+- Explain the main ideas in words before using a formula.
+- Identify the observational unit, target quantity, and assumptions in the worked example.
+- Complete the numbered topic lessons and compare your practice answers with the suggested solutions.
+- Record questions, alternative examples, and revisions as you review.
+
+## Sources and further reading
+
+- Penn State STAT 414. *[The Big Picture](https://online.stat.psu.edu/stat414/Lesson01)*. Accessed December 4, 2026.
+- OpenStax. *[Descriptive Statistics](https://openstax.org/books/introductory-statistics-2e/pages/2-introduction)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [← Chapter 1](../chapter-01/)

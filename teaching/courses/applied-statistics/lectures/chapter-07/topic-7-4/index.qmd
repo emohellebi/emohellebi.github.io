@@ -12,38 +12,50 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Modern and Applied Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Missing data. -->
-
-*To be developed.*
+- Distinguish MCAR, MAR, and MNAR conceptually.
+- Explain why imputation must account for uncertainty.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Missingness has a mechanism. Under **MCAR**, the missingness pattern is independent of observed and unobserved data values. Under **MAR**, after conditioning on observed information, missingness does not additionally depend on the missing values. Under **MNAR**, dependence on missing values remains even after that conditioning.
 
-*To be developed.*
+Complete-case analysis can lose precision and can be biased depending on the analysis and mechanism; MCAR is a common sufficient condition for avoiding certain selection biases. MAR is an assumption about unobserved values and generally cannot be confirmed from the observed data alone.
+
+Single mean imputation treats guessed values as if known, reduces variability, and distorts relationships. Multiple imputation creates several plausible completed datasets, fits the analysis in each, and pools estimates with uncertainty reflecting within- and between-imputation variation. Validity depends on the imputation model, its compatibility with the analysis, and the missingness assumptions. Sensitivity analyses should examine plausible departures, especially MNAR.
+
+For prediction, learn imputations within training folds to avoid leakage.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+A balance reading is missing because a randomly selected set of instrument files was corrupted: MCAR might be plausible. If missingness depends on observed instrument age, conditioning on age may support MAR. If exceptionally large unrecorded readings are more likely to fail, MNAR is plausible. The mechanism requires scientific reasoning, not just a missing-value percentage.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+Creating one completed dataset does not remove missing-data uncertainty.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Why is replacing all missing outcomes with the observed mean usually unsuitable for estimating uncertainty?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+It inserts identical guesses and ignores uncertainty about the missing values, often understating variability and altering associations. A model-based strategy and sensitivity analysis are preferable when their assumptions are credible.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Stan Development Team. *[Multiple Imputation](https://mc-stan.org/docs/stan-users-guide/multiple-imputation.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [7.3 ← Previous](../topic-7-3/)

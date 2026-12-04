@@ -20,6 +20,12 @@ css: ../../chapter-pages.css
 [Open Lab 1 →](../../labs/lab-01/)
 :::
 
+::: {.callout-note}
+## Chapter draft
+
+This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.
+:::
+
 Statistics uses mathematics as a language. The goal of this chapter is not to memorize isolated rules; it is to build enough fluency to recognize quantities, rearrange relationships, read graphs, and reason about uncertain events.
 
 ## Learning objectives
@@ -57,6 +63,10 @@ Follow the numbered topics in order. Nested items expand their parent topic.
 - [1.4 Introduction to probability](topic-1-4/)
     - [1.4.1 Coin flip](topic-1-4-1/)
     - [1.4.2 Simple events](topic-1-4-2/)
+
+## A mathematical relationship
+
+![A linear function relates study time to a predicted score. The slope is a change in score per hour, and the intercept describes the model at zero hours.](../../figures/chapter-01.png){fig-alt="A line showing predicted score increasing from 62 at zero study hours to 90 at eight hours."}
 
 ## 1.1 Fractions, percentages, and exponents
 
@@ -343,6 +353,19 @@ Additional course libraries:
 - [Algebra basics — Khan Academy](https://www.khanacademy.org/math/algebra-basics){target="_blank" rel="noopener"}
 - [Functions — Khan Academy](https://www.khanacademy.org/math/cc-eighth-grade-math/cc-8th-functions){target="_blank" rel="noopener"}
 - [Probability library — Khan Academy](https://www.khanacademy.org/math/statistics-probability/probability-library){target="_blank" rel="noopener"}
+
+## Chapter practice
+
+A sample contains 18 successes out of 60 trials. Express the result as a fraction, decimal, and percentage. If the standard deviation of a numerical outcome is 12 and n=36 independent observations are used, calculate the estimated standard error of the mean. Explain why the success proportion and standard error answer different questions.
+
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The proportion is $18/60=0.30=30\%$. The estimated standard error is $12/\sqrt{36}=2$. The proportion summarizes a binary outcome, while the standard error quantifies uncertainty in a sample mean for the specified numerical outcome.
+
+</div>
+</details>
 
 ::: {.statx-page-nav}
 [← Chapter directory](../)

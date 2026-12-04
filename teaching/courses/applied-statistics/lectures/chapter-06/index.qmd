@@ -18,6 +18,12 @@ css: ../../chapter-pages.css
 [Open Lab 6 →](../../labs/lab-06/)
 :::
 
+::: {.callout-note}
+## Chapter draft
+
+This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.
+:::
+
 ## Chapter purpose
 
 Use models to explain variation, estimate relationships, make predictions, and identify when assumptions limit a conclusion.
@@ -33,44 +39,54 @@ Follow the numbered topics in order. Nested items expand their parent topic.
 - [6.5 Logistic regression for binary outcomes](topic-6-5/)
 - [6.6 Overfitting and model validation](topic-6-6/)
 
-## Topics
+## Learning objectives
 
-::: {.statx-topic-grid}
-::: {.statx-topic-card}
-<span>6.1–6.2</span>
+- Write and interpret a conditional mean model.
+- Translate coefficients into contrasts at meaningful predictor values.
+- Check assumptions and evaluate predictions on held-out data.
 
-### Linear regression
+## The chapter in practice
 
-Simple and multiple regression as extensions of comparisons and associations.
-:::
-::: {.statx-topic-card}
-<span>6.3</span>
+Regression links a response to predictors through an explicit model. Begin by specifying the target: describing an association, predicting a future outcome, or estimating a causal effect under a justified design. These aims may require different modeling choices even when the same equation is fitted.
 
-### Coefficients
+For a numerical response, linear regression models a conditional mean. Multiple regression holds the other included predictors fixed in a model comparison. Indicators encode categories, interactions allow conditional effects to vary, and transformations can represent nonlinear relationships. The equation determines the meaning of each coefficient.
 
-Interpret intercepts, slopes, adjusted effects, interactions, and conditional effects.
-:::
-::: {.statx-topic-card}
-<span>6.4</span>
+A fitted model is only a starting point. Residual displays help reveal curvature, changing variance, dependence, and unusual observations. Investigate influential units without selecting exclusions for a preferred conclusion. For binary outcomes, logistic regression models log-odds and produces probabilities through an inverse-logit link.
 
-### Diagnostics
+Prediction requires evaluation beyond the training fit. Separate training, model selection, and final assessment; keep preprocessing inside the training portion. A model can fit beautifully and generalize poorly. Likewise, a model can predict well while its coefficients lack a credible causal interpretation. Communicate the supported predictor range and the population to which evaluation applies.
 
-Inspect linearity, residual variation, influential observations, and dependence.
-:::
-::: {.statx-topic-card}
-<span>6.5–6.6</span>
+## Visual intuition
 
-### Classification and validation
+![A fitted regression line summarizes the association in simulated data. A vertical segment shows one residual: observed minus fitted response.](../../figures/chapter-06.png){fig-alt="A scatterplot of simulated data, a fitted line, and one vertical residual segment."}
 
-Logistic regression, prediction, overfitting, and model validation.
-:::
-:::
+## Worked example
 
-## Develop this chapter
+For $\widehat{Growth}=5+2\,Water+3\,Treatment$, the treatment contrast is 3 units at the same water value. Add an interaction of $-Water\times Treatment$, and the contrast becomes $3-Water$. It is 1 unit at Water=2 and -1 unit at Water=4. Reporting the main treatment coefficient alone would conceal that reversal. Inspect data support at both water values and the uncertainty of each contrast.
 
-Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.
+## Chapter practice
 
-<span class="statx-status">Development workspace</span>
+One model has better training error but worse held-out error than a simpler competitor. Which result is more relevant to predicting new outcomes, and what else must be checked?
+
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Held-out performance is more relevant, provided the evaluation split matches the intended use and was not repeatedly used for tuning. Also inspect variability, leakage, calibration where relevant, and whether the test population represents deployment.
+
+</div>
+</details>
+
+## Before moving on
+
+- Explain the main ideas in words before using a formula.
+- Identify the observational unit, target quantity, and assumptions in the worked example.
+- Complete the numbered topic lessons and compare your practice answers with the suggested solutions.
+- Record questions, alternative examples, and revisions as you review.
+
+## Sources and further reading
+
+- NIST/SEMATECH. *[Linear Least Squares Regression](https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm)*. Accessed December 4, 2026.
+- James, Witten, Hastie, and Tibshirani. *[An Introduction to Statistical Learning, with Applications in R, second edition](https://www.statlearning.com/)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [← Chapter 5](../chapter-05/)

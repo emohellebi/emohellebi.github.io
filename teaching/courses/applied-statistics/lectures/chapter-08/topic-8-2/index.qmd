@@ -12,38 +12,64 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Mathematical Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Likelihood. -->
-
-*To be developed.*
+- Construct a likelihood for a specified sampling model.
+- Distinguish likelihood from a posterior distribution.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A likelihood views the observed data as fixed and compares parameter values through the sampling model. For independent observations with density or mass function $f(y_i\mid\theta)$,
 
-*To be developed.*
+$$L(\theta;y)=\prod_{i=1}^n f(y_i\mid\theta),\qquad \ell(\theta;y)=\sum_{i=1}^n\log f(y_i\mid\theta).$$
+
+Maximizing log-likelihood is equivalent to maximizing likelihood where the likelihood is positive, and sums are numerically more convenient than long products. Factors independent of theta can be omitted when comparing theta values for the same observed data.
+
+Likelihood is not generally a probability distribution over theta. To obtain a Bayesian posterior, multiply by a prior and normalize. The parameter space and support constraints are part of the model: candidate parameters assigning zero probability or density to observed data have zero likelihood.
+
+For continuous data, densities rather than point probabilities enter the likelihood. The event of one exact continuous value has probability zero, but its density can still compare parameter values.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For an ordered sequence with 3 successes and 1 failure under independent Bernoulli sampling, $L(p)=p^3(1-p)$. At p=0.75, likelihood is 0.10546875; at p=0.5 it is 0.0625. The likelihood ratio is 1.6875 in favor of 0.75 relative to 0.5. This ratio is not the posterior odds unless prior odds and the compared model setup justify that interpretation.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+p <- c(0.5, 0.75)
+likelihood <- p^3 * (1 - p)
+cbind(p, likelihood)
+likelihood[2] / likelihood[1]
+```
+
+## Interpretation and pitfalls
+
+Likelihood values depend on the observed-data representation; compare parameters within the same model and data.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+For 2 successes in 5 independent Bernoulli trials, write a likelihood proportional to the likelihood for p.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+It is $L(p)\propto p^2(1-p)^3$ for $0\leq p\leq1$. A binomial coefficient can be omitted for maximizing over p because it does not depend on p.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 415. *[Maximum Likelihood Estimation (MLE) (Part I)](https://online.stat.psu.edu/stat415/Lesson04)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [8.1 ← Previous](../topic-8-1/)

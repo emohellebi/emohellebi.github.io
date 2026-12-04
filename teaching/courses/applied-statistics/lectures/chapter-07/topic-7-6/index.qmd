@@ -12,38 +12,48 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Modern and Applied Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Introduction to time series. -->
-
-*To be developed.*
+- Recognize trend, seasonality, and serial dependence.
+- Evaluate a forecasting method without using future information.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A time series records observations in time order. Nearby observations often depend on one another, so treating rows as interchangeable can produce misleading uncertainty and validation results. Begin by plotting the series with its sampling interval, missing dates, and any changes in measurement practice.
 
-*To be developed.*
+Trend is a sustained change in level. Seasonality repeats at a known calendar frequency. Autocorrelation describes association across lags. A weakly stationary model has a constant mean and variance and covariance depending on lag rather than absolute time. Trend and changing seasonality can violate that description.
+
+Start forecasting with a clear horizon and simple benchmarks. A naive forecast uses the most recent value; a seasonal naive forecast uses the most recent value from the matching season. Use rolling-origin evaluation that trains on information available at each forecast origin. Check forecast errors and prediction intervals, not merely the in-sample fit. Differencing and time-series models can address some patterns, but the transformation must match the scientific process.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For monthly demand, predicting next January from last December may ignore an annual seasonal pattern. A seasonal naive benchmark instead uses the previous January. To evaluate a six-month forecasting system, repeatedly train through a past date and assess the following six months. Randomly shuffling months allows future information to influence the past and misrepresents the task.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+A time trend can create strong correlations between unrelated series; inspect temporal structure before regression.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Why can ordinary random k-fold validation exaggerate forecast performance?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Training may include observations later than the held-out target, and neighboring dependent records can leak information. Use a time-respecting evaluation scheme for a future-prediction task.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Hyndman and Athanasopoulos. *[Forecasting: Principles and Practice, third edition: The forecaster’s toolbox](https://otexts.com/fpp3/toolbox.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [7.5 ← Previous](../topic-7-5/)

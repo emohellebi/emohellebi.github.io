@@ -12,40 +12,50 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Statistical Inference](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for P-values: what they mean—and what they do not mean. -->
-
-*To be developed.*
+- State what a p-value conditions on.
+- Distinguish evidence, effect size, and posterior probability.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+The p-value is calculated assuming the null model and the testing procedure’s assumptions. For a two-sided normal z test it is
 
-*To be developed.*
+$$p=2P(Z\geq|z_{\mathrm{obs}}|),\qquad Z\sim N(0,1).$$
+
+It is not the probability that the null is true, the chance the result is a false positive, or the probability that chance alone generated the data. A small value indicates tension between the observed statistic and the specified null model; possible explanations include an effect, model failure, bias, or selection of an unusually favorable analysis.
+
+A p-value does not measure effect magnitude. Large samples can detect small departures, while small samples can yield imprecise estimates even for substantial effects. Interpret a p-value with the estimate, interval, design, measurement quality, and full set of analyses considered. Values just above and below 0.05 should not be treated as radically different evidence.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For z=2, the two-sided normal p-value is about 0.0455: about 4.55% of null-generated z statistics are at least 2 units from zero in either direction. This statement concerns the statistic under a null model. It does not mean there is a 4.55% probability the null hypothesis is true.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+A threshold cannot compensate for selective reporting or an unsuitable probability model.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+A tiny effect has p=0.001 in a huge sample. What additional information is needed?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Report the effect in meaningful units, its interval, the study design, and a practical importance threshold. Statistical detectability alone does not show that an effect matters.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-- [Supplementary video: P-values: what they mean—and what they do not mean](https://www.youtube.com/watch?v=Xni5YVlgiiQ)
-
-<!-- Add citations for lesson content and resources here. -->
+- Wasserstein and Lazar (2016). *[The ASA Statement on p-Values: Context, Process, and Purpose](https://doi.org/10.1080/00031305.2016.1154108)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [4.4.1 ← Previous](../topic-4-4-1/)

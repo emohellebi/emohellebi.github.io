@@ -12,38 +12,71 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Modern and Applied Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Cross-validation. -->
-
-*To be developed.*
+- Implement the logic of k-fold cross-validation.
+- Choose a splitting scheme aligned with the prediction task.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+In k-fold cross-validation, divide observations into k held-out folds. For each fold, train on the other folds and predict the held-out observations. Combine losses to evaluate the whole modeling procedure. For squared error,
 
-*To be developed.*
+$$CV=\frac1n\sum_{i=1}^n(y_i-\hat y_i^{(-fold(i))})^2.$$
+
+The superscript emphasizes that the prediction for observation i comes from a fit excluding its fold. With unequal fold sizes, pooling observation-level losses differs from averaging fold means with equal weights; state the aggregation used.
+
+All tuning and preprocessing must respect the folds. If cross-validation chooses hyperparameters, an outer evaluation loop or an untouched test set can assess the selected procedure more honestly. Grouped data should keep related observations together when the goal is prediction for new groups. Time-dependent prediction should train on the past and test on the future.
+
+Cross-validation estimates performance for a sampling and training setup; it does not guarantee performance after a major population shift.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+In five-fold validation of 100 independent observations, fit five models, each on 80 observations, and predict the 20 excluded observations. Every observation receives one held-out prediction. If fold MSE values are 4,5,3,6,2 with equal fold sizes, the combined MSE is 4 and its square root is 2. This is not generally the same as averaging fold RMSE values.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+set.seed(42)
+x <- seq(-2, 2, length.out = 100)
+d <- data.frame(x = x, y = 1 + 2 * x + rnorm(100))
+fold <- sample(rep(1:5, length.out = nrow(d)))
+pred <- rep(NA_real_, nrow(d))
+for (k in 1:5) {
+  fit <- lm(y ~ x, data = d[fold != k, ])
+  pred[fold == k] <- predict(fit, newdata = d[fold == k, ])
+}
+sqrt(mean((d$y - pred)^2)) # RMSE from held-out predictions
+```
+
+## Interpretation and pitfalls
+
+Using the same held-out folds for extensive tuning and then reporting the best score introduces selection optimism.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+To predict outcomes for entirely new hospitals, should records from one hospital appear in both training and validation?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Usually no. Hold hospitals out as groups so validation measures generalization to new hospitals rather than to new records from known hospitals.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- James, Witten, Hastie, and Tibshirani. *[An Introduction to Statistical Learning, with Applications in R, second edition](https://www.statlearning.com/)*. Accessed December 4, 2026.
+- Hyndman and Athanasopoulos. *[Forecasting: Principles and Practice, third edition: The forecaster’s toolbox](https://otexts.com/fpp3/toolbox.html)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [7.2 ← Previous](../topic-7-2/)

@@ -346,8 +346,13 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#chapter-purpose" id="toc-chapter-purpose" class="nav-link active" data-scroll-target="#chapter-purpose">Chapter purpose</a></li>
   <li><a href="#topic-pages" id="toc-topic-pages" class="nav-link" data-scroll-target="#topic-pages">Topic pages</a></li>
-  <li><a href="#topics" id="toc-topics" class="nav-link" data-scroll-target="#topics">Topics</a></li>
-  <li><a href="#develop-this-chapter" id="toc-develop-this-chapter" class="nav-link" data-scroll-target="#develop-this-chapter">Develop this chapter</a></li>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#the-chapter-in-practice" id="toc-the-chapter-in-practice" class="nav-link" data-scroll-target="#the-chapter-in-practice">The chapter in practice</a></li>
+  <li><a href="#visual-intuition" id="toc-visual-intuition" class="nav-link" data-scroll-target="#visual-intuition">Visual intuition</a></li>
+  <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#chapter-practice" id="toc-chapter-practice" class="nav-link" data-scroll-target="#chapter-practice">Chapter practice</a></li>
+  <li><a href="#before-moving-on" id="toc-before-moving-on" class="nav-link" data-scroll-target="#before-moving-on">Before moving on</a></li>
+  <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
 </nav>
     </div>
@@ -397,6 +402,19 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p><a href="../../labs/lab-05/">Open Lab 5 →</a></p>
 </div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Chapter draft
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.</p>
+</div>
+</div>
 <section id="chapter-purpose" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-purpose">Chapter purpose</h2>
 <p>Match the research design and outcome type to a defensible comparison, then interpret the result in context.</p>
@@ -411,43 +429,61 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="topic-5-4/">5.4 Correlation versus causation</a></li>
 </ul>
 </section>
-<section id="topics" class="level2">
-<h2 class="anchored" data-anchor-id="topics">Topics</h2>
-<div class="statx-topic-grid">
-<div class="statx-topic-card">
-<p><span>5.1</span></p>
-<section id="t-tests" class="level3">
-<h3 class="anchored" data-anchor-id="t-tests">t-tests</h3>
-<p>One-sample, two-sample, and paired comparisons.</p>
+<section id="learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
+<ul>
+<li>Select a comparison based on outcome type and dependence.</li>
+<li>Explain what t, F, and chi-square tests compare.</li>
+<li>Report effect sizes and distinguish association from causation.</li>
+</ul>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>5.2</span></p>
-<section id="anova" class="level3">
-<h3 class="anchored" data-anchor-id="anova">ANOVA</h3>
-<p>One-way and two-way designs, variation within and between groups.</p>
+<section id="the-chapter-in-practice" class="level2">
+<h2 class="anchored" data-anchor-id="the-chapter-in-practice">The chapter in practice</h2>
+<p>The design chooses the comparison before software chooses a test. Ask whether the outcome is numerical or categorical, whether observations are independent or paired, how many groups are involved, and what population contrast answers the research question.</p>
+<p>A one-sample t-test compares a mean with a reference. Paired t-tests work on within-pair differences, and Welch’s t-test compares two independent means without assuming equal population variances. One-way ANOVA compares several means; factorial ANOVA represents multiple factors and their interactions. A significant omnibus F test does not identify every differing pair.</p>
+<p>For categorical counts, a chi-square independence test compares the observed table with expected counts under independence. The usual approximation needs adequate expected counts and an appropriate independent-unit design. Sparse or paired tables may need different procedures.</p>
+<p>Every comparison should return to the estimand and scale. Describe mean differences or category proportions, suitable intervals, sample sizes, and assumptions. Follow-up comparisons can introduce multiplicity, so plan contrasts and account for the analysis family. A statistical association remains subject to confounding and selection unless the design and assumptions support a causal interpretation.</p>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>5.3</span></p>
-<section id="chi-square-tests" class="level3">
-<h3 class="anchored" data-anchor-id="chi-square-tests">Chi-square tests</h3>
-<p>Analyze relationships between categorical variables.</p>
-</section>
-</div>
-<div class="statx-topic-card">
-<p><span>5.4</span></p>
-<section id="correlation-and-causation" class="level3">
-<h3 class="anchored" data-anchor-id="correlation-and-causation">Correlation and causation</h3>
-<p>Separate association, prediction, experimental evidence, and causal claims.</p>
-</section>
-</div>
+<section id="visual-intuition" class="level2">
+<h2 class="anchored" data-anchor-id="visual-intuition">Visual intuition</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../figures/chapter-05.png" class="img-fluid figure-img" alt="Three sets of individual observations with separate horizontal mean markers."></p>
+<figcaption>Illustrative outcomes in three groups. Raw observations reveal within-group variation alongside differences among group means.</figcaption>
+</figure>
 </div>
 </section>
-<section id="develop-this-chapter" class="level2">
-<h2 class="anchored" data-anchor-id="develop-this-chapter">Develop this chapter</h2>
-<p>Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.</p>
-<p><span class="statx-status">Development workspace</span></p>
+<section id="worked-example" class="level2">
+<h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
+<p>Suppose the same 12 plots are measured before and after irrigation. The data are paired, so compare within-plot changes rather than pretending there are 24 independent plots. If instead 12 distinct plots receive each of two randomly assigned irrigation settings, compare independent groups. Adding a second factor, such as fertilizer, introduces a reason to consider interaction: irrigation’s effect may depend on fertilizer.</p>
+</section>
+<section id="chapter-practice" class="level2">
+<h2 class="anchored" data-anchor-id="chapter-practice">Chapter practice</h2>
+<p>A treatment study has three independent groups with a numerical outcome. An omnibus ANOVA rejects equality. Does that establish that every pair differs?</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>No.&nbsp;It indicates that the common-mean model is inconsistent with the result under its assumptions, so at least one mean differs. Use prespecified contrasts or multiplicity-aware follow-up comparisons to identify specific differences.</p>
+</div>
+</details>
+</section>
+<section id="before-moving-on" class="level2">
+<h2 class="anchored" data-anchor-id="before-moving-on">Before moving on</h2>
+<ul>
+<li>Explain the main ideas in words before using a formula.</li>
+<li>Identify the observational unit, target quantity, and assumptions in the worked example.</li>
+<li>Complete the numbered topic lessons and compare your practice answers with the suggested solutions.</li>
+<li>Record questions, alternative examples, and revisions as you review.</li>
+</ul>
+</section>
+<section id="sources-and-further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
+<ul>
+<li>NIST/SEMATECH. <em><a href="https://www.itl.nist.gov/div898/handbook/eda/section3/eda353.htm">Two-Sample t-Test for Equal Means</a></em>. Accessed December 4, 2026.</li>
+<li>NIST/SEMATECH. <em><a href="https://www.itl.nist.gov/div898/handbook/dtoc.htm">e-Handbook of Statistical Methods: Detailed Table of Contents</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../chapter-04/">← Chapter 4</a> <a href="../chapter-06/">Chapter 6 →</a></p>
 </div>

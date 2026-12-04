@@ -12,38 +12,53 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Regression and Modeling](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Interpretation of coefficients. -->
-
-*To be developed.*
+- Interpret units, reference categories, and interactions.
+- Translate transformed-scale coefficients into meaningful contrasts.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Coefficient interpretation depends on the model’s scale and coding. In an additive linear model, a numerical slope is measured in outcome units per predictor unit. An indicator coefficient compares its category with the reference category, conditional on the other included predictors.
 
-*To be developed.*
+With an interaction,
+
+$$E(Y\mid x,g)=\beta_0+\beta_1x+\beta_2g+\beta_3xg,$$
+
+the slope for g=0 is $\beta_1$ and for g=1 it is $\beta_1+\beta_3$. The group contrast at x is $\beta_2+\beta_3x$, so $\beta_2$ alone is the group difference only at x=0. Centering x at a meaningful value can make the main group coefficient easier to explain.
+
+For a log-transformed outcome, exponentiating a coefficient gives a multiplicative change in the modeled geometric mean, subject to the model interpretation. It is not automatically the ratio of arithmetic means without additional assumptions. For a logit link, exponentiated coefficients are conditional odds ratios. Always state the outcome scale and reference group.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For $\hat y=10+2x+3g-xg$, group 0 has slope 2 and group 1 has slope 1. At x=0, the group difference is 3; at x=4, it is $3-4=-1$. Reporting “group 1 is always 3 units higher” would omit the interaction and reverse the comparison at some x values.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+Main effects in an interaction model are conditional effects at reference values, not universal averages.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+A coefficient is 0.2 in a model for log(Y). What multiplicative change does it imply for the modeled geometric mean?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The factor is $e^{0.2}\approx1.221$, or an increase of about 22.1% per unit of the predictor, holding the other predictors fixed.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- NIST/SEMATECH. *[Linear Least Squares Regression](https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm)*. Accessed December 4, 2026.
+- James, Witten, Hastie, and Tibshirani. *[An Introduction to Statistical Learning, with Applications in R, second edition](https://www.statlearning.com/)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [6.2 ← Previous](../topic-6-2/)

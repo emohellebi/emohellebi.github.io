@@ -12,38 +12,48 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Statistical Inference](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Null versus alternative hypotheses. -->
-
-*To be developed.*
+- Write hypotheses about population parameters.
+- Choose a one-sided or two-sided alternative before testing.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A statistical hypothesis concerns a population parameter or model. For a single mean, a common pair is $H_0:\mu=\mu_0$ and $H_A:\mu\ne\mu_0$. For two means, write hypotheses about $\mu_A-\mu_B$, rather than about the observed sample means, which are already known.
 
-*To be developed.*
+A two-sided alternative allows departures in either direction. A one-sided alternative specifies a direction, such as $H_A:\mu_A-\mu_B>0$, with the complementary null including zero and negative values. The direction should follow the research aim and consequences, not the sign of the observed result.
+
+Superiority, equivalence, and noninferiority ask different questions. To show an effect is sufficiently small, define a meaningful margin and use an equivalence framework; simply failing to reject zero is insufficient. Hypotheses should also identify the outcome, measurement scale, population, and time point.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+A study asks whether mean growth differs between two fertilizers. Let $\Delta=\mu_A-\mu_B$ in centimeters after six weeks. Use $H_0:\Delta=0$ versus $H_A:\Delta\ne0$. If the scientific aim was specifically to establish an increase larger than a meaningful margin, the hypotheses would need to encode that margin rather than merely test zero.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+Do not switch to a one-sided test after seeing which direction the sample difference takes.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Write hypotheses for a prespecified claim that a process mean exceeds 100.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+A directional formulation is $H_0:\mu\leq100$ against $H_A:\mu>100$, with the boundary value 100 used to calibrate a common one-sided test.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- NIST/SEMATECH. *[e-Handbook of Statistical Methods: Detailed Table of Contents](https://www.itl.nist.gov/div898/handbook/dtoc.htm)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [4.4 ← Previous](../topic-4-4/)

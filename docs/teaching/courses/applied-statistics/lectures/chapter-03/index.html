@@ -71,6 +71,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../styles-20260924.css">
@@ -346,8 +375,13 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#chapter-purpose" id="toc-chapter-purpose" class="nav-link active" data-scroll-target="#chapter-purpose">Chapter purpose</a></li>
   <li><a href="#topic-pages" id="toc-topic-pages" class="nav-link" data-scroll-target="#topic-pages">Topic pages</a></li>
-  <li><a href="#topics" id="toc-topics" class="nav-link" data-scroll-target="#topics">Topics</a></li>
-  <li><a href="#develop-this-chapter" id="toc-develop-this-chapter" class="nav-link" data-scroll-target="#develop-this-chapter">Develop this chapter</a></li>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#the-chapter-in-practice" id="toc-the-chapter-in-practice" class="nav-link" data-scroll-target="#the-chapter-in-practice">The chapter in practice</a></li>
+  <li><a href="#visual-intuition" id="toc-visual-intuition" class="nav-link" data-scroll-target="#visual-intuition">Visual intuition</a></li>
+  <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#chapter-practice" id="toc-chapter-practice" class="nav-link" data-scroll-target="#chapter-practice">Chapter practice</a></li>
+  <li><a href="#before-moving-on" id="toc-before-moving-on" class="nav-link" data-scroll-target="#before-moving-on">Before moving on</a></li>
+  <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
 </nav>
     </div>
@@ -397,6 +431,19 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p><a href="../../labs/lab-03/">Open Lab 3 →</a></p>
 </div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Chapter draft
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.</p>
+</div>
+</div>
 <section id="chapter-purpose" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-purpose">Chapter purpose</h2>
 <p>Develop probability as the language of uncertainty, beginning with intuitive events and progressing to random variables and distributions.</p>
@@ -416,43 +463,61 @@ ul.task-list li input[type="checkbox"] {
 </ul></li>
 </ul>
 </section>
-<section id="topics" class="level2">
-<h2 class="anchored" data-anchor-id="topics">Topics</h2>
-<div class="statx-topic-grid">
-<div class="statx-topic-card">
-<p><span>3.1–3.2</span></p>
-<section id="rules-and-conditions" class="level3">
-<h3 class="anchored" data-anchor-id="rules-and-conditions">Rules and conditions</h3>
-<p>Probability rules, intuition, dependence, independence, and conditional probability.</p>
+<section id="learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
+<ul>
+<li>Build sample spaces and distinguish independence from mutual exclusivity.</li>
+<li>Calculate conditional probabilities and update a base rate.</li>
+<li>Choose probability models using support and assumptions.</li>
+</ul>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>3.3</span></p>
-<section id="bayes-theorem" class="level3">
-<h3 class="anchored" data-anchor-id="bayes-theorem">Bayes’ theorem</h3>
-<p>Update prior understanding when new evidence becomes available.</p>
+<section id="the-chapter-in-practice" class="level2">
+<h2 class="anchored" data-anchor-id="the-chapter-in-practice">The chapter in practice</h2>
+<p>Probability begins by defining a repeatable experiment and its outcomes. Events collect outcomes that satisfy a condition. Assign probabilities before calculating; counting equally likely outcomes is only one way to build a model.</p>
+<p>The complement rule simplifies “at least one” questions. The addition rule handles overlapping events, while conditioning changes the reference group. Independence is a substantive statement about joint behavior, rather than a synonym for events being different. A sequence of draws without replacement, for instance, usually changes the next draw’s probabilities.</p>
+<p>Random variables translate outcomes into numbers. Their distributions describe possible values and the probabilities attached to them. Expectation summarizes a model average; variance summarizes its spread. The mean may be a value the variable never takes in a single trial.</p>
+<p>Choose distribution families according to the process: a fixed number of binary trials suggests a binomial model only if common probability and independence are credible. Counts across exposure may suggest a Poisson model, while continuous quantities require probabilities over intervals. These assumptions carry forward into statistical inference, where observed data are compared with model-based sampling behavior.</p>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>3.4</span></p>
-<section id="random-variables" class="level3">
-<h3 class="anchored" data-anchor-id="random-variables">Random variables</h3>
-<p>Connect uncertain outcomes to numerical quantities.</p>
-</section>
-</div>
-<div class="statx-topic-card">
-<p><span>3.5</span></p>
-<section id="distributions" class="level3">
-<h3 class="anchored" data-anchor-id="distributions">Distributions</h3>
-<p>Bernoulli, binomial, Poisson, uniform, and normal distributions.</p>
-</section>
-</div>
+<section id="visual-intuition" class="level2">
+<h2 class="anchored" data-anchor-id="visual-intuition">Visual intuition</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../figures/chapter-03.png" class="img-fluid figure-img" alt="A discrete binomial probability plot beside a continuous normal density curve."></p>
+<figcaption>Left: binomial probabilities are masses at integer counts. Right: a normal density represents probability through area over intervals.</figcaption>
+</figure>
 </div>
 </section>
-<section id="develop-this-chapter" class="level2">
-<h2 class="anchored" data-anchor-id="develop-this-chapter">Develop this chapter</h2>
-<p>Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.</p>
-<p><span class="statx-status">Development workspace</span></p>
+<section id="worked-example" class="level2">
+<h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
+<p>Ten percent of items are defective. A detector flags 80% of defects and 20% of good items. In 1,000 items, the expected flagged counts are 80 defective and 180 good. Among flags, the defective proportion is <span class="math inline">\(80/260\approx30.8\%\)</span>. The 80% sensitivity describes flags conditional on a defect; 30.8% describes defects conditional on a flag. Reversing the condition requires the base rate.</p>
+</section>
+<section id="chapter-practice" class="level2">
+<h2 class="anchored" data-anchor-id="chapter-practice">Chapter practice</h2>
+<p>In two independent fair coin flips, find the probability of at least one head. Are “first flip is head” and “second flip is head” mutually exclusive?</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>The complement is TT, with probability 1/4, so the answer is 3/4. The two head events are independent but not mutually exclusive: both occur on HH.</p>
+</div>
+</details>
+</section>
+<section id="before-moving-on" class="level2">
+<h2 class="anchored" data-anchor-id="before-moving-on">Before moving on</h2>
+<ul>
+<li>Explain the main ideas in words before using a formula.</li>
+<li>Identify the observational unit, target quantity, and assumptions in the worked example.</li>
+<li>Complete the numbered topic lessons and compare your practice answers with the suggested solutions.</li>
+<li>Record questions, alternative examples, and revisions as you review.</li>
+</ul>
+</section>
+<section id="sources-and-further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
+<ul>
+<li>Penn State STAT 414. <em><a href="https://online.stat.psu.edu/statprogram/stat414">Introduction to Probability Theory</a></em>. Accessed December 4, 2026.</li>
+<li>Penn State STAT 414. <em><a href="https://online.stat.psu.edu/stat414/Lesson14">Continuous Random Variables</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../chapter-02/">← Chapter 2</a> <a href="../chapter-04/">Chapter 4 →</a></p>
 </div>

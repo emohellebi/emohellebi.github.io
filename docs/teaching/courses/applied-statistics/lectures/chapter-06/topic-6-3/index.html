@@ -70,6 +70,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
@@ -346,6 +375,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
   <li><a href="#key-ideas" id="toc-key-ideas" class="nav-link" data-scroll-target="#key-ideas">Key ideas</a></li>
   <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#interpretation-and-pitfalls" id="toc-interpretation-and-pitfalls" class="nav-link" data-scroll-target="#interpretation-and-pitfalls">Interpretation and pitfalls</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
@@ -390,36 +420,54 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Lesson in development
+Draft lesson
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This topic is a workspace for upcoming course material.</p>
+<p>Initial course draft for review and revision. Examples are illustrative unless a dataset is named.</p>
 </div>
 </div>
 <section id="learning-objectives" class="level2">
 <h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
-<!-- Add observable learning objectives for Interpretation of coefficients. -->
-<p><em>To be developed.</em></p>
+<ul>
+<li>Interpret units, reference categories, and interactions.</li>
+<li>Translate transformed-scale coefficients into meaningful contrasts.</li>
+</ul>
 </section>
 <section id="key-ideas" class="level2">
 <h2 class="anchored" data-anchor-id="key-ideas">Key ideas</h2>
-<!-- Add definitions, intuition, notation, and assumptions. -->
-<p><em>To be developed.</em></p>
+<p>Coefficient interpretation depends on the model’s scale and coding. In an additive linear model, a numerical slope is measured in outcome units per predictor unit. An indicator coefficient compares its category with the reference category, conditional on the other included predictors.</p>
+<p>With an interaction,</p>
+<p><span class="math display">\[E(Y\mid x,g)=\beta_0+\beta_1x+\beta_2g+\beta_3xg,\]</span></p>
+<p>the slope for g=0 is <span class="math inline">\(\beta_1\)</span> and for g=1 it is <span class="math inline">\(\beta_1+\beta_3\)</span>. The group contrast at x is <span class="math inline">\(\beta_2+\beta_3x\)</span>, so <span class="math inline">\(\beta_2\)</span> alone is the group difference only at x=0. Centering x at a meaningful value can make the main group coefficient easier to explain.</p>
+<p>For a log-transformed outcome, exponentiating a coefficient gives a multiplicative change in the modeled geometric mean, subject to the model interpretation. It is not automatically the ratio of arithmetic means without additional assumptions. For a logit link, exponentiated coefficients are conditional odds ratios. Always state the outcome scale and reference group.</p>
 </section>
 <section id="worked-example" class="level2">
 <h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
-<!-- Add a question, reasoning, calculation, and interpretation. -->
-<p><em>To be developed.</em></p>
+<p>For <span class="math inline">\(\hat y=10+2x+3g-xg\)</span>, group 0 has slope 2 and group 1 has slope 1. At x=0, the group difference is 3; at x=4, it is <span class="math inline">\(3-4=-1\)</span>. Reporting “group 1 is always 3 units higher” would omit the interaction and reverse the comparison at some x values.</p>
+</section>
+<section id="interpretation-and-pitfalls" class="level2">
+<h2 class="anchored" data-anchor-id="interpretation-and-pitfalls">Interpretation and pitfalls</h2>
+<p>Main effects in an interaction model are conditional effects at reference values, not universal averages.</p>
 </section>
 <section id="practice" class="level2">
 <h2 class="anchored" data-anchor-id="practice">Practice</h2>
-<!-- Add exercises and feedback. -->
-<p><em>To be developed.</em></p>
+<p>A coefficient is 0.2 in a model for log(Y). What multiplicative change does it imply for the modeled geometric mean?</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>The factor is <span class="math inline">\(e^{0.2}\approx1.221\)</span>, or an increase of about 22.1% per unit of the predictor, holding the other predictors fixed.</p>
+</div>
+</details>
 </section>
 <section id="sources-and-further-reading" class="level2">
 <h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
-<!-- Add citations for lesson content and resources here. -->
+<ul>
+<li>NIST/SEMATECH. <em><a href="https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm">Linear Least Squares Regression</a></em>. Accessed December 4, 2026.</li>
+<li>James, Witten, Hastie, and Tibshirani. <em><a href="https://www.statlearning.com/">An Introduction to Statistical Learning, with Applications in R, second edition</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../topic-6-2/">6.2 ← Previous</a> <a href="../">Chapter overview</a> <a href="../topic-6-4/">Next → 6.4</a></p>
 </div>

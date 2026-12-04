@@ -71,6 +71,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../styles-20260924.css">
@@ -346,8 +375,13 @@ ul.task-list li input[type="checkbox"] {
   <ul>
   <li><a href="#chapter-purpose" id="toc-chapter-purpose" class="nav-link active" data-scroll-target="#chapter-purpose">Chapter purpose</a></li>
   <li><a href="#topic-pages" id="toc-topic-pages" class="nav-link" data-scroll-target="#topic-pages">Topic pages</a></li>
-  <li><a href="#topics" id="toc-topics" class="nav-link" data-scroll-target="#topics">Topics</a></li>
-  <li><a href="#develop-this-chapter" id="toc-develop-this-chapter" class="nav-link" data-scroll-target="#develop-this-chapter">Develop this chapter</a></li>
+  <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link" data-scroll-target="#learning-objectives">Learning objectives</a></li>
+  <li><a href="#the-chapter-in-practice" id="toc-the-chapter-in-practice" class="nav-link" data-scroll-target="#the-chapter-in-practice">The chapter in practice</a></li>
+  <li><a href="#visual-intuition" id="toc-visual-intuition" class="nav-link" data-scroll-target="#visual-intuition">Visual intuition</a></li>
+  <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#chapter-practice" id="toc-chapter-practice" class="nav-link" data-scroll-target="#chapter-practice">Chapter practice</a></li>
+  <li><a href="#before-moving-on" id="toc-before-moving-on" class="nav-link" data-scroll-target="#before-moving-on">Before moving on</a></li>
+  <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
 </nav>
     </div>
@@ -397,6 +431,19 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p><a href="../../labs/lab-06/">Open Lab 6 →</a></p>
 </div>
+<div class="callout callout-style-default callout-note callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Chapter draft
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.</p>
+</div>
+</div>
 <section id="chapter-purpose" class="level2">
 <h2 class="anchored" data-anchor-id="chapter-purpose">Chapter purpose</h2>
 <p>Use models to explain variation, estimate relationships, make predictions, and identify when assumptions limit a conclusion.</p>
@@ -413,43 +460,61 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="topic-6-6/">6.6 Overfitting and model validation</a></li>
 </ul>
 </section>
-<section id="topics" class="level2">
-<h2 class="anchored" data-anchor-id="topics">Topics</h2>
-<div class="statx-topic-grid">
-<div class="statx-topic-card">
-<p><span>6.1–6.2</span></p>
-<section id="linear-regression" class="level3">
-<h3 class="anchored" data-anchor-id="linear-regression">Linear regression</h3>
-<p>Simple and multiple regression as extensions of comparisons and associations.</p>
+<section id="learning-objectives" class="level2">
+<h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
+<ul>
+<li>Write and interpret a conditional mean model.</li>
+<li>Translate coefficients into contrasts at meaningful predictor values.</li>
+<li>Check assumptions and evaluate predictions on held-out data.</li>
+</ul>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>6.3</span></p>
-<section id="coefficients" class="level3">
-<h3 class="anchored" data-anchor-id="coefficients">Coefficients</h3>
-<p>Interpret intercepts, slopes, adjusted effects, interactions, and conditional effects.</p>
+<section id="the-chapter-in-practice" class="level2">
+<h2 class="anchored" data-anchor-id="the-chapter-in-practice">The chapter in practice</h2>
+<p>Regression links a response to predictors through an explicit model. Begin by specifying the target: describing an association, predicting a future outcome, or estimating a causal effect under a justified design. These aims may require different modeling choices even when the same equation is fitted.</p>
+<p>For a numerical response, linear regression models a conditional mean. Multiple regression holds the other included predictors fixed in a model comparison. Indicators encode categories, interactions allow conditional effects to vary, and transformations can represent nonlinear relationships. The equation determines the meaning of each coefficient.</p>
+<p>A fitted model is only a starting point. Residual displays help reveal curvature, changing variance, dependence, and unusual observations. Investigate influential units without selecting exclusions for a preferred conclusion. For binary outcomes, logistic regression models log-odds and produces probabilities through an inverse-logit link.</p>
+<p>Prediction requires evaluation beyond the training fit. Separate training, model selection, and final assessment; keep preprocessing inside the training portion. A model can fit beautifully and generalize poorly. Likewise, a model can predict well while its coefficients lack a credible causal interpretation. Communicate the supported predictor range and the population to which evaluation applies.</p>
 </section>
-</div>
-<div class="statx-topic-card">
-<p><span>6.4</span></p>
-<section id="diagnostics" class="level3">
-<h3 class="anchored" data-anchor-id="diagnostics">Diagnostics</h3>
-<p>Inspect linearity, residual variation, influential observations, and dependence.</p>
-</section>
-</div>
-<div class="statx-topic-card">
-<p><span>6.5–6.6</span></p>
-<section id="classification-and-validation" class="level3">
-<h3 class="anchored" data-anchor-id="classification-and-validation">Classification and validation</h3>
-<p>Logistic regression, prediction, overfitting, and model validation.</p>
-</section>
-</div>
+<section id="visual-intuition" class="level2">
+<h2 class="anchored" data-anchor-id="visual-intuition">Visual intuition</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../../figures/chapter-06.png" class="img-fluid figure-img" alt="A scatterplot of simulated data, a fitted line, and one vertical residual segment."></p>
+<figcaption>A fitted regression line summarizes the association in simulated data. A vertical segment shows one residual: observed minus fitted response.</figcaption>
+</figure>
 </div>
 </section>
-<section id="develop-this-chapter" class="level2">
-<h2 class="anchored" data-anchor-id="develop-this-chapter">Develop this chapter</h2>
-<p>Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.</p>
-<p><span class="statx-status">Development workspace</span></p>
+<section id="worked-example" class="level2">
+<h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
+<p>For <span class="math inline">\(\widehat{Growth}=5+2\,Water+3\,Treatment\)</span>, the treatment contrast is 3 units at the same water value. Add an interaction of <span class="math inline">\(-Water\times Treatment\)</span>, and the contrast becomes <span class="math inline">\(3-Water\)</span>. It is 1 unit at Water=2 and -1 unit at Water=4. Reporting the main treatment coefficient alone would conceal that reversal. Inspect data support at both water values and the uncertainty of each contrast.</p>
+</section>
+<section id="chapter-practice" class="level2">
+<h2 class="anchored" data-anchor-id="chapter-practice">Chapter practice</h2>
+<p>One model has better training error but worse held-out error than a simpler competitor. Which result is more relevant to predicting new outcomes, and what else must be checked?</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>Held-out performance is more relevant, provided the evaluation split matches the intended use and was not repeatedly used for tuning. Also inspect variability, leakage, calibration where relevant, and whether the test population represents deployment.</p>
+</div>
+</details>
+</section>
+<section id="before-moving-on" class="level2">
+<h2 class="anchored" data-anchor-id="before-moving-on">Before moving on</h2>
+<ul>
+<li>Explain the main ideas in words before using a formula.</li>
+<li>Identify the observational unit, target quantity, and assumptions in the worked example.</li>
+<li>Complete the numbered topic lessons and compare your practice answers with the suggested solutions.</li>
+<li>Record questions, alternative examples, and revisions as you review.</li>
+</ul>
+</section>
+<section id="sources-and-further-reading" class="level2">
+<h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
+<ul>
+<li>NIST/SEMATECH. <em><a href="https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm">Linear Least Squares Regression</a></em>. Accessed December 4, 2026.</li>
+<li>James, Witten, Hastie, and Tibshirani. <em><a href="https://www.statlearning.com/">An Introduction to Statistical Learning, with Applications in R, second edition</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../chapter-05/">← Chapter 5</a> <a href="../chapter-07/">Chapter 7 →</a></p>
 </div>

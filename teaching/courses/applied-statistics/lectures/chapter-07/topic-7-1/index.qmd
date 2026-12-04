@@ -12,38 +12,58 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Modern and Applied Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Nonparametric methods. -->
-
-*To be developed.*
+- Explain what a rank-based method compares.
+- Choose methods that respect independent or paired designs.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Nonparametric methods relax particular distributional assumptions, often by using ranks, signs, or an empirical distribution. They still have assumptions about sampling, independence, exchangeability, or the shape of a population under the null.
 
-*To be developed.*
+For independent groups, a Wilcoxon rank-sum procedure compares the ranks assigned to observations across groups. It is not generally a test of equal medians alone: differences in spread or shape can influence the result. Under a suitable common-shape location-shift model, a location interpretation becomes appropriate. For paired data, signed-rank methods use within-pair differences and usually require symmetry for their usual location interpretation. A sign test uses only difference signs and answers a different question.
+
+A permutation test constructs a reference distribution by rearranging labels in a way justified by a null hypothesis and the design. Randomization in an experiment can justify treatment-label permutations. Unrestricted permutations may be invalid with clusters, paired units, time dependence, or unequal distributions that violate the needed exchangeability.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+Groups A and B have outcomes (1,2,3) and (7,8,9). Their pooled ranks are (1,2,3) and (4,5,6), so A’s rank sum is 6. To form a permutation reference under exchangeable labels, compare this with the rank sums over all $\binom63=20$ assignments. Two assignments produce the two extreme rank sums, giving a two-sided extreme-tail probability of 2/20=0.10 under this definition.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+wilcox.test(c(1, 2, 3), c(7, 8, 9), exact = TRUE)
+```
+
+## Interpretation and pitfalls
+
+“Nonparametric” does not mean assumption-free or automatically appropriate for any small sample.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Would you use independent-group label permutations for before/after measurements on the same people?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+No. Preserve the pairing. Use a justified paired procedure, such as an appropriate sign-flipping test under its null assumptions.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- NIST/SEMATECH. *[Comparisons based on data from one process](https://www.itl.nist.gov/div898/handbook/prc/section2/prc2.htm)*. Accessed December 4, 2026.
+- James, Witten, Hastie, and Tibshirani. *[An Introduction to Statistical Learning, with Applications in R, second edition](https://www.statlearning.com/)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [Chapter overview](../)

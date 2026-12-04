@@ -12,38 +12,53 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Comparing Groups](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Correlation versus causation. -->
-
-*To be developed.*
+- Distinguish association, prediction, and causal effects.
+- Explain confounding and the role of random assignment.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Correlation summarizes a pattern of co-variation. Pearson’s sample correlation is
 
-*To be developed.*
+$$r=\frac{\sum_i(x_i-\bar x)(y_i-\bar y)}{\sqrt{\sum_i(x_i-\bar x)^2\sum_i(y_i-\bar y)^2}}.$$
+
+It measures linear association, lies between -1 and 1 when defined, and has no units. It can be sensitive to outliers and can miss nonlinear relationships. A correlation near zero does not establish independence.
+
+A causal question asks what would happen to an outcome if an intervention changed an exposure. Confounding arises when exposure groups differ in other causes of the outcome. Reverse causation, selection, and common causes can all create associations. Random treatment assignment helps balance pre-treatment causes on average; it does not guarantee compliance, eliminate missing data, or establish generalizability to every population.
+
+Regression adjustment can address measured confounding under additional assumptions, but including many variables is not a guarantee of causal identification. Choose an adjustment strategy from subject knowledge and the design.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+Students who attend more tutoring sessions have lower final scores. It would be premature to conclude that tutoring lowers achievement: students struggling early may seek more tutoring. Baseline performance can be a common cause of tutoring attendance and final scores. A randomized offer of tutoring would answer a different, better-defined causal question.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+Neither a small p-value for correlation nor a large R-squared establishes causation.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Ice-cream sales and electricity use rise together across summer days. Suggest a plausible common cause.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Hot weather can increase demand for both. Temperature is a plausible confounder of the observed association; the relationship alone does not show that buying ice cream causes electricity use.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- OpenStax. *[Introductory Statistics 2e](https://openstax.org/books/introductory-statistics-2e/pages/1-introduction)*. Accessed December 4, 2026.
+- NIST/SEMATECH. *[Linear Least Squares Regression](https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [5.3 ← Previous](../topic-5-3/)

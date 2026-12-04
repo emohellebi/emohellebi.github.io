@@ -12,43 +12,70 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Statistical Inference](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Hypothesis testing. -->
-
-*To be developed.*
+- Connect a research question, null model, test statistic, and decision rule.
+- Report a test together with effect size and uncertainty.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A hypothesis test evaluates how compatible a chosen statistic is with a specified null model. Begin by defining the parameter, the null and alternative hypotheses, the sampling design, and a significance level before examining the result.
 
-*To be developed.*
+A standardized statistic often has the form
+
+$$T=\frac{\text{estimate}-\text{null value}}{\text{standard error under the testing procedure}}.$$
+
+A p-value is the probability, under the null model and its assumptions, of a result at least as extreme as observed according to the selected test. Rejecting at level $\alpha$ means the result falls in a region designed to have null probability at most $\alpha$. Failing to reject does not prove the null.
+
+Test choice depends on the design and estimand. One-sided directions should be motivated in advance. Repeated searching across outcomes or analyses changes the error properties of an unadjusted decision rule. Always accompany a test with the estimated effect, a suitable interval, and a discussion of practical importance.
 
 ## Subtopics
 
 - [4.4.1 Null versus alternative hypotheses](../topic-4-4-1/)
 - [4.4.2 P-values: what they mean—and what they do not mean](../topic-4-4-2/)
 
+
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+Assume independent normal measurements with known population standard deviation 10. For n=100 and mean 52, test $H_0:\mu=50$ against $H_A:\mu\ne50$. The standard error is 1, so z=2. The two-sided p-value is about 0.0455. At a prespecified 0.05 level, reject the null, while reporting that the estimated difference is 2 units and judging whether 2 units matters.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+z <- (52 - 50) / (10 / sqrt(100))
+p_value <- 2 * pnorm(-abs(z))
+c(z = z, p_value = p_value)
+```
+
+## Interpretation and pitfalls
+
+A significance threshold is a decision convention; crossing it does not establish certainty.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+If the same prespecified test gives p=0.12 at alpha=0.05, what can you conclude?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Do not reject the null with this test. The result alone does not show equivalence, absence of an effect, or that the null has probability 0.88.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Wasserstein and Lazar (2016). *[The ASA Statement on p-Values: Context, Process, and Purpose](https://doi.org/10.1080/00031305.2016.1154108)*. Accessed December 4, 2026.
+- NIST/SEMATECH. *[e-Handbook of Statistical Methods: Detailed Table of Contents](https://www.itl.nist.gov/div898/handbook/dtoc.htm)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [4.3 ← Previous](../topic-4-3/)

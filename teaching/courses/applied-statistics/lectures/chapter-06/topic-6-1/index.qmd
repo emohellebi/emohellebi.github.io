@@ -12,38 +12,66 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Regression and Modeling](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Simple linear regression. -->
-
-*To be developed.*
+- Interpret the slope and intercept of a fitted line.
+- Distinguish a fitted mean from an individual prediction.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Simple linear regression models a conditional mean as
 
-*To be developed.*
+$$Y_i=\beta_0+\beta_1x_i+\varepsilon_i,\qquad E(\varepsilon_i\mid x_i)=0.$$
+
+The slope is the expected change in Y associated with a one-unit increase in x under the model. The intercept is the conditional mean at x=0, which may have little practical meaning if zero is outside the observed range.
+
+Ordinary least squares chooses coefficients minimizing the sum of squared residuals, $\sum_i(y_i-\hat y_i)^2$. With a nonconstant predictor,
+
+$$\hat\beta_1=\frac{\sum_i(x_i-\bar x)(y_i-\bar y)}{\sum_i(x_i-\bar x)^2},\qquad\hat\beta_0=\bar y-\hat\beta_1\bar x.$$
+
+A residual is an observed outcome minus its fitted value. A confidence interval for the mean response reflects uncertainty in the fitted average; a prediction interval also includes individual outcome variation and is generally wider. Inspect scatterplots and residuals before interpreting the line, and avoid extrapolation beyond the supported predictor range.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For x values 1,2,3 and outcomes 2,3,7, the means are 2 and 4. The cross-product sum is 5 and predictor squared-deviation sum is 2, giving slope 2.5 and intercept -1. The fitted value at x=2 is 4; the observed value there is 3, so its residual is -1. This small artificial dataset illustrates calculation, not a defensible basis for broad inference.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+d <- data.frame(x = c(1, 2, 3), y = c(2, 3, 7))
+fit <- lm(y ~ x, data = d)
+coef(fit)
+residuals(fit)
+```
+
+## Interpretation and pitfalls
+
+A fitted slope describes a modeled association unless the study supports a causal interpretation.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+For $\hat y=5+1.2x$, predict at x=10 and interpret the slope in units of y per unit of x.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The prediction is 17. Each one-unit increase in x is associated with a 1.2-unit increase in the modeled mean of y.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- NIST/SEMATECH. *[Linear Least Squares Regression](https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [Chapter overview](../)

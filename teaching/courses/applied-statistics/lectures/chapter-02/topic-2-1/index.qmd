@@ -12,43 +12,54 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Introduction to Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Types of data. -->
-
-*To be developed.*
+- Identify the observational unit and variables in a study.
+- Choose summaries that match the meaning of a variable.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A dataset is a record of measurements on observational units: people, plots, classrooms, or trials. A variable describes one property of a unit. Before calculating, state what one row represents and how each variable was recorded.
 
-*To be developed.*
+**Categorical variables** distinguish groups. Their values can be nominal, with no intrinsic order, or ordinal, with a meaningful order. **Numerical variables** measure amounts or counts. A number used only as an identifier remains a label; averaging student identification numbers has no useful interpretation.
+
+A data dictionary should record each variable’s definition, unit, allowable values, and missing-value codes. This prevents a code such as 999 for “not measured” from being treated as an actual observation. Variable type also depends on the question: age in years is numerical, while age group is categorical and loses information.
 
 ## Subtopics
 
 - [2.1.1 Categorical versus numerical](../topic-2-1-1/)
 - [2.1.2 Discrete versus continuous](../topic-2-1-2/)
 
+
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+A field study records plot ID, fertilizer type, plant count, and biomass in grams. One row represents one plot. Plot ID identifies the unit, fertilizer type defines groups, plant count is a numerical count, and biomass is a numerical measurement. Compare fertilizer frequencies with a bar chart; summarize biomass with a distribution plot and measures of center and spread.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+A numeric storage format does not make a variable quantitative. Record units before combining columns.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+A survey records ZIP code, satisfaction from poor to excellent, and travel time. Classify each variable and choose one appropriate summary.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+ZIP code is nominal categorical: report category counts. Satisfaction is ordinal categorical: report ordered frequencies. Travel time is numerical: report its distribution and a center/spread summary.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[The Big Picture](https://online.stat.psu.edu/stat414/Lesson01)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [Chapter overview](../)

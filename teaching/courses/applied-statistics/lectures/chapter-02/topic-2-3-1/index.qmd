@@ -12,38 +12,52 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Introduction to Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Mean, median, and mode. -->
-
-*To be developed.*
+- Calculate mean, median, and mode.
+- Explain how an extreme value changes the summaries.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+For observations $x_1,\ldots,x_n$, the sample mean is
 
-*To be developed.*
+$$\bar x=\frac{1}{n}\sum_{i=1}^n x_i.$$
+
+The median is the middle ordered value for odd $n$; for even $n$, it is the average of the two central ordered values. The mode is a most frequent value. A dataset may have multiple modes or no uniquely informative mode.
+
+Use a weighted mean when observations represent unequal contributions: $\bar x_w=\sum_i w_i x_i/\sum_i w_i$. The weights must match the question. An unweighted average of group means gives each group equal influence, even when the groups contain different numbers of observations.
+
+The mean changes whenever one observation changes. The median depends primarily on ranks, so a single extreme value can affect it much less. Neither statistic should be selected merely because it produces a preferred narrative.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For $4,5,5,6,20$, the mean is 8, the median is 5, and the mode is 5. Replacing 20 with 100 raises the mean to 24 while leaving the median and mode unchanged. For classes of 10 and 30 students with means 60 and 80, the combined mean is $(10\cdot60+30\cdot80)/40=75$, rather than 70.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+The mean of group means is generally not the overall mean unless group sizes or intended weights justify it.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Find mean, median, and mode for $2,2,3,5$.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The mean is 3; the median is $(2+3)/2=2.5$; the mode is 2.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- OpenStax. *[Descriptive Statistics](https://openstax.org/books/introductory-statistics-2e/pages/2-introduction)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [2.3 ← Previous](../topic-2-3/)

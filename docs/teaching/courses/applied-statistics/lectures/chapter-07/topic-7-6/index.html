@@ -346,6 +346,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
   <li><a href="#key-ideas" id="toc-key-ideas" class="nav-link" data-scroll-target="#key-ideas">Key ideas</a></li>
   <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#interpretation-and-pitfalls" id="toc-interpretation-and-pitfalls" class="nav-link" data-scroll-target="#interpretation-and-pitfalls">Interpretation and pitfalls</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
@@ -390,36 +391,51 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Lesson in development
+Draft lesson
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This topic is a workspace for upcoming course material.</p>
+<p>Initial course draft for review and revision. Examples are illustrative unless a dataset is named.</p>
 </div>
 </div>
 <section id="learning-objectives" class="level2">
 <h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
-<!-- Add observable learning objectives for Introduction to time series. -->
-<p><em>To be developed.</em></p>
+<ul>
+<li>Recognize trend, seasonality, and serial dependence.</li>
+<li>Evaluate a forecasting method without using future information.</li>
+</ul>
 </section>
 <section id="key-ideas" class="level2">
 <h2 class="anchored" data-anchor-id="key-ideas">Key ideas</h2>
-<!-- Add definitions, intuition, notation, and assumptions. -->
-<p><em>To be developed.</em></p>
+<p>A time series records observations in time order. Nearby observations often depend on one another, so treating rows as interchangeable can produce misleading uncertainty and validation results. Begin by plotting the series with its sampling interval, missing dates, and any changes in measurement practice.</p>
+<p>Trend is a sustained change in level. Seasonality repeats at a known calendar frequency. Autocorrelation describes association across lags. A weakly stationary model has a constant mean and variance and covariance depending on lag rather than absolute time. Trend and changing seasonality can violate that description.</p>
+<p>Start forecasting with a clear horizon and simple benchmarks. A naive forecast uses the most recent value; a seasonal naive forecast uses the most recent value from the matching season. Use rolling-origin evaluation that trains on information available at each forecast origin. Check forecast errors and prediction intervals, not merely the in-sample fit. Differencing and time-series models can address some patterns, but the transformation must match the scientific process.</p>
 </section>
 <section id="worked-example" class="level2">
 <h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
-<!-- Add a question, reasoning, calculation, and interpretation. -->
-<p><em>To be developed.</em></p>
+<p>For monthly demand, predicting next January from last December may ignore an annual seasonal pattern. A seasonal naive benchmark instead uses the previous January. To evaluate a six-month forecasting system, repeatedly train through a past date and assess the following six months. Randomly shuffling months allows future information to influence the past and misrepresents the task.</p>
+</section>
+<section id="interpretation-and-pitfalls" class="level2">
+<h2 class="anchored" data-anchor-id="interpretation-and-pitfalls">Interpretation and pitfalls</h2>
+<p>A time trend can create strong correlations between unrelated series; inspect temporal structure before regression.</p>
 </section>
 <section id="practice" class="level2">
 <h2 class="anchored" data-anchor-id="practice">Practice</h2>
-<!-- Add exercises and feedback. -->
-<p><em>To be developed.</em></p>
+<p>Why can ordinary random k-fold validation exaggerate forecast performance?</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>Training may include observations later than the held-out target, and neighboring dependent records can leak information. Use a time-respecting evaluation scheme for a future-prediction task.</p>
+</div>
+</details>
 </section>
 <section id="sources-and-further-reading" class="level2">
 <h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
-<!-- Add citations for lesson content and resources here. -->
+<ul>
+<li>Hyndman and Athanasopoulos. <em><a href="https://otexts.com/fpp3/toolbox.html">Forecasting: Principles and Practice, third edition: The forecaster’s toolbox</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../topic-7-5/">7.5 ← Previous</a> <a href="../">Chapter overview</a> <a href="../../../labs/lab-07/">Continue to Lab 7 →</a></p>
 </div>

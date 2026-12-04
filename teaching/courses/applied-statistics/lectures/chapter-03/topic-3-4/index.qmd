@@ -12,38 +12,52 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Probability Basics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Random variables. -->
-
-*To be developed.*
+- Define a random variable as a numerical function of outcomes.
+- Calculate expectation and variance in a discrete example.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A random variable maps each outcome in a sample space to a number. The randomness comes from which outcome occurs; the mapping itself is fixed. Two different outcomes can map to the same value.
 
-*To be developed.*
+For a discrete variable with probabilities $p(x)$,
+
+$$E(X)=\sum_x xp(x),\qquad \operatorname{Var}(X)=E(X^2)-[E(X)]^2.$$
+
+Expectation is a probability-weighted average, not necessarily a possible single observation. For constants $a,b$, $E(a+bX)=a+bE(X)$ and $\operatorname{Var}(a+bX)=b^2\operatorname{Var}(X)$.
+
+Linearity of expectation gives $E(X+Y)=E(X)+E(Y)$ without requiring independence. Variances add only when covariance is zero; in general include $2\operatorname{Cov}(X,Y)$. Understanding this distinction matters when repeated measurements share a source of variation.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+Let X be the number of heads in two independent fair coin flips. Values 0, 1, and 2 have probabilities 0.25, 0.50, and 0.25. Then $E(X)=1$ and $E(X^2)=1.5$, giving variance $1.5-1^2=0.5$. A single experiment produces an integer, even though an expectation need not be an integer in general.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+An expected value describes a model average across repetitions; it does not promise the next outcome.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+A game pays 0 with probability 0.8 and 10 with probability 0.2. Find its expected payout and variance.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The expected payout is 2. Since $E(X^2)=100(0.2)=20$, the variance is $20-2^2=16$.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[Introduction to Probability Theory](https://online.stat.psu.edu/statprogram/stat414)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [3.3 ← Previous](../topic-3-3/)

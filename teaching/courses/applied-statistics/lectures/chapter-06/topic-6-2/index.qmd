@@ -12,38 +12,53 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Regression and Modeling](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Multiple regression. -->
-
-*To be developed.*
+- Interpret coefficients conditionally on other predictors.
+- Recognize collinearity and limits of adjustment.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Multiple linear regression extends the conditional mean to several predictors:
 
-*To be developed.*
+$$E(Y\mid X)=\beta_0+\beta_1X_1+\cdots+\beta_pX_p.$$
+
+A coefficient describes a modeled change in the mean for one predictor while holding the others fixed. This comparison only makes sense where the data support the predictor combination. It need not equal the association seen in a simple regression because the compared groups have changed.
+
+Categorical predictors are usually represented by indicators relative to a reference category. Interactions allow one predictor’s association to depend on another; transformations can represent curvature. Select terms using the question and subject knowledge rather than treating automatic inclusion as scientific explanation.
+
+Strong collinearity makes separate coefficient estimates unstable: multiple predictors convey overlapping information. It can inflate standard errors even when overall prediction remains useful. Perfect collinearity prevents unique estimation without removing a redundant term or adding constraints. Adjustment does not automatically establish a causal effect, especially if relevant causes are unmeasured or inappropriate variables are controlled.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+A fitted model is $\widehat{Growth}=5+2\,Water+3\,Treatment$, with treatment coded 0 or 1. At Water=4, predicted means are 13 for control and 16 for treatment. The modeled adjusted treatment difference is 3 units at every water level because this version has no interaction. At Water=20, predictions may be unreliable if observed water values ranged only from 2 to 6.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+“Holding other variables fixed” is a model comparison, not proof that the predictor was experimentally manipulated.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+In $\hat y=10+0.5x_1-2x_2$, what is the predicted change if x1 increases by 4 and x2 stays fixed?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The modeled mean increases by $0.5(4)=2$ units. This says nothing by itself about a causal intervention.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- NIST/SEMATECH. *[Linear Least Squares Regression](https://www.itl.nist.gov/div898/handbook/pmd/section1/pmd141.htm)*. Accessed December 4, 2026.
+- James, Witten, Hastie, and Tibshirani. *[An Introduction to Statistical Learning, with Applications in R, second edition](https://www.statlearning.com/)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [6.1 ← Previous](../topic-6-1/)

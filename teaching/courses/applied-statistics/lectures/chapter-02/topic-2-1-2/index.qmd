@@ -12,38 +12,49 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Introduction to Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Discrete versus continuous. -->
-
-*To be developed.*
+- Distinguish counts from measurements.
+- Separate an underlying quantity from its recording precision.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A discrete numerical variable takes values in a finite or countably infinite set. A count of damaged leaves can be 0, 1, 2, and so on, but not 2.4. A continuous variable is modeled as taking values along an interval, such as mass or elapsed time.
 
-*To be developed.*
+Recording precision does not determine the underlying type. A scale may round mass to the nearest gram even though mass is modeled continuously. Conversely, dividing a count by an exposure can produce a rate while its numerator remains a count.
+
+This distinction informs probability models. Binomial models describe a bounded number of successes; Poisson models may describe event counts over an exposure. Continuous models describe measurements through probabilities over intervals. The distribution still needs to match the design and scientific context.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+A technician records 7 failures in 2 operating hours, and the waiting time to the first failure as 6.2 minutes. Failures are discrete; waiting time is continuous even if rounded to a tenth of a minute. The rate is $7/2=3.5$ failures per hour; this does not imply that half a failure occurred.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+Rounded measurements do not automatically become count processes.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+A dataset contains number of visits and height rounded to centimeters. Classify both underlying variables.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+Visits are discrete counts. Height is a continuous measurement recorded at limited precision.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[The Big Picture](https://online.stat.psu.edu/stat414/Lesson01)*. Accessed December 4, 2026.
+- Penn State STAT 414. *[Continuous Random Variables](https://online.stat.psu.edu/stat414/Lesson14)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [2.1.1 ← Previous](../topic-2-1-1/)

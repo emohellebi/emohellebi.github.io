@@ -18,6 +18,12 @@ css: ../../chapter-pages.css
 [Open Lab 5 →](../../labs/lab-05/)
 :::
 
+::: {.callout-note}
+## Chapter draft
+
+This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.
+:::
+
 ## Chapter purpose
 
 Match the research design and outcome type to a defensible comparison, then interpret the result in context.
@@ -31,44 +37,54 @@ Follow the numbered topics in order. Nested items expand their parent topic.
 - [5.3 Chi-square tests](topic-5-3/)
 - [5.4 Correlation versus causation](topic-5-4/)
 
-## Topics
+## Learning objectives
 
-::: {.statx-topic-grid}
-::: {.statx-topic-card}
-<span>5.1</span>
+- Select a comparison based on outcome type and dependence.
+- Explain what t, F, and chi-square tests compare.
+- Report effect sizes and distinguish association from causation.
 
-### t-tests
+## The chapter in practice
 
-One-sample, two-sample, and paired comparisons.
-:::
-::: {.statx-topic-card}
-<span>5.2</span>
+The design chooses the comparison before software chooses a test. Ask whether the outcome is numerical or categorical, whether observations are independent or paired, how many groups are involved, and what population contrast answers the research question.
 
-### ANOVA
+A one-sample t-test compares a mean with a reference. Paired t-tests work on within-pair differences, and Welch’s t-test compares two independent means without assuming equal population variances. One-way ANOVA compares several means; factorial ANOVA represents multiple factors and their interactions. A significant omnibus F test does not identify every differing pair.
 
-One-way and two-way designs, variation within and between groups.
-:::
-::: {.statx-topic-card}
-<span>5.3</span>
+For categorical counts, a chi-square independence test compares the observed table with expected counts under independence. The usual approximation needs adequate expected counts and an appropriate independent-unit design. Sparse or paired tables may need different procedures.
 
-### Chi-square tests
+Every comparison should return to the estimand and scale. Describe mean differences or category proportions, suitable intervals, sample sizes, and assumptions. Follow-up comparisons can introduce multiplicity, so plan contrasts and account for the analysis family. A statistical association remains subject to confounding and selection unless the design and assumptions support a causal interpretation.
 
-Analyze relationships between categorical variables.
-:::
-::: {.statx-topic-card}
-<span>5.4</span>
+## Visual intuition
 
-### Correlation and causation
+![Illustrative outcomes in three groups. Raw observations reveal within-group variation alongside differences among group means.](../../figures/chapter-05.png){fig-alt="Three sets of individual observations with separate horizontal mean markers."}
 
-Separate association, prediction, experimental evidence, and causal claims.
-:::
-:::
+## Worked example
 
-## Develop this chapter
+Suppose the same 12 plots are measured before and after irrigation. The data are paired, so compare within-plot changes rather than pretending there are 24 independent plots. If instead 12 distinct plots receive each of two randomly assigned irrigation settings, compare independent groups. Adding a second factor, such as fertilizer, introduces a reason to consider interaction: irrigation’s effect may depend on fertilizer.
 
-Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.
+## Chapter practice
 
-<span class="statx-status">Development workspace</span>
+A treatment study has three independent groups with a numerical outcome. An omnibus ANOVA rejects equality. Does that establish that every pair differs?
+
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+No. It indicates that the common-mean model is inconsistent with the result under its assumptions, so at least one mean differs. Use prespecified contrasts or multiplicity-aware follow-up comparisons to identify specific differences.
+
+</div>
+</details>
+
+## Before moving on
+
+- Explain the main ideas in words before using a formula.
+- Identify the observational unit, target quantity, and assumptions in the worked example.
+- Complete the numbered topic lessons and compare your practice answers with the suggested solutions.
+- Record questions, alternative examples, and revisions as you review.
+
+## Sources and further reading
+
+- NIST/SEMATECH. *[Two-Sample t-Test for Equal Means](https://www.itl.nist.gov/div898/handbook/eda/section3/eda353.htm)*. Accessed December 4, 2026.
+- NIST/SEMATECH. *[e-Handbook of Statistical Methods: Detailed Table of Contents](https://www.itl.nist.gov/div898/handbook/dtoc.htm)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [← Chapter 4](../chapter-04/)

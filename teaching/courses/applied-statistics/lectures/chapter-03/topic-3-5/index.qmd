@@ -12,43 +12,55 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Probability Basics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Probability distributions. -->
-
-*To be developed.*
+- Distinguish probability mass, density, and cumulative probability.
+- Choose a distribution using support and assumptions.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A distribution describes how probability is allocated across a random variable’s possible values. A probability mass function (PMF) assigns probabilities to discrete values. A probability density function (PDF) allocates probability through area over intervals. A cumulative distribution function (CDF), $F(x)=P(X\leq x)$, applies to either type.
 
-*To be developed.*
+Choose a family by asking what is measured, which values are possible, what parameters control its behavior, and which assumptions are credible. Bernoulli models a single binary outcome. Binomial models a success count over a fixed number of independent trials with constant success probability. Poisson models certain event counts. Uniform and normal distributions model continuous quantities under different assumptions.
+
+A named distribution is a working model, not a property conferred by a dataset’s appearance. Compare its support, mean–variance relationship, and tail behavior with the context and observed data.
 
 ## Subtopics
 
 - [3.5.1 Discrete: Bernoulli, binomial, and Poisson](../topic-3-5-1/)
 - [3.5.2 Continuous: uniform and normal](../topic-3-5-2/)
 
+
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For $X\sim\operatorname{Binomial}(4,0.5)$, the PMF gives $P(X=2)=6/16=0.375$. The CDF gives $F(2)=P(X\leq2)=11/16=0.6875$. “Exactly 2” and “at most 2” correspond to different calculations.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+A density height is not a point probability and can exceed 1 without violating probability rules.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Would a normal model be a sensible exact model for a count bounded between 0 and 3? Explain.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+No. A normal distribution permits negative and arbitrarily large values. A binomial or another bounded discrete model may better match the support, depending on the design.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[Introduction to Probability Theory](https://online.stat.psu.edu/statprogram/stat414)*. Accessed December 4, 2026.
+- Penn State STAT 414. *[Continuous Random Variables](https://online.stat.psu.edu/stat414/Lesson14)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [3.4 ← Previous](../topic-3-4/)

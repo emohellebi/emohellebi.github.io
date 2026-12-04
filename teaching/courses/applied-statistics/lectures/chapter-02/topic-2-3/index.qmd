@@ -12,43 +12,64 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Introduction to Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Descriptive statistics. -->
-
-*To be developed.*
+- Describe a distribution using center, spread, and shape.
+- Choose summaries appropriate to skewness and outliers.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Descriptive statistics summarize the observations actually collected. For numerical data, describe the center, variability, shape, and unusual values together. No single statistic captures all four features.
 
-*To be developed.*
+The mean uses every value and is sensitive to extreme observations. The median marks the middle of ordered values and is often more stable under strong skewness. Standard deviation measures spread around the mean in the original units. The interquartile range, $IQR=Q_3-Q_1$, measures spread across the middle half of the observations.
+
+For roughly symmetric data without severe outliers, mean and standard deviation can be useful companions. For markedly skewed data, median and IQR often communicate the typical value more effectively. A table of summaries should accompany a graph and the sample size. These summaries describe association and variation; they do not by themselves explain a cause or estimate sampling uncertainty.
 
 ## Subtopics
 
 - [2.3.1 Mean, median, and mode](../topic-2-3-1/)
 - [2.3.2 Range, variance, and standard deviation](../topic-2-3-2/)
 
+
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For waiting times $2,3,3,4,18$ minutes, the mean is $30/5=6$ minutes and the median is 3 minutes. The high wait pulls the mean upward. Reporting only the mean conceals that four of the five waits are at most 4 minutes. Report the individual values or a plot and explain the long wait before deciding whether it is an error or a real feature.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+x <- c(2, 3, 3, 4, 18)
+c(mean = mean(x), median = median(x), sd = sd(x), IQR = IQR(x))
+```
+
+## Interpretation and pitfalls
+
+Standard deviation describes observations; standard error describes uncertainty in an estimate.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+For $1,2,2,3,12$, calculate the mean and median. Which better represents a typical observation?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The mean is 4 and the median is 2. Because of the long upper tail, the median better represents the central cluster; the mean remains useful for questions about totals or expected resource use.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- OpenStax. *[Descriptive Statistics](https://openstax.org/books/introductory-statistics-2e/pages/2-introduction)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [2.2 ← Previous](../topic-2-2/)

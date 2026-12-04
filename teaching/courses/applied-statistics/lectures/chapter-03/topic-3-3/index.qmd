@@ -12,38 +12,54 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Probability Basics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Bayes’ theorem—conceptual first. -->
-
-*To be developed.*
+- Use a base rate when reversing a conditional probability.
+- Update a prior probability with new evidence.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Bayes’ theorem connects a probability before evidence to a probability after evidence:
 
-*To be developed.*
+$$P(A\mid B)=\frac{P(B\mid A)P(A)}{P(B)}.$$
+
+For an event and its complement, the denominator can be expanded as
+
+$$P(B)=P(B\mid A)P(A)+P(B\mid A^c)P(A^c).$$
+
+The prior $P(A)$ represents the base rate. The likelihood of the evidence, $P(B\mid A)$, measures how compatible the evidence is with that condition. The posterior $P(A\mid B)$ incorporates both. High sensitivity alone does not imply that most positive signals correspond to the target event when the event is rare.
+
+Frequency tables often make the update clearer than symbols. Imagine a large reference population, count expected true and false signals, then compute the fraction of signals corresponding to the target.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+Suppose 10% of manufactured items are defective. A detector flags 80% of defective items and 20% of good items. Among 1,000 items, expect 80 flagged defective items and 180 flagged good items. A flagged item is defective with probability $80/(80+180)\approx0.308$. The detector’s 80% sensitivity answers a different question.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+A posterior probability depends on the base rate and the assumed signal model.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+If the defective rate rises to 50%, keeping detector behavior fixed, what is the probability a flagged item is defective?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+It becomes $0.8(0.5)/[0.8(0.5)+0.2(0.5)]=0.8$. The same detector produces a different predictive probability in a different population.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[Introduction to Probability Theory](https://online.stat.psu.edu/statprogram/stat414)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [3.2 ← Previous](../topic-3-2/)

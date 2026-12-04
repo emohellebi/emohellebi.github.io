@@ -12,38 +12,69 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Mathematical Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Estimation theory: MLE and MAP. -->
-
-*To be developed.*
+- Find a simple maximum-likelihood estimate.
+- Contrast MLE, MAP, and posterior mean.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Maximum likelihood estimation chooses a parameter value maximizing $L(\theta;y)$. For Bernoulli data with s successes in n independent trials,
 
-*To be developed.*
+$$\ell(p)=s\log p+(n-s)\log(1-p).$$
+
+For $0<s<n$, setting the derivative to zero gives $\hat p_{MLE}=s/n$; boundary cases require evaluating the allowed endpoints. Check the parameter space and whether a stationary point is a maximum.
+
+A maximum a posteriori (MAP) estimate maximizes the posterior density, combining likelihood and prior. With a Beta(a,b) prior, an interior posterior mode is
+
+$$\hat p_{MAP}=\frac{s+a-1}{n+a+b-2},$$
+
+when the posterior shape parameters both exceed 1. The posterior mean is instead $(s+a)/(n+a+b)$. Neither should be mislabeled as the other. A MAP estimate also depends on parameterization because density modes need not transform like probabilities.
+
+Compare estimators using bias, variance, mean squared error, robustness, and the intended decision. Existence, uniqueness, and desirable large-sample properties require model-specific conditions.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+For s=8 and n=10, the MLE is 0.8. A Beta(2,2) prior gives posterior Beta(10,4), with MAP $9/12=0.75$ and posterior mean $10/14\approx0.714$. These are different summaries of the same posterior and likelihood setup, rather than contradictory answers to one identical estimation rule.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+s <- 8; n <- 10; a <- 2; b <- 2
+c(MLE = s / n,
+  MAP = (s + a - 1) / (n + a + b - 2),
+  posterior_mean = (s + a) / (n + a + b))
+```
+
+## Interpretation and pitfalls
+
+A good large-sample property does not guarantee good small-sample behavior or robustness to a misspecified model.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+With s=3, n=4, and a Beta(1,1) prior, find MLE, MAP, and posterior mean.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The MLE and posterior mode are both 3/4; the posterior is Beta(4,2) and its mean is 4/6. A uniform prior does not make all posterior summaries equal.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 415. *[Maximum Likelihood Estimation (MLE) (Part I)](https://online.stat.psu.edu/stat415/Lesson04)*. Accessed December 4, 2026.
+- Penn State STAT 415. *[Bayesian Methods](https://stats-web.quarto.pub/stat_415_q_dev/Lesson11.html)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [8.2 ← Previous](../topic-8-2/)

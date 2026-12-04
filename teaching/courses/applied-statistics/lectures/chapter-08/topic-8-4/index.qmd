@@ -12,38 +12,53 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Mathematical Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Bias–variance tradeoff. -->
-
-*To be developed.*
+- Decompose mean squared error into bias and variance.
+- Explain why flexibility can trade lower bias for higher variance.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+For an estimator of a fixed scalar parameter,
 
-*To be developed.*
+$$E[(\hat\theta-\theta)^2]=\operatorname{Var}(\hat\theta)+[E(\hat\theta)-\theta]^2.$$
+
+Bias measures systematic displacement across repeated datasets; variance measures sensitivity to which dataset was observed. Both contribute to mean squared error. An unbiased estimator can have larger MSE than a slightly biased but more stable alternative.
+
+For squared prediction loss at a fixed input x, under a response model $Y=f(x)+\varepsilon$ with zero-mean noise independent of the training data, expected prediction error separates into squared bias of the fitted prediction, variance of that prediction across training sets, and irreducible noise variance.
+
+More flexible models often reduce approximation bias but increase estimation variance. Regularization deliberately shrinks or constrains a fit to improve generalization. The best balance depends on the data-generating process, sample size, and loss, rather than a universal preferred level of complexity. This exact additive prediction decomposition is specific to squared-error loss.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+Estimator A has bias 0 and variance 9, so MSE=9. Estimator B has bias 1 and variance 4, so MSE=5. Under squared-error loss, B is preferable despite being biased. If the goal or loss changes, the comparison may also change.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+An individual prediction error does not reveal the repeated-sample bias or variance of an entire procedure.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+A predictor has squared bias 4, variance 3, and irreducible noise variance 2 at a fixed input. Find expected squared prediction error.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The error is $4+3+2=9$. Reducing training error alone does not show which of these components improved.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 415. *[Estimation (Part I)](https://online.stat.psu.edu/stat415/Lesson02)*. Accessed December 4, 2026.
+- James, Witten, Hastie, and Tibshirani. *[An Introduction to Statistical Learning, with Applications in R, second edition](https://www.statlearning.com/)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [8.3 ← Previous](../topic-8-3/)

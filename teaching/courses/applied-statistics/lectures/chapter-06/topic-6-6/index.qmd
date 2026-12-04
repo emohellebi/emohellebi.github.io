@@ -12,38 +12,50 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Regression and Modeling](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Overfitting and model validation. -->
-
-*To be developed.*
+- Distinguish fitting, model selection, and final evaluation.
+- Recognize information leakage across evaluation boundaries.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Overfitting occurs when a modeling procedure captures idiosyncrasies of its training data that do not generalize. Increasing flexibility can reduce training error while worsening performance on new observations. The relevant performance measure must match the intended use: squared error, absolute error, probability calibration, or another justified loss.
 
-*To be developed.*
+Separate training from evaluation. Use validation data or cross-validation to compare candidate models and tune settings. If a final test set is available, reserve it for assessment after selection. Repeatedly choosing models based on that test set makes it part of training in practice.
+
+Preprocessing belongs inside the training process. Estimate imputation values, scaling constants, feature selection, and tuning decisions from the training portion of each split. Respect grouped or time-ordered structure when splitting. For correlated measurements, random row splits can let nearly identical information appear on both sides and exaggerate performance.
+
+Report the evaluation design, variation across splits, and the limits of the population represented by the test data.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+Model A has training RMSE 1.0 and validation RMSE 3.2. Model B has training RMSE 1.5 and validation RMSE 2.0. The validation comparison favors B for this loss and split, despite A’s better training fit. Before choosing, check whether the split reflects deployment, whether tuning was fair, and how variable the comparison is.
 
-*To be developed.*
+## Interpretation and pitfalls
+
+A high training R-squared is not an estimate of performance on new data.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+Why is selecting predictors on the complete dataset before cross-validation a problem?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The held-out outcomes influence feature selection, so evaluation is no longer independent of the fitting procedure. Repeat selection within each training fold.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- James, Witten, Hastie, and Tibshirani. *[An Introduction to Statistical Learning, with Applications in R, second edition](https://www.statlearning.com/)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [6.5 ← Previous](../topic-6-5/)

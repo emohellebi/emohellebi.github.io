@@ -21,6 +21,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -70,6 +105,35 @@ ul.task-list li input[type="checkbox"] {
   }
 }</script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN") {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
 <link rel="stylesheet" href="../../../../../../styles-20260924.css">
@@ -346,6 +410,8 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
   <li><a href="#key-ideas" id="toc-key-ideas" class="nav-link" data-scroll-target="#key-ideas">Key ideas</a></li>
   <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#try-it-in-r" id="toc-try-it-in-r" class="nav-link" data-scroll-target="#try-it-in-r">Try it in R</a></li>
+  <li><a href="#interpretation-and-pitfalls" id="toc-interpretation-and-pitfalls" class="nav-link" data-scroll-target="#interpretation-and-pitfalls">Interpretation and pitfalls</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
@@ -390,36 +456,65 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Lesson in development
+Draft lesson
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This topic is a workspace for upcoming course material.</p>
+<p>Initial course draft for review and revision. Examples are illustrative unless a dataset is named.</p>
 </div>
 </div>
 <section id="learning-objectives" class="level2">
 <h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
-<!-- Add observable learning objectives for Estimation theory: MLE and MAP. -->
-<p><em>To be developed.</em></p>
+<ul>
+<li>Find a simple maximum-likelihood estimate.</li>
+<li>Contrast MLE, MAP, and posterior mean.</li>
+</ul>
 </section>
 <section id="key-ideas" class="level2">
 <h2 class="anchored" data-anchor-id="key-ideas">Key ideas</h2>
-<!-- Add definitions, intuition, notation, and assumptions. -->
-<p><em>To be developed.</em></p>
+<p>Maximum likelihood estimation chooses a parameter value maximizing <span class="math inline">\(L(\theta;y)\)</span>. For Bernoulli data with s successes in n independent trials,</p>
+<p><span class="math display">\[\ell(p)=s\log p+(n-s)\log(1-p).\]</span></p>
+<p>For <span class="math inline">\(0&lt;s&lt;n\)</span>, setting the derivative to zero gives <span class="math inline">\(\hat p_{MLE}=s/n\)</span>; boundary cases require evaluating the allowed endpoints. Check the parameter space and whether a stationary point is a maximum.</p>
+<p>A maximum a posteriori (MAP) estimate maximizes the posterior density, combining likelihood and prior. With a Beta(a,b) prior, an interior posterior mode is</p>
+<p><span class="math display">\[\hat p_{MAP}=\frac{s+a-1}{n+a+b-2},\]</span></p>
+<p>when the posterior shape parameters both exceed 1. The posterior mean is instead <span class="math inline">\((s+a)/(n+a+b)\)</span>. Neither should be mislabeled as the other. A MAP estimate also depends on parameterization because density modes need not transform like probabilities.</p>
+<p>Compare estimators using bias, variance, mean squared error, robustness, and the intended decision. Existence, uniqueness, and desirable large-sample properties require model-specific conditions.</p>
 </section>
 <section id="worked-example" class="level2">
 <h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
-<!-- Add a question, reasoning, calculation, and interpretation. -->
-<p><em>To be developed.</em></p>
+<p>For s=8 and n=10, the MLE is 0.8. A Beta(2,2) prior gives posterior Beta(10,4), with MAP <span class="math inline">\(9/12=0.75\)</span> and posterior mean <span class="math inline">\(10/14\approx0.714\)</span>. These are different summaries of the same posterior and likelihood setup, rather than contradictory answers to one identical estimation rule.</p>
+</section>
+<section id="try-it-in-r" class="level2">
+<h2 class="anchored" data-anchor-id="try-it-in-r">Try it in R</h2>
+<p>This self-contained example uses base R. Run it in your own R session.</p>
+<div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>s <span class="ot">&lt;-</span> <span class="dv">8</span>; n <span class="ot">&lt;-</span> <span class="dv">10</span>; a <span class="ot">&lt;-</span> <span class="dv">2</span>; b <span class="ot">&lt;-</span> <span class="dv">2</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">c</span>(<span class="at">MLE =</span> s <span class="sc">/</span> n,</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="at">MAP =</span> (s <span class="sc">+</span> a <span class="sc">-</span> <span class="dv">1</span>) <span class="sc">/</span> (n <span class="sc">+</span> a <span class="sc">+</span> b <span class="sc">-</span> <span class="dv">2</span>),</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">posterior_mean =</span> (s <span class="sc">+</span> a) <span class="sc">/</span> (n <span class="sc">+</span> a <span class="sc">+</span> b))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+</section>
+<section id="interpretation-and-pitfalls" class="level2">
+<h2 class="anchored" data-anchor-id="interpretation-and-pitfalls">Interpretation and pitfalls</h2>
+<p>A good large-sample property does not guarantee good small-sample behavior or robustness to a misspecified model.</p>
 </section>
 <section id="practice" class="level2">
 <h2 class="anchored" data-anchor-id="practice">Practice</h2>
-<!-- Add exercises and feedback. -->
-<p><em>To be developed.</em></p>
+<p>With s=3, n=4, and a Beta(1,1) prior, find MLE, MAP, and posterior mean.</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>The MLE and posterior mode are both 3/4; the posterior is Beta(4,2) and its mean is 4/6. A uniform prior does not make all posterior summaries equal.</p>
+</div>
+</details>
 </section>
 <section id="sources-and-further-reading" class="level2">
 <h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
-<!-- Add citations for lesson content and resources here. -->
+<ul>
+<li>Penn State STAT 415. <em><a href="https://online.stat.psu.edu/stat415/Lesson04">Maximum Likelihood Estimation (MLE) (Part I)</a></em>. Accessed December 4, 2026.</li>
+<li>Penn State STAT 415. <em><a href="https://stats-web.quarto.pub/stat_415_q_dev/Lesson11.html">Bayesian Methods</a></em>. Accessed December 4, 2026.</li>
+<li>R Core Team. <em><a href="https://cran.r-project.org/doc/manuals/r-release/R-intro.html">An Introduction to R</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../topic-8-2/">8.2 ← Previous</a> <a href="../">Chapter overview</a> <a href="../topic-8-4/">Next → 8.4</a></p>
 </div>

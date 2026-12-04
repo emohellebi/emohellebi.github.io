@@ -12,38 +12,64 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Modern and Applied Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Introduction to Bayesian statistics. -->
-
-*To be developed.*
+- Combine prior information with a likelihood.
+- Interpret posterior uncertainty conditional on a model.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+Bayesian inference treats unknown parameters through a probability distribution. A prior encodes information before the current data, and the likelihood links parameter values to observed outcomes:
 
-*To be developed.*
+$$p(\theta\mid y)=\frac{p(y\mid\theta)p(\theta)}{p(y)}\ \propto\ p(y\mid\theta)p(\theta).$$
+
+The posterior combines both. A credible interval is a region containing a specified posterior probability, conditional on the data, prior, and model. It has a different interpretation from a frequentist confidence interval. Posterior predictive calculations average predictions over parameter uncertainty rather than substituting one estimate only.
+
+For binomial sampling and a Beta(a,b) prior, observing s successes in n trials gives a Beta(a+s,b+n-s) posterior. The posterior mean is $(a+s)/(a+b+n)$. Prior sensitivity matters when data are limited. Bayesian computation does not remove the need to check sampling assumptions, measurement quality, model fit, and convergence when simulation is used.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+A prior Beta(2,2) distribution describes uncertainty about a germination probability. After 8 successes in 10 independent trials with a common probability, the posterior is Beta(10,4). Its mean is $10/14\approx0.714$, while the observed success proportion is 0.8. The prior pulls the posterior mean toward 0.5. A new trial’s posterior predictive success probability is also 10/14 in this model.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+a <- 2; b <- 2
+successes <- 8; trials <- 10
+post_a <- a + successes
+post_b <- b + trials - successes
+c(posterior_mean = post_a / (post_a + post_b))
+qbeta(c(0.025, 0.975), post_a, post_b) # equal-tail 95% credible interval
+```
+
+## Interpretation and pitfalls
+
+A posterior probability is conditional on modeling choices; it is not a model-free certainty statement.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+With a Beta(1,1) prior and 3 successes in 4 trials, what is the posterior and its mean?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The posterior is Beta(4,2), with mean $4/6=2/3$.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 415. *[Bayesian Methods](https://stats-web.quarto.pub/stat_415_q_dev/Lesson11.html)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [7.4 ← Previous](../topic-7-4/)

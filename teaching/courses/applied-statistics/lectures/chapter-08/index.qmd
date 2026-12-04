@@ -18,6 +18,12 @@ css: ../../chapter-pages.css
 [Open Lab 8 →](../../labs/lab-08/)
 :::
 
+::: {.callout-note}
+## Chapter draft
+
+This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.
+:::
+
 ## Chapter purpose
 
 Study the mathematical structure that explains why statistical estimators behave as they do and when their guarantees apply.
@@ -32,44 +38,55 @@ Follow the numbered topics in order. Nested items expand their parent topic.
 - [8.4 Bias–variance tradeoff](topic-8-4/)
 - [8.5 Asymptotics](topic-8-5/)
 
-## Topics
+## Learning objectives
 
-::: {.statx-topic-grid}
-::: {.statx-topic-card}
-<span>8.1</span>
+- Connect probability spaces, distributions, and likelihoods.
+- Derive simple MLE and Bayesian point estimates.
+- Compare estimators and recognize the scope of asymptotic results.
 
-### Formal probability
+## The chapter in practice
 
-Probability spaces, events, random variables, expectations, and variance.
-:::
-::: {.statx-topic-card}
-<span>8.2</span>
+Mathematical statistics makes the structure behind earlier procedures explicit. A probability space defines events and their probabilities, and a random variable maps outcomes to numerical quantities. Its distribution supplies expectations, variances, and the sampling model used for inference.
 
-### Likelihood
+A likelihood holds the data fixed and compares parameter values. Independence often turns it into a product, and logarithms turn the product into a sum. Maximum likelihood chooses a maximizer over the allowed parameter space. Bayesian inference additionally uses a prior; MAP and posterior mean summarize the resulting posterior differently.
 
-Represent the support that observed data provide for parameter values.
-:::
-::: {.statx-topic-card}
-<span>8.3</span>
+Evaluate an estimator across possible datasets. Bias describes systematic displacement, variance describes sample-to-sample instability, and squared bias plus variance gives mean squared error. For prediction under squared loss, irreducible outcome noise adds a third component. This connects mathematical estimation to the practical problem of overfitting.
 
-### Estimation theory
+Large-sample theory describes sequences of estimators. Consistency concerns convergence to a target; asymptotic normality describes scaled fluctuations. These properties require conditions and can fail at boundaries or under misspecification. A derivation should state its parameter space, assumptions, and approximation before being used as a guarantee about a particular small dataset.
 
-Maximum likelihood, maximum a posteriori estimation, and estimator properties.
-:::
-::: {.statx-topic-card}
-<span>8.4–8.5</span>
+## Visual intuition
 
-### Generalization and limits
+![For 8 successes in 10 Bernoulli trials, compare a Beta(2,2) prior, the likelihood rescaled to integrate to one for display, and the Beta(10,4) posterior. The likelihood’s rescaling does not make it a posterior.](../../figures/chapter-08.png){fig-alt="Prior, normalized-for-display likelihood, and posterior curves over a success probability."}
 
-Bias–variance tradeoff, consistency, limiting distributions, and asymptotics.
-:::
-:::
+## Worked example
 
-## Develop this chapter
+For 8 successes in 10 independent Bernoulli trials, the MLE is 0.8. Under a Beta(2,2) prior, the posterior is Beta(10,4), with mode 0.75 and mean about 0.714. These answers arise from different estimation rules. To choose among them, state the inferential framework, loss or summary of interest, and the role of the prior; do not select the value closest to a preferred conclusion.
 
-Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.
+## Chapter practice
 
-<span class="statx-status">Development workspace</span>
+Estimator A is unbiased with variance 9. Estimator B has bias 1 and variance 4. Which has smaller mean squared error?
+
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+A has MSE 9; B has MSE $1^2+4=5$. B has smaller MSE under squared-error loss even though it is biased. Unbiasedness alone does not determine overall performance.
+
+</div>
+</details>
+
+## Before moving on
+
+- Explain the main ideas in words before using a formula.
+- Identify the observational unit, target quantity, and assumptions in the worked example.
+- Complete the numbered topic lessons and compare your practice answers with the suggested solutions.
+- Record questions, alternative examples, and revisions as you review.
+
+## Sources and further reading
+
+- Penn State STAT 415. *[Estimation (Part I)](https://online.stat.psu.edu/stat415/Lesson02)*. Accessed December 4, 2026.
+- Penn State STAT 415. *[Maximum Likelihood Estimation (MLE) (Part I)](https://online.stat.psu.edu/stat415/Lesson04)*. Accessed December 4, 2026.
+- Penn State STAT 415. *[Bayesian Methods](https://stats-web.quarto.pub/stat_415_q_dev/Lesson11.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [← Chapter 7](../chapter-07/)

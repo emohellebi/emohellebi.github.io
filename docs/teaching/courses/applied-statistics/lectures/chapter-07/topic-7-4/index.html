@@ -346,6 +346,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#learning-objectives" id="toc-learning-objectives" class="nav-link active" data-scroll-target="#learning-objectives">Learning objectives</a></li>
   <li><a href="#key-ideas" id="toc-key-ideas" class="nav-link" data-scroll-target="#key-ideas">Key ideas</a></li>
   <li><a href="#worked-example" id="toc-worked-example" class="nav-link" data-scroll-target="#worked-example">Worked example</a></li>
+  <li><a href="#interpretation-and-pitfalls" id="toc-interpretation-and-pitfalls" class="nav-link" data-scroll-target="#interpretation-and-pitfalls">Interpretation and pitfalls</a></li>
   <li><a href="#practice" id="toc-practice" class="nav-link" data-scroll-target="#practice">Practice</a></li>
   <li><a href="#sources-and-further-reading" id="toc-sources-and-further-reading" class="nav-link" data-scroll-target="#sources-and-further-reading">Sources and further reading</a></li>
   </ul>
@@ -390,36 +391,52 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Lesson in development
+Draft lesson
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>This topic is a workspace for upcoming course material.</p>
+<p>Initial course draft for review and revision. Examples are illustrative unless a dataset is named.</p>
 </div>
 </div>
 <section id="learning-objectives" class="level2">
 <h2 class="anchored" data-anchor-id="learning-objectives">Learning objectives</h2>
-<!-- Add observable learning objectives for Missing data. -->
-<p><em>To be developed.</em></p>
+<ul>
+<li>Distinguish MCAR, MAR, and MNAR conceptually.</li>
+<li>Explain why imputation must account for uncertainty.</li>
+</ul>
 </section>
 <section id="key-ideas" class="level2">
 <h2 class="anchored" data-anchor-id="key-ideas">Key ideas</h2>
-<!-- Add definitions, intuition, notation, and assumptions. -->
-<p><em>To be developed.</em></p>
+<p>Missingness has a mechanism. Under <strong>MCAR</strong>, the missingness pattern is independent of observed and unobserved data values. Under <strong>MAR</strong>, after conditioning on observed information, missingness does not additionally depend on the missing values. Under <strong>MNAR</strong>, dependence on missing values remains even after that conditioning.</p>
+<p>Complete-case analysis can lose precision and can be biased depending on the analysis and mechanism; MCAR is a common sufficient condition for avoiding certain selection biases. MAR is an assumption about unobserved values and generally cannot be confirmed from the observed data alone.</p>
+<p>Single mean imputation treats guessed values as if known, reduces variability, and distorts relationships. Multiple imputation creates several plausible completed datasets, fits the analysis in each, and pools estimates with uncertainty reflecting within- and between-imputation variation. Validity depends on the imputation model, its compatibility with the analysis, and the missingness assumptions. Sensitivity analyses should examine plausible departures, especially MNAR.</p>
+<p>For prediction, learn imputations within training folds to avoid leakage.</p>
 </section>
 <section id="worked-example" class="level2">
 <h2 class="anchored" data-anchor-id="worked-example">Worked example</h2>
-<!-- Add a question, reasoning, calculation, and interpretation. -->
-<p><em>To be developed.</em></p>
+<p>A balance reading is missing because a randomly selected set of instrument files was corrupted: MCAR might be plausible. If missingness depends on observed instrument age, conditioning on age may support MAR. If exceptionally large unrecorded readings are more likely to fail, MNAR is plausible. The mechanism requires scientific reasoning, not just a missing-value percentage.</p>
+</section>
+<section id="interpretation-and-pitfalls" class="level2">
+<h2 class="anchored" data-anchor-id="interpretation-and-pitfalls">Interpretation and pitfalls</h2>
+<p>Creating one completed dataset does not remove missing-data uncertainty.</p>
 </section>
 <section id="practice" class="level2">
 <h2 class="anchored" data-anchor-id="practice">Practice</h2>
-<!-- Add exercises and feedback. -->
-<p><em>To be developed.</em></p>
+<p>Why is replacing all missing outcomes with the observed mean usually unsuitable for estimating uncertainty?</p>
+<details class="statx-check">
+<summary>
+Show a suggested answer
+</summary>
+<div>
+<p>It inserts identical guesses and ignores uncertainty about the missing values, often understating variability and altering associations. A model-based strategy and sensitivity analysis are preferable when their assumptions are credible.</p>
+</div>
+</details>
 </section>
 <section id="sources-and-further-reading" class="level2">
 <h2 class="anchored" data-anchor-id="sources-and-further-reading">Sources and further reading</h2>
-<!-- Add citations for lesson content and resources here. -->
+<ul>
+<li>Stan Development Team. <em><a href="https://mc-stan.org/docs/stan-users-guide/multiple-imputation.html">Multiple Imputation</a></em>. Accessed December 4, 2026.</li>
+</ul>
 <div class="statx-page-nav">
 <p><a href="../topic-7-3/">7.3 ← Previous</a> <a href="../">Chapter overview</a> <a href="../topic-7-5/">Next → 7.5</a></p>
 </div>

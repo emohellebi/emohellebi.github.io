@@ -12,38 +12,59 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Comparing Groups](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for One-way and two-way ANOVA. -->
-
-*To be developed.*
+- Explain the between-group versus within-group logic of ANOVA.
+- Interpret main effects and interactions in a factorial design.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+One-way ANOVA tests equality of population means across groups. Under the classical independent normal-error model with a common variance, total variation separates into between-group and within-group components:
 
-*To be developed.*
+$$F=\frac{MS_{\text{between}}}{MS_{\text{within}}}=\frac{SS_{\text{between}}/(g-1)}{SS_{\text{within}}/(N-g)}.$$
+
+A large F suggests group means vary more than expected from within-group noise. Rejection means at least one population mean differs; it does not identify which groups differ. Planned contrasts or multiplicity-aware follow-up comparisons address specific questions. Heterogeneous variances may call for alternatives such as Welch’s one-way ANOVA.
+
+Two-way ANOVA includes two factors and potentially their interaction. An interaction means the effect of one factor depends on the level of the other. Interpret it before treating main effects as a complete summary. Balance, replication, randomization, and residual diagnostics affect what conclusions the design supports.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+With three groups and 12 observations, suppose between-group sum of squares is 24 and within-group sum of squares is 36. Then $MS_B=24/2=12$, $MS_W=36/9=4$, and F=3 with degrees of freedom (2,9). The p-value is about 0.100, so this example does not reject equality at 0.05. An F statistic above 1 is not automatically significant.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+pf(3, df1 = 2, df2 = 9, lower.tail = FALSE)
+```
+
+## Interpretation and pitfalls
+
+A nonsignificant omnibus test does not prove all means are equivalent.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+In a fertilizer-by-water experiment, fertilizer improves growth only under high water. What feature must the model consider?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+A fertilizer-by-water interaction. A single fertilizer effect averaged over water levels can conceal the dependence on water availability.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- NIST/SEMATECH. *[e-Handbook of Statistical Methods: Detailed Table of Contents](https://www.itl.nist.gov/div898/handbook/dtoc.htm)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [5.1 ← Previous](../topic-5-1/)

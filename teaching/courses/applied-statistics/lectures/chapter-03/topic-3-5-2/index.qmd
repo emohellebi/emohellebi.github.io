@@ -12,38 +12,60 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Probability Basics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Continuous: uniform and normal. -->
-
-*To be developed.*
+- Calculate continuous probabilities as areas.
+- Standardize a normal variable and interpret uniform intervals.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+For a continuous variable, probabilities are areas under a nonnegative density whose total area is 1. At a particular point, $P(X=x)=0$ under a continuous model. Recorded values still occur because a measuring device rounds intervals of underlying values.
 
-*To be developed.*
+For $X\sim\operatorname{Uniform}(a,b)$, density is $1/(b-a)$ inside the interval. Probability is proportional to interval length. For $X\sim N(\mu,\sigma^2)$, the density is symmetric around $\mu$, and
+
+$$Z=\frac{X-\mu}{\sigma}\sim N(0,1).$$
+
+The normal standard deviation is $\sigma$; its variance is $\sigma^2$. Approximately 68%, 95%, and 99.7% of a normal distribution lie within one, two, and three standard deviations of its mean. These percentages describe the model and should not be applied automatically to skewed data.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+If arrival time is uniform between 0 and 10 minutes, $P(2\leq X\leq5)=3/10=0.30$. If instrument errors are normal with mean 0 and standard deviation 2, an error of 3 has standardized value 1.5, and $P(X\leq3)=P(Z\leq1.5)\approx0.9332$.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+punif(5, 0, 10) - punif(2, 0, 10)  # probability between 2 and 5
+pnorm(3, mean = 0, sd = 2)          # probability at most 3
+```
+
+## Interpretation and pitfalls
+
+Normality of observations and approximate normality of an estimator are different assumptions.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+For $X\sim N(50,4^2)$, standardize 42. Under a uniform model on [0,8], find $P(X>6)$.
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+The standardized value is $(42-50)/4=-2$. The uniform probability is $(8-6)/8=0.25$.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- Penn State STAT 414. *[Continuous Random Variables](https://online.stat.psu.edu/stat414/Lesson14)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [3.5.1 ← Previous](../topic-3-5-1/)

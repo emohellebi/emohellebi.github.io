@@ -12,38 +12,60 @@ css: ../../../chapter-pages.css
 [Applied Statistics](../../../#learning-path) / [Introduction to Statistics](../)
 
 ::: {.callout-note}
-## Lesson in development
+## Draft lesson
 
-This topic is a workspace for upcoming course material.
+Initial course draft for review and revision. Examples are illustrative unless a dataset is named.
 :::
 
 ## Learning objectives
 
-<!-- Add observable learning objectives for Histograms and boxplots. -->
-
-*To be developed.*
+- Read histogram axes and identify distribution shape.
+- Interpret quartiles and boxplot fences without automatically deleting observations.
 
 ## Key ideas
 
-<!-- Add definitions, intuition, notation, and assumptions. -->
+A histogram groups numerical values into intervals. Adjacent bars describe neighboring ranges. With equal-width bins, bar heights can display counts or relative frequencies. With unequal-width bins, density scaling is needed for bar area to represent probability or proportion correctly.
 
-*To be developed.*
+A boxplot summarizes the median and quartiles. The box runs from $Q_1$ to $Q_3$. In a common convention, whiskers extend to the most extreme observations within $1.5\,IQR$ of the quartiles; observations beyond those fences are plotted individually. Software conventions for quartiles and whiskers can differ.
+
+A flagged point is a prompt for investigation, not proof of error. Boxplots can conceal multiple peaks and small samples, while histograms can look different under different binning. Compare the two and add raw points when feasible.
 
 ## Worked example
 
-<!-- Add a question, reasoning, calculation, and interpretation. -->
+If $Q_1=8$ and $Q_3=12$, then $IQR=4$. The usual fences are $8-1.5(4)=2$ and $12+1.5(4)=18$. An observation of 21 is flagged. Check whether it is a recording mistake or a plausible large observation before taking any action.
 
-*To be developed.*
+## Try it in R
+
+This self-contained example uses base R. Run it in your own R session.
+
+```r
+x <- c(2, 3, 3, 4, 18)
+hist(x, breaks = seq(0, 20, by = 2), xlab = "Waiting time (minutes)",
+     main = "Waiting times")
+boxplot(x, horizontal = TRUE, xlab = "Waiting time (minutes)")
+```
+
+## Interpretation and pitfalls
+
+Boxplot whiskers are not necessarily the minimum and maximum, and the box is not a confidence interval.
 
 ## Practice
 
-<!-- Add exercises and feedback. -->
+A histogram has a long right tail. Must the most common values be large?
 
-*To be developed.*
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+No. A right tail indicates a small number of relatively large observations. Most values can lie near the lower end.
+
+</div>
+</details>
 
 ## Sources and further reading
 
-<!-- Add citations for lesson content and resources here. -->
+- OpenStax. *[Descriptive Statistics](https://openstax.org/books/introductory-statistics-2e/pages/2-introduction)*. Accessed December 4, 2026.
+- R Core Team. *[An Introduction to R](https://cran.r-project.org/doc/manuals/r-release/R-intro.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [2.4 ← Previous](../topic-2-4/)

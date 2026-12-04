@@ -18,6 +18,12 @@ css: ../../chapter-pages.css
 [Open Lab 7 →](../../labs/lab-07/)
 :::
 
+::: {.callout-note}
+## Chapter draft
+
+This first draft is ready for review. Work through the linked topic lessons, then use the chapter practice to check your reasoning.
+:::
+
 ## Chapter purpose
 
 Extend classical methods using flexible tools for data that are small, irregular, incomplete, highly predictive, or dependent over time.
@@ -33,44 +39,55 @@ Follow the numbered topics in order. Nested items expand their parent topic.
 - [7.5 Introduction to Bayesian statistics](topic-7-5/)
 - [7.6 Introduction to time series](topic-7-6/)
 
-## Topics
+## Learning objectives
 
-::: {.statx-topic-grid}
-::: {.statx-topic-card}
-<span>7.1–7.2</span>
+- Match rank-based, resampling, and Bayesian tools to a question.
+- Handle missingness and dependence as modeling choices.
+- Validate an entire analysis procedure without leakage.
 
-### Distribution-light methods
+## The chapter in practice
 
-Nonparametric comparisons and bootstrap uncertainty.
-:::
-::: {.statx-topic-card}
-<span>7.3</span>
+Modern statistical practice extends classical methods while retaining the same discipline: define the target, specify assumptions, quantify uncertainty, and evaluate the conclusion. Flexible methods should solve a concrete problem rather than merely add complexity.
 
-### Cross-validation
+Rank-based methods can reduce reliance on a particular outcome distribution, but their interpretation still depends on design and distributional structure. Bootstrap methods resample suitable independent units to approximate estimator variability. Cross-validation estimates out-of-sample performance by holding observations or groups out of fitting. These procedures answer different questions and should not be treated as interchangeable.
 
-Estimate how well a model generalizes beyond its training data.
-:::
-::: {.statx-topic-card}
-<span>7.4</span>
+Missing data require a mechanism and an uncertainty strategy. Distinguish MCAR, MAR, and MNAR; consider imputation models and sensitivity to unobserved departures. Imputation for prediction belongs inside training folds. Bayesian methods combine a prior with the likelihood and allow posterior and posterior predictive statements, conditional on those choices.
 
-### Missing data
+Time series add ordering and dependence. Forecast evaluation must respect what information was available at the prediction date. Resampling individual time points or randomly shuffling months can destroy the process being modeled. Across these methods, the correct unit and information boundary matter as much as the calculation.
 
-Recognize missingness mechanisms and the risks of incomplete-case analysis.
-:::
-::: {.statx-topic-card}
-<span>7.5–7.6</span>
+## Visual intuition
 
-### Bayesian and time-dependent reasoning
+![A time-ordered evaluation boundary keeps future observations out of training. The dashed line is a last-observation forecast benchmark. All values are simulated.](../../figures/chapter-07.png){fig-alt="A synthetic time series split into an earlier training period and a later evaluation period, with a naive forecast."}
 
-Introduce Bayesian updating and the special structure of time series.
-:::
-:::
+## Worked example
 
-## Develop this chapter
+A dataset records repeated monthly measurements from ten farms, with some missed visits. To predict a future month at a new farm, a random row split is insufficient: it may expose the same farms and future months during training. Define whether the target is new farms, future times, or both, then design evaluation accordingly. Fit any imputation only within each training set and discuss whether missing visits depend on unobserved poor outcomes.
 
-Use the topic pages above to add learning objectives, explanations, worked examples, practice, and references. Each page has editable sections ready for writing.
+## Chapter practice
 
-<span class="statx-status">Development workspace</span>
+How do the main questions answered by bootstrap resampling and cross-validation differ?
+
+<details class="statx-check">
+<summary>Show a suggested answer</summary>
+<div>
+
+A bootstrap commonly approximates how an estimator varies across samples, while cross-validation evaluates prediction from a fitting procedure on held-out observations. Both require schemes consistent with the dependence and sampling structure.
+
+</div>
+</details>
+
+## Before moving on
+
+- Explain the main ideas in words before using a formula.
+- Identify the observational unit, target quantity, and assumptions in the worked example.
+- Complete the numbered topic lessons and compare your practice answers with the suggested solutions.
+- Record questions, alternative examples, and revisions as you review.
+
+## Sources and further reading
+
+- James, Witten, Hastie, and Tibshirani. *[An Introduction to Statistical Learning, with Applications in R, second edition](https://www.statlearning.com/)*. Accessed December 4, 2026.
+- Stan Development Team. *[Multiple Imputation](https://mc-stan.org/docs/stan-users-guide/multiple-imputation.html)*. Accessed December 4, 2026.
+- Hyndman and Athanasopoulos. *[Forecasting: Principles and Practice, third edition: The forecaster’s toolbox](https://otexts.com/fpp3/toolbox.html)*. Accessed December 4, 2026.
 
 ::: {.statx-page-nav}
 [← Chapter 6](../chapter-06/)
